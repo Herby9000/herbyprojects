@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T15:41:41.642267Z",
+  "generatedAt": "2026-12-25T21:17:57.455197Z",
   "topStoryIds": [
     "71c5e79df25a32e1",
-    "92af7d4382dbd74c",
+    "825312f3cd7f4b44",
     "87d28ff4cef3e5a9",
     "e0e170a9eae0c347",
     "f766310a2d3a23f3",
-    "1f9dc5cdfa2478cc",
-    "f8937e73a5703e46"
+    "92af7d4382dbd74c",
+    "1f9dc5cdfa2478cc"
   ],
   "sectionStoryIds": {
     "Politics": [
@@ -19,10 +19,10 @@
       "d508b82f6493c7f6"
     ],
     "Tech": [
+      "825312f3cd7f4b44",
       "92af7d4382dbd74c",
       "1f9dc5cdfa2478cc",
       "f8937e73a5703e46",
-      "cb821fc8556d1645",
       "6922d7ecd8a4b35f",
       "355b50ca6112a82f"
     ],
@@ -87,31 +87,32 @@
       "imageHeight": 630
     },
     {
-      "id": "92af7d4382dbd74c",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "summary": "This holiday season, give the gift of repairability.",
+      "id": "825312f3cd7f4b44",
+      "title": "Meeting the Moment: A Global Fight for a Free Internet",
+      "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blogger in Riyadh, or a queer artist in Accra, whoever controls what you can say, see, and share shapes how freely you can live online. Few issues have dominated this year’s digital rights agenda quite like age verification. In Australia, we supported legal action challenging last year’s social media ban for users under 16. In the UK, we’ve continued to fight proposals seeking to regulate access to online services, from social media bans to digital ID requirements for access. In Brazil, we pushed the Data Protection Agency in charge of age assurance regulation to reject a blanket approach to age-gating obligations and to establish strong privacy protections to mitigate harms. And in the EU, we’re fighting the recently announced Kids Act alongside partners like European Digital Rights (EDRi) . Everywhere these laws pass, the result is the same: young people cut off from their communities and information they rely on, and everyone forced to hand over sensitive data just to get online. The same proposals are spreading across the U.S., too. We also hosted a global virtual meeting to learn more about pending legislation in the Middle East, Latin America and beyond, and recently spoke to a coalition in Bosnia and Herzegovina about age verification methods and legislation. The scramble to find an effective age verification method shows us that there isn't one, and we’ll continue to urge policymakers to tackle the issues of online safety with holistic and targeted measures rather than the harmful catch-all approach they seem committed to be implementing. Free speech and digital privacy aren’t regional perks. Age verification grabbed the headlines, but it wasn’t the only way platforms gatekept what people could say. When platforms remove posts about LGBTQ+ lives or abortion care, people lose access to information they need and communities they depend on. We convened advocates and academics every month to document that censorship, we pressed platforms’ content moderation teams directly, and we weighed in once again on the use of automation and AI in content moderation . To make sure the people most affected aren’t an afterthought, we brought a…",
       "contentStatus": "Freely readable article text extracted from publisher page",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "source": "Ars Technica",
-      "publisher": "Ars Technica",
-      "published": "2026-12-25T11:00:28Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+      "source": "Electronic Frontier Foundation",
+      "publisher": "Electronic Frontier Foundation",
+      "published": "2026-12-25T17:01:59Z",
       "category": "Tech",
-      "region": "World",
+      "region": "US",
       "labels": [
         "Tech",
-        "World"
+        "US"
       ],
-      "sourceWeight": 5,
+      "sourceWeight": 4,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 1162,
-      "readingMinutes": 6,
+      "wordCount": 1618,
+      "readingMinutes": 8,
       "isShort": false,
       "isBreaking": false,
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
-      "body": "This holiday season, give the gift of repairability.\n\nThis holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm.\n\nIn September, my smoke alarm announced through its speaker that it was about to expire. I had never thought about a smoke alarm perishing like a carton of milk. The alarm was a Google Nest Protect, and Google explains that its carbon monoxide sensor wears out . To meet certification standards, the whole device must be replaced 10 years after it was made. Google recommends a US$120 replacement.\n\nSo, I took the alarm apart. Inside were two circuit boards with a processor and a wireless radio, a speaker, a smoke chamber, a battery tray and a sturdy plastic shell, all in working order. Only the carbon monoxide sensor had reached the end of its life.\n\nThe sensor is a small electrochemical cell , soldered directly onto the main circuit board. I found a potential replacement online for under $10, but I did not install it. Soldering a new sensor into a device that is meant to save your life is a bad idea, even for someone handy with tools.\n\nMy $120 alarm is a small piece of a much larger household bill. American households spend about $1,767 a year on new electronics.\n\nThe consumer group PIRG estimates that repairing instead of replacing devices when parts wear out could cut what families spend on electronics and appliances by 21.6%, saving about $382 a year.\n\nThe alarm was the third household device I tried to fix this year. My microwave was the success story. When it stopped heating this summer, I safely discharged its capacitor, watched more YouTube tutorials than I would like to admit, and traced the fault to two of the door’s three microswitches and a fuse. The parts cost $11.89, with spares for future repair.\n\nMy electric toothbrush was less fortunate. When its battery died, I pried open what seemed like a screwless case and could not find a way to replace the battery or to close it again without water leaking inside. I bought a new one with the same motor, controller and case.\n\nThree ordinary devices had three different outcomes. One I fixed, one I could open but not reassemble, and one I could open but should not touch. The outcome was decided by how each was designed.\n\nAs a researcher who studies digital equity , I look at how people can gain more control over everyday technology. When a $12 fix is engineered out of a product, and people are left with little option but to replace a $120 alarm or an even more expensive microwave, the cost can be a genuine budget shock. The power to decide what lasts is in the hands of companies that choose which parts can be replaced and governments that set regulations around them.\n\nWhy one worn-out part sends a whole device to the trash\n\nDebates about disposable electronics often circle around intent, with people wondering whether companies build products to fail . But intent is hard to prove , and I believe it misses the point.\n\nMy alarm’s sensor really does degrade, and the 10-year limit is meant to protect people. The waste comes from the design decision to seal the one part with a known lifespan inside a unit that is certified as a whole.\n\nIt didn’t have to be designed that way. Detectors wired into commercial fire alarm systems use carbon monoxide sensors that technicians swap out when they expire. A home version could be designed with a snap-in sensor cartridge, much like a camera battery, paired with built-in self-test diagnostics that trigger an alert if the module is not seated properly.\n\nInstead, my alarm has to be thrown out whole, joining the more than 68 million tons of e-waste the world produces annually.\n\nWhat repair laws cover, and what they miss\n\nRight-to-repair laws could help in cases like these.\n\nIn the U.S., nine states have passed right-to-repair laws for consumer electronics, and lawmakers proposed dozens more in 2026 . Most would require companies to make parts, tools and manuals available for electronics as they are currently built. That would help with my microwave but do little for my alarm or toothbrush, because the laws do not change how devices are designed.\n\nhttps://www.gettyimages.com/detail/news-photo/massachusetts-lawmakers-hold-a-hearing-regarding-the-states-news-photo/1229089385?phrase=right%20to%20repair%20&adppopup=true\n\nA review of repair policies in the U.S. and Europe in 2021 listed product design among the basic obstacles to customers repairing their electronics. Pairing the right-to-repair concept with what European policymakers call “ecodesign ,” in which products are built to be repaired, could help remove that obstacle. Essentially, if a device carries an expiration date tied to one part, that part must be replaceable. A teardown could confirm that, with no need to prove anyone’s intent.\n\nEurope is taking a step in this direction: Starting Feb. 18, 2027, the European Union will require batteries in most portable products, such as laptops and phones, to be replaceable by users.\n\nThe U.S. has mostly focused on what happens after purchase. California now charges a recycling fee on products with batteries that can’t be removed with common household tools. A Californian buying an electric toothbrush pays a little extra to cover its disposal, but the battery stays sealed inside.\n\nTo have less e-waste and lower household bills requires better designs.\n\nWhat you can do this holiday season\n\nTeaching people how to repair their devices and changing public expectations about durability are also important.\n\nAt repair cafés and similar community events, neighbors sit down with screwdrivers and soldering irons to demystify sealed-up gadgets. About half of the electronics people bring to community repair events get fixed on the spot, one study found.\n\nRepair is a quiet form of care , and we can bring some of it to the gifts we give this year.\n\nBefore you buy a gadget for someone, take a few minutes to find out how it can be fixed. Ask the store, check the maker’s website, or look the model up on iFixit, a repair advice site , and write down what you learn :\n\nWhich part will wear out first, and how long does it usually last? Often it is the battery.\n\nCan that part come out with an ordinary screwdriver? If not, consider another model.\n\nDoes the maker sell the part and offer a repair guide? Note where.\n\nJot those answers onto an index card or gift tag and tuck it in with the gift. Years from now, when something stops working, that little card could turn a trip to the landfill and a store for a replacement into a $12 fix like my microwave’s.\n\nAakash Gautam is an assistant professor at the School of Computing and Information at the University of Pittsburgh.\n\nThis article is republished from The Conversation under a Creative Commons license. Read the original article .",
-      "imageWidth": 1152,
-      "imageHeight": 648
+      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_international.jpg",
+      "imageAlt": "2027 Meeting the Moment text with a globe in the \"0\" and a striped border",
+      "body": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blogger in Riyadh, or a queer artist in Accra, whoever controls what you can say, see, and share shapes how freely you can live online.\n\nFew issues have dominated this year’s digital rights agenda quite like age verification. In Australia, we supported legal action challenging last year’s social media ban for users under 16. In the UK, we’ve continued to fight proposals seeking to regulate access to online services, from social media bans to digital ID requirements for access. In Brazil, we pushed the Data Protection Agency in charge of age assurance regulation to reject a blanket approach to age-gating obligations and to establish strong privacy protections to mitigate harms. And in the EU, we’re fighting the recently announced Kids Act alongside partners like European Digital Rights (EDRi) . Everywhere these laws pass, the result is the same: young people cut off from their communities and information they rely on, and everyone forced to hand over sensitive data just to get online. The same proposals are spreading across the U.S., too.\n\nWe also hosted a global virtual meeting to learn more about pending legislation in the Middle East, Latin America and beyond, and recently spoke to a coalition in Bosnia and Herzegovina about age verification methods and legislation. The scramble to find an effective age verification method shows us that there isn't one, and we’ll continue to urge policymakers to tackle the issues of online safety with holistic and targeted measures rather than the harmful catch-all approach they seem committed to be implementing.\n\nFree speech and digital privacy aren’t regional perks.\n\nAge verification grabbed the headlines, but it wasn’t the only way platforms gatekept what people could say. When platforms remove posts about LGBTQ+ lives or abortion care, people lose access to information they need and communities they depend on. We convened advocates and academics every month to document that censorship, we pressed platforms’ content moderation teams directly, and we weighed in once again on the use of automation and AI in content moderation .\n\nTo make sure the people most affected aren’t an afterthought, we brought a rights-first, evidence-based perspective into the rooms where global standards for online safety, speech, and surveillance are set. That included responses to the UN Special Rapporteur’s call for submissions on media censorship in Palestine , the European Commission consultation on the DSA Trusted Flagger Guidelines , and the OHCHR consultation on the protection of human rights defenders in the digital age.\n\nCentering—and standing in solidarity with—individuals whose voices are impacted by censorship is a core component of our international work. After beginning the year celebrating the long-awaited release of Alaa Abd El Fattah , we turned our focus to Osama Khalid , a Saudi doctor, Arabic Wikipedia administrator, and blogger who contributed to EFF’s HTTPS Everywhere . If you used HTTPS Everywhere to protect your browsing, you benefited from Osama’s work. Detained in July 2020, Osama has seen his sentence shift from five years to 32, then 25, and most recently 14, a discrepancy that underscores the arbitrary nature of the process. Working with ALQST and students from the University of York’s Centre for Applied Human Rights, we launched our Offline campaign and continue to call for his immediate release.\n\nOur Speaking Freely series is another way we help make sure a diverse set of voices from around the world are heard. This year’s conversations included legal scholar and author Jacob Mchangama , as well as Lina Attalah , whose independent news outlet in Egypt is now the focus of a global media freedom campaign .\n\nThe people closest to a fight know best what’s at stake, so we ground our international work in local partnerships. This year EFF’s Director of Public Interest Technology, Babette Ngene, joined the IFEX Council, further deepening our collaboration with the network; Paige Collings continued on the Board of EDRi , Europe’s largest digital rights network ; Jillian York serves on the Open Tech Fund’s advisory council ; and colleagues across EFF advised projects and events around the world.\n\nThe cancellation of this year's RightsCon, the largest annual gathering of the global digital rights community, was a loss for a movement that depends on spaces to meet freely, and a reminder of how fragile those spaces are. But the cancellation didn’t stop the community from coming together. Our team attended events like MozFest , Privacy Camp , and FIFAfrica , to discuss and organize in response to the increasing centralization of technology and discriminatory use of AI tools in policing. At the Global Gathering , we organized a meeting of activists from around the world who, like us, are working to defend those who are in prison for their speech, use, or development of technology. One major unifying thread through all these events is the idea that it's people, not tech, at the forefront of our future.\n\nOur international work also ensures that internet users and those subject to the harms of technology are empowered and aware of the potential harms they face. After all, privacy isn't just an individual concern— it's a collective one . This led to the creation of our Take Back Ctrl zine , which pulls together tips for four common situations where people can reclaim their rights and was launched at the LUmkA gallery exhibition, Privacy Index . We launched a magazine with the queer arts collective, “ Desire Lines: Encoding Queer Digital Futures ,” which pulled together the visions of seven authors who explore a digital world that dreams wilder and exists louder. Our social media initiative, LGBT Q&A , also launched a second season for people to ask EFF and other experts questions about their digital rights concerns.\n\nMoving into 2027, we know the fight for a better digital age will be complex, and there remains a perennial threat from those in power to curtail the spaces where people gather, speak, and organize, online and offline. We also know that the narratives and discourses that allow for these harms to proliferate are being replicated between countries, including the United States, which is why the fight against them must travel too.\n\nBut if there’s anything that 36 years of EFF has taught us, it's that people working together across borders can win. Everywhere we work, the goal is the same: a world where your rights don’t depend on where you live, and where you can speak, learn, and find community without a government or gatekeeper deciding for you. Join us as we work to build a more just, inclusive, and free digital world.\n\nBrazil Passes Crucial Law Stepping Up Digital Competition\n\nBrazil has just passed a powerful new Digital Markets law to rein in Big Tech ( PL 4675/2025 ). The new law will help ensure that digital markets are competitive, with more options for consumers and more space for innovation, we said in a joint statement this week urging approval...\n\nRad Gifts That Fund the Fight: EFF's Holiday Merch Guide for 2026\n\nEFF supporters are why our lawyers can sue the government when it spies on you and chills your free speech. EFF members make it possible for our technologists to build the tools to protect privacy on the streets and online. And donations to EFF are what fuels our...\n\nEuropean Commission Plan to Give Frontex Trusted Flagger Status Is A Threat to Free Speech\n\nEFF and 27 other human rights organizations called on the European Commission today to retract a dangerous proposal granting its border agency Frontex power to request that national authorities issue takedown orders for social media content and giving Frontext “trusted flagger” status under the Digital Services Act (DSA), the...\n\nWhen the Watchdogs Are Silenced: India's Crackdown on Those Documenting Online Censorship\n\nOn November 3, our colleagues at the Software Freedom Law Center, India (SFLC.in) received notifications from X that the Delhi Police had issued takedown requests targeting 42 URLs. Among the accounts and posts targeted were those belonging to SFLC.in , the Internet Freedom Foundation (IFF), and X account...\n\nIndependent Digital Media Is Not a Privilege Governments Can Revoke: The Fight to Save Egypt’s Mada Masr\n\nOn November 11, Lina Attalah, founder and editor-in-chief of the independent Egyptian news outlet Mada Masr , will face trial for the second time in just two weeks. This time, she faces charges of spreading false news, an accusation that has become one of the Egyptian government's most frequently used...\n\nEFF to Brazil’s ANPD: Data Privacy and Free Expression Must Underpin Platform Regulations\n\nThe Brazilian National Data Protection Agency (ANPD) plays a pivotal role in the regulation of digital platforms according to new legislation approved in Brazil. Throughout this year, EFF has presented comments, filed submissions, and met with the agency to emphasize crucial guardrails that the enforcement of new regulations should ensure....\n\nTurkish Crackdown On LGBTQ+ Organizations Threatens Freedom of Expression and Association\n\nWhen No ID Means No Internet: Age Verification and the Right to Access Information\n\nOla Bini Ordered to Leave Ecuador Under Obscure Accusations\n\nIn a new blow to Ola Bini’s legal guarantees, Ecuadorean authorities retained the free software developer and security expert yesterday in Quito and ordered his immediate deportation from the country. He is barred from returning to Ecuador for 10 years. According to information released by his lawyer, Bini...\n\nEU Kids Act Won't Keep the Internet Accountable and Trustworthy\n\nThe EU Commission draft law to restrict young people’s access to the internet that it presented last week will come at a high cost: it will put online services behind age gates, expand the use of intrusive age verification, and undermine the privacy of all users. The EU ...",
+      "imageWidth": 1200,
+      "imageHeight": 600
     },
     {
       "id": "87d28ff4cef3e5a9",
@@ -136,7 +137,7 @@
       "isShort": false,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-      "body": "Published 24 December 2026\n\nSome Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.\n\nCanada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.\n\nA series of cyber-attacks and outages have raised concerns in recent weeks over the security of Canadians' financial assets.\n\nCanadian media outlets have reported that some people have been unable to withdraw the exact amounts they want from their banks, or were told there was not enough cash on hand.\n\nSome said they were turned away or told that there were not enough small notes available.\n\nThe Bank of Canada said in a statement to media that demand to withdraw cash has surged \"over and above regular holiday demand\", leading some branches to run short on physical cash.\n\nIt said it is working to meet the increased demand.\n\nThe Desjardins Group, a Canadian financial services cooperative, also told the BBC it has seen higher cash demand at certain locations.\n\nIn its statement, Desjardins likened keeping cash on hand to maintaining a food and water supply in case of a power outage, but said people should \"exercise caution\".\n\n\"We welcome the federal government's efforts to better prepare Canadians for emergencies, including potential cyber threats,\" Desjardins said, adding it is important to be cautious, as keeping large amounts of cash at home also carries risks, including theft.\n\nWhy Canada is asking citizens to keep cash on hand Published 3 days ago\n\nThe Canadian Bankers Association, speaking on behalf of the industry, said that banks routinely forecast customer demand for cash and work to ensure branches and cash machines are adequately stocked, including during periods of higher demand.\n\n\"This is part of normal banking operations,\" a spokesperson said in a statement to the BBC.\n\n\"Canadians can be confident that banks have well-established processes in place to manage fluctuations in cash demand and are working to ensure customers continue to have access to cash,\" the spokesperson said.\n\nFour of Canada's six major banks - Scotiabank, Bank of Montreal, Royal Bank of Canada and Canadian Imperial Bank of Commerce (CIBC) - referred to the industry association's statement when contacted by the BBC.\n\nCash machine operators have also reported an increase in withdrawals.\n\nBill Eaton, president of RapidCash, a company that operates around 2,000 cash machines across Canada, told the BBC there has been \"a clear increase\".\n\n\"This is not a bank run and it is not a solvency issue,\" he said. \"It is a logistics issue.\n\n\"When millions of people decide at the same time to hold a few days of essential expenses in small bills, branches and ATMs that are stocked for normal demand run short of particular denominations first, especially $5, $10 and $20 bills, and deliveries take time to catch up, particularly in Christmas week.\"\n\nTinned food and long-life milk boost retail sales after 'Be Ready' campaign launch Published 20 November\n\nWe have never seen this many cyber-attacks. This is why they're happening Published 6 days ago\n\nEconomist Don Drummond told the BBC on Thursday that bank branches and cash machines typically hold a set amount of cash and can sometimes run short.\n\n\"A small number of people at precise times found cash wasn't there,\" he said.\n\nLast week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.\n\nThe uptick in cash withdrawals came after the statement, which also brought fresh attention to a checklist released this month by Ottawa to help households prepare for a natural disaster or an Artificial Intelligence-enabled digital outage.\n\nThat list included guidance on digital security and advice to keep some cash, food and water on hand for such events.\n\nThe CDIC statement heightened concerns among Canadians already worried about possible cyber-attacks. It later issued an apology for \"any confusion it caused\".\n\n\"Canadians' deposits are safe and CDIC is an important part of that protection. We protect eligible deposits should a member institution become unable to meet its financial obligations, including as a result of a cyberattack,\" it clarified.\n\nThe first CDIC statement was \"absolutely incompetent on their part\", Drummond said.\n\n\"They stated something that was true but gave absolutely no context for it.\"\n\nDrummond expects any cash shortages to be short-lived.\n\n\"And I suspect the government will clarify things and try to calm people,\" he said.\n\n[Cash machines] \"will be stuffed with a lot of cash they don't need for a little while\".\n\nRelated topics\n\nCanada",
+      "body": "Published 24 December 2026\n\nSome Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.\n\nCanada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.\n\nA series of cyber-attacks and outages have raised concerns in recent weeks over the security of Canadians' financial assets.\n\nCanadian media outlets have reported that some people have been unable to withdraw the exact amounts they want from their banks, or were told there was not enough cash on hand.\n\nSome said they were turned away or told that there were not enough small notes available.\n\nThe Bank of Canada said in a statement to media that demand to withdraw cash has surged \"over and above regular holiday demand\", leading some branches to run short on physical cash.\n\nIt said it is working to meet the increased demand.\n\nThe Desjardins Group, a Canadian financial services cooperative, also told the BBC it has seen higher cash demand at certain locations.\n\nIn its statement, Desjardins likened keeping cash on hand to maintaining a food and water supply in case of a power outage, but said people should \"exercise caution\".\n\n\"We welcome the federal government's efforts to better prepare Canadians for emergencies, including potential cyber threats,\" Desjardins said, adding it is important to be cautious, as keeping large amounts of cash at home also carries risks, including theft.\n\nWhy Canada is asking citizens to keep cash on hand Published 3 days ago\n\nThe Canadian Bankers Association, speaking on behalf of the industry, said that banks routinely forecast customer demand for cash and work to ensure branches and cash machines are adequately stocked, including during periods of higher demand.\n\n\"This is part of normal banking operations,\" a spokesperson said in a statement to the BBC.\n\n\"Canadians can be confident that banks have well-established processes in place to manage fluctuations in cash demand and are working to ensure customers continue to have access to cash,\" the spokesperson said.\n\nFour of Canada's six major banks - Scotiabank, Bank of Montreal, Royal Bank of Canada and Canadian Imperial Bank of Commerce (CIBC) - referred to the industry association's statement when contacted by the BBC.\n\nCash machine operators have also reported an increase in withdrawals.\n\nBill Eaton, president of RapidCash, a company that operates around 2,000 cash machines across Canada, told the BBC there has been \"a clear increase\".\n\n\"This is not a bank run and it is not a solvency issue,\" he said. \"It is a logistics issue.\n\n\"When millions of people decide at the same time to hold a few days of essential expenses in small bills, branches and ATMs that are stocked for normal demand run short of particular denominations first, especially $5, $10 and $20 bills, and deliveries take time to catch up, particularly in Christmas week.\"\n\nTinned food and long-life milk boost retail sales after 'Be Ready' campaign launch Published 20 November\n\nWe have never seen this many cyber-attacks. This is why they're happening Published 7 days ago\n\nEconomist Don Drummond told the BBC on Thursday that bank branches and cash machines typically hold a set amount of cash and can sometimes run short.\n\n\"A small number of people at precise times found cash wasn't there,\" he said.\n\nLast week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.\n\nThe uptick in cash withdrawals came after the statement, which also brought fresh attention to a checklist released this month by Ottawa to help households prepare for a natural disaster or an Artificial Intelligence-enabled digital outage.\n\nThat list included guidance on digital security and advice to keep some cash, food and water on hand for such events.\n\nThe CDIC statement heightened concerns among Canadians already worried about possible cyber-attacks. It later issued an apology for \"any confusion it caused\".\n\n\"Canadians' deposits are safe and CDIC is an important part of that protection. We protect eligible deposits should a member institution become unable to meet its financial obligations, including as a result of a cyberattack,\" it clarified.\n\nThe first CDIC statement was \"absolutely incompetent on their part\", Drummond said.\n\n\"They stated something that was true but gave absolutely no context for it.\"\n\nDrummond expects any cash shortages to be short-lived.\n\n\"And I suspect the government will clarify things and try to calm people,\" he said.\n\n[Cash machines] \"will be stuffed with a lot of cash they don't need for a little while\".\n\nRelated topics\n\nCanada",
       "imageWidth": 1200,
       "imageHeight": 675
     },
@@ -195,6 +196,33 @@
       "imageHeight": 675
     },
     {
+      "id": "92af7d4382dbd74c",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "summary": "This holiday season, give the gift of repairability.",
+      "contentStatus": "Freely readable article text extracted from publisher page",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "source": "Ars Technica",
+      "publisher": "Ars Technica",
+      "published": "2026-12-25T11:00:28Z",
+      "category": "Tech",
+      "region": "World",
+      "labels": [
+        "Tech",
+        "World"
+      ],
+      "sourceWeight": 5,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 1162,
+      "readingMinutes": 6,
+      "isShort": false,
+      "isBreaking": false,
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
+      "body": "This holiday season, give the gift of repairability.\n\nThis holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm.\n\nIn September, my smoke alarm announced through its speaker that it was about to expire. I had never thought about a smoke alarm perishing like a carton of milk. The alarm was a Google Nest Protect, and Google explains that its carbon monoxide sensor wears out . To meet certification standards, the whole device must be replaced 10 years after it was made. Google recommends a US$120 replacement.\n\nSo, I took the alarm apart. Inside were two circuit boards with a processor and a wireless radio, a speaker, a smoke chamber, a battery tray and a sturdy plastic shell, all in working order. Only the carbon monoxide sensor had reached the end of its life.\n\nThe sensor is a small electrochemical cell , soldered directly onto the main circuit board. I found a potential replacement online for under $10, but I did not install it. Soldering a new sensor into a device that is meant to save your life is a bad idea, even for someone handy with tools.\n\nMy $120 alarm is a small piece of a much larger household bill. American households spend about $1,767 a year on new electronics.\n\nThe consumer group PIRG estimates that repairing instead of replacing devices when parts wear out could cut what families spend on electronics and appliances by 21.6%, saving about $382 a year.\n\nThe alarm was the third household device I tried to fix this year. My microwave was the success story. When it stopped heating this summer, I safely discharged its capacitor, watched more YouTube tutorials than I would like to admit, and traced the fault to two of the door’s three microswitches and a fuse. The parts cost $11.89, with spares for future repair.\n\nMy electric toothbrush was less fortunate. When its battery died, I pried open what seemed like a screwless case and could not find a way to replace the battery or to close it again without water leaking inside. I bought a new one with the same motor, controller and case.\n\nThree ordinary devices had three different outcomes. One I fixed, one I could open but not reassemble, and one I could open but should not touch. The outcome was decided by how each was designed.\n\nAs a researcher who studies digital equity , I look at how people can gain more control over everyday technology. When a $12 fix is engineered out of a product, and people are left with little option but to replace a $120 alarm or an even more expensive microwave, the cost can be a genuine budget shock. The power to decide what lasts is in the hands of companies that choose which parts can be replaced and governments that set regulations around them.\n\nWhy one worn-out part sends a whole device to the trash\n\nDebates about disposable electronics often circle around intent, with people wondering whether companies build products to fail . But intent is hard to prove , and I believe it misses the point.\n\nMy alarm’s sensor really does degrade, and the 10-year limit is meant to protect people. The waste comes from the design decision to seal the one part with a known lifespan inside a unit that is certified as a whole.\n\nIt didn’t have to be designed that way. Detectors wired into commercial fire alarm systems use carbon monoxide sensors that technicians swap out when they expire. A home version could be designed with a snap-in sensor cartridge, much like a camera battery, paired with built-in self-test diagnostics that trigger an alert if the module is not seated properly.\n\nInstead, my alarm has to be thrown out whole, joining the more than 68 million tons of e-waste the world produces annually.\n\nWhat repair laws cover, and what they miss\n\nRight-to-repair laws could help in cases like these.\n\nIn the U.S., nine states have passed right-to-repair laws for consumer electronics, and lawmakers proposed dozens more in 2026 . Most would require companies to make parts, tools and manuals available for electronics as they are currently built. That would help with my microwave but do little for my alarm or toothbrush, because the laws do not change how devices are designed.\n\nhttps://www.gettyimages.com/detail/news-photo/massachusetts-lawmakers-hold-a-hearing-regarding-the-states-news-photo/1229089385?phrase=right%20to%20repair%20&adppopup=true\n\nA review of repair policies in the U.S. and Europe in 2021 listed product design among the basic obstacles to customers repairing their electronics. Pairing the right-to-repair concept with what European policymakers call “ecodesign ,” in which products are built to be repaired, could help remove that obstacle. Essentially, if a device carries an expiration date tied to one part, that part must be replaceable. A teardown could confirm that, with no need to prove anyone’s intent.\n\nEurope is taking a step in this direction: Starting Feb. 18, 2027, the European Union will require batteries in most portable products, such as laptops and phones, to be replaceable by users.\n\nThe U.S. has mostly focused on what happens after purchase. California now charges a recycling fee on products with batteries that can’t be removed with common household tools. A Californian buying an electric toothbrush pays a little extra to cover its disposal, but the battery stays sealed inside.\n\nTo have less e-waste and lower household bills requires better designs.\n\nWhat you can do this holiday season\n\nTeaching people how to repair their devices and changing public expectations about durability are also important.\n\nAt repair cafés and similar community events, neighbors sit down with screwdrivers and soldering irons to demystify sealed-up gadgets. About half of the electronics people bring to community repair events get fixed on the spot, one study found.\n\nRepair is a quiet form of care , and we can bring some of it to the gifts we give this year.\n\nBefore you buy a gadget for someone, take a few minutes to find out how it can be fixed. Ask the store, check the maker’s website, or look the model up on iFixit, a repair advice site , and write down what you learn :\n\nWhich part will wear out first, and how long does it usually last? Often it is the battery.\n\nCan that part come out with an ordinary screwdriver? If not, consider another model.\n\nDoes the maker sell the part and offer a repair guide? Note where.\n\nJot those answers onto an index card or gift tag and tuck it in with the gift. Years from now, when something stops working, that little card could turn a trip to the landfill and a store for a replacement into a $12 fix like my microwave’s.\n\nAakash Gautam is an assistant professor at the School of Computing and Information at the University of Pittsburgh.\n\nThis article is republished from The Conversation under a Creative Commons license. Read the original article .",
+      "imageWidth": 1152,
+      "imageHeight": 648
+    },
+    {
       "id": "1f9dc5cdfa2478cc",
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
       "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
@@ -220,34 +248,6 @@
       "body": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.\n\nWith Democrats set to take control of Congress in less than two weeks, SpaceX sought Wednesday to head off a simmering controversy over its control of Starlink internet service in Ukraine by issuing a lengthy statement on its website .\n\n“It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine,” the company said at the beginning of the statement.\n\nSpaceX has developed the consumer Starlink service over the last decade, which provides high-speed Internet from low-Earth orbit to user terminals on Earth. For government customers, SpaceX has also developed Starshield, a suite of satellite services that includes a militarized version of Starlink communications. The US government has purchased Starshield services and extended access to Ukraine, although the terms governing that access have not been publicly disclosed.\n\nA dispute over military drone use\n\nA controversy erupted in October over interruptions to Starshield service in parts of Ukraine, cutting off connectivity to drones used to defend against Russian attacks. Drones have been a key weapon used by Ukraine for both defensive and offensive purposes following Russia’s full-scale invasion of the country in February 2022.\n\nThe central question is who decided to curtail the performance of Starshield assets in Ukraine.\n\nAccounts have variously implicated SpaceX founder Elon Musk, SpaceX, the Pentagon, and the White House. Musk said that US officials control Starshield access, while defending SpaceX’s right to restrict the use of commercial Starlink service in war. Sen. Richard Blumenthal, the ranking Democrat on the Senate Permanent Subcommittee on Investigations, formally opened an inquiry on October 22. There have also been inquiries from the House Intelligence Committee’s Democratic members, particularly ranking member Jim Himes, and last week some Democratic lawmakers sought to suspend new federal funding to SpaceX while probes are ongoing.\n\nDemocrats will formally take control of the US House and Senate on January 3, after which time they may seek to compel Musk to testify or take other actions.\n\nIn its statement, SpaceX said it had supplied “tens of thousands” of user terminals to Ukraine for humanitarian relief and critical communications. The company also disclosed that, as of November, the Ukrainian government had authorized more than 350,000 commercial Starlink terminals for use in the country. SpaceX said the commercial Starlink service is intended for commercial and peaceful use, and that military use is prohibited.\n\nWhile SpaceX is working to deploy government-owned Starshield satellites (which can be used for military purposes, at the US government’s discretion), the company is offering the US government “Starshield Roaming,” which provides Starshield-like access over Starlink satellites. The Air Force Commercial Satellite Communications Office contracted with SpaceX for about 3,500 Starshield Roaming lines for Ukraine. These “Ukraine Group Service Plan” lines are expressly limited to land and sea use, and the contract states explicitly that service is not available for use on aircraft, SpaceX said.\n\nCongress has been briefed\n\n“In mid-October 2026, SpaceX learned the lines on the Ukraine Group Service Plan could be being [sic] used for drone warfare,” the company said in its statement. “To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80 mph, Ukraine’s highest road speed limit, while making minor adjustments to civilian lines already limited to 35 mph.”\n\nThese restrictions apply to the physical velocity at which a terminal can move while maintaining connectivity, rather than to the speed at which it can transmit or receive data.\n\nAccording to SpaceX, the Air Force has agreed that these changes were consistent with its contract. The company said it has “fully briefed” members of Congress from both parties. The company’s Congressional briefing document can be found here .\n\nCompany seeks an exit from controversy\n\nAfter determining that some of the affected drones were being used for defensive purposes, SpaceX said it subsequently lifted restrictions on the contracted Starshield Roaming service in areas controlled by the Ukrainian government. Restrictions remain in Russian-occupied territory, the company said.\n\nHowever, SpaceX’s statement does not specifically address a second disruption reported by Ukrainian officials on November 12 , nor does it clarify whether US government officials authorized the initial October restrictions before SpaceX implemented them.\n\nUltimately, SpaceX is seeking to remove itself from such military decisions by accelerating deployment of a separate constellation of government-owned commercial satellites, known as the Space Data Network , which its Starshield satellites are part of. The company said it anticipates this network will be fully operational in Ukraine by the end of March, and that it has prioritized launches of Starshield satellites over some of its commercial Starlink missions.\n\nThis move aims to shift responsibility for decisions about the use of these satellite communications services in Ukraine from SpaceX to the US government.",
       "imageWidth": 1152,
       "imageHeight": 648
-    },
-    {
-      "id": "f8937e73a5703e46",
-      "title": "Meeting the Moment: Standing Up to Online Intimidation",
-      "summary": "Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding Copyright to Silence Your Voice First, when someone, or a company, files a claim under the Digital Millennium Copyright Act (DMCA) and gets posted work removed, the target of the claim, such as an online creator, can file a counternotice saying that the claim was invalid and get their content restored. To counternotice, though, you have to turn over your real name and contact information, which is transmitted to the person who filed the claim. That alone can prevent some people from pushing back, as they don’t want their personal information given to someone they feel is harassing them. If this happens to you, please know that a lawyer can file a counternotice for you and provide their office contact info while keeping you anonymous. Copyright—or any IP law—should not be used as a cudgel to suppress speech or as a tool to enable harassment or retaliation. Another way people weaponize the DMCA to unmask anonymous speech is through DMCA subpoenas. These let copyright holders obtain identities of allegedly infringing internet users just by asking a court clerk—not even a judge—to issue one and attaching a copy of the infringement notice. Those subpoenas can then be sent to a service provider, such as an internet service provider (ISP) or the service, like YouTube, that you posted the content on, requesting your information. You might not even know it’s happening until it’s too late, since you aren’t the one getting the subpoena and request. How We Fight for You EFF has opposed this…",
-      "contentStatus": "Freely readable article text extracted from publisher page",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
-      "source": "Electronic Frontier Foundation",
-      "publisher": "Electronic Frontier Foundation",
-      "published": "2026-12-24T17:16:02Z",
-      "category": "Tech",
-      "region": "US",
-      "labels": [
-        "Tech",
-        "US"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 1323,
-      "readingMinutes": 7,
-      "isShort": false,
-      "isBreaking": false,
-      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_creativity.jpg",
-      "imageAlt": "2027 Meeting the Moment text with a light bulb in the \"0\" and a striped border",
-      "body": "Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful.\n\nEFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against.\n\nWielding Copyright to Silence Your Voice\n\nFirst, when someone, or a company, files a claim under the Digital Millennium Copyright Act (DMCA) and gets posted work removed, the target of the claim, such as an online creator, can file a counternotice saying that the claim was invalid and get their content restored. To counternotice, though, you have to turn over your real name and contact information, which is transmitted to the person who filed the claim. That alone can prevent some people from pushing back, as they don’t want their personal information given to someone they feel is harassing them. If this happens to you, please know that a lawyer can file a counternotice for you and provide their office contact info while keeping you anonymous.\n\nCopyright—or any IP law—should not be used as a cudgel to suppress speech or as a tool to enable harassment or retaliation.\n\nAnother way people weaponize the DMCA to unmask anonymous speech is through DMCA subpoenas. These let copyright holders obtain identities of allegedly infringing internet users just by asking a court clerk—not even a judge—to issue one and attaching a copy of the infringement notice. Those subpoenas can then be sent to a service provider, such as an internet service provider (ISP) or the service, like YouTube, that you posted the content on, requesting your information. You might not even know it’s happening until it’s too late, since you aren’t the one getting the subpoena and request.\n\nHow We Fight for You\n\nEFF has opposed this threat to free and anonymous speech for years , both by writing amicus briefs to the court and by directly representing the targets of these subpoenas. Courts have also often used precedent set by EFF cases regarding copyright, fair use, and free speech. We’ve written briefs on this issue outlining a) that the First Amendment protects anonymous speech, b) that copyright cannot be used to make an end-run around these protections and c) that these kinds of subpoenas need restrictions to keep them from threatening protected expression and privacy.\n\nIn that same time period, we have directly represented two clients who have found their right to anonymous speech under attack. In one case, we represented an anonymous Reddit commenter facing an abusive copyright claim from the Watch Tower Bible and Tract Society, the supervising body and publisher for the Jehovah’s Witnesses religious organization. Watch Tower subpoenaed Reddit for information on our client—in theory, so that it could bring a copyright lawsuit in court. But we argued that there was no copyright lawsuit that it could even bring because the alleged infringement was actually fair use. We won that case.\n\nWe are continuing that work by representing another anonymous client who became interested in the history of the Jehovah’s Witnesses organization’s public statements, and how they’ve changed over time. The client created research tools to analyze those documents and ultimately created a website, JWS Library. This allowed others to use those tools and verify their findings through an archive that included documents suppressed by the church. Our client and others discovered prophecies that had failed to come true, erasure of a leader’s disgrace, increased calls for obedience and donations, and other insights about the Jehovah’s Witnesses’ practices. They also used machine translation on a foreign-language document to help the community understand what the church was saying to different audiences and also to help understand potential changes in the organization’s attitudes towards dissent. This case is ongoing, and we will keep fighting for our client.\n\nSince Jehovah’s Witnesses have a practice of shunning members of their community who criticize or question the religion, called “disfellowshipping,” our clients could have lost relationships with their friends, family, and communities if unmasked. This specific situation exemplifies the larger concerns surrounding using copyright to unmask speech. You can easily see how repressive governments, major corporations, or rich and powerful people could abuse the DMCA process to discover critics’ identities and personal information.\n\nCopyright—or any IP law—should not be used as a cudgel to suppress speech or as a tool to enable harassment or retaliation. EFF will always advocate for laws and policy that encourage creativity, innovation, and expression and not perversions of it that suppress them. If you find yourself the target of any of these tactics or simply need information about what is happening to you, you can contact us at info@eff.org .\n\nVictory! New York Governor Vetoes Threat to the Open Web\n\nNew York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what...\n\nThe Copyright Office Belongs in a Library, Not in the President’s Hands\n\nCongress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and...\n\nEFF Launches Tool to Help People Take Control of AI\n\nJust the Links: Giving You Control Over AI Overviews\n\nA New Tactic for Copyright Trolls Emerges\n\nIt's already trivially easy to use copyright to censor critical speech. Copyright claims, either under the DMCA or through company policies like YouTube’s ContentID, provide a shortcut way to remove any content—true, parody, or simply opinion—that an institution, corporation, or public figure finds objectionable. Doing so is an assault on...\n\nRad Gifts That Fund the Fight: EFF's Holiday Merch Guide for 2026\n\nEFF supporters are why our lawyers can sue the government when it spies on you and chills your free speech. EFF members make it possible for our technologists to build the tools to protect privacy on the streets and online. And donations to EFF are what fuels our...\n\nThe Paramount-Warner Brothers Deal Could Usher in Another Age of Lost Media\n\nThere are all sorts of reasons to be against the merger of Paramount and Warner Brothers-Discovery. There's the obvious problem of increasing concentration in the already pretty-concentrated film and TV industry. People have problems with Paramount's owner Skydance interfering with its news coverage and late night comedy . But...\n\nGoogle Summaries Aren't About AI, They're About Lock-In\n\nSite-Blocking Will Not Defend IP, No Matter the Bill’s Name\n\nThere has been a raft of site-blocking bills in the latest Congress, and the latest is called the “Deterring Extraterritorial Foreign Exploitation of Networks Damaging Intellectual Property” aka the “ DEFEND IP Act .” The problem is that instead of “defending IP,” this bill will incentivize censorship, overblocking, and bad faith...\n\nCongress Has Another Site-Blocking Bill, And This One Targets VPNs\n\nCongress is taking another run at site-blocking, a deeply flawed concept that would undermine basic internet infrastructure. Rep. Darrell Issa (R-CA) has introduced the American Copyright Protection Act (ACPA), H.R. 10364 , a bill that would give copyright owners a new legal tool to block Americans’ access to foreign websites...",
-      "imageWidth": 1200,
-      "imageHeight": 600
     },
     {
       "id": "2a7682840f421fa9",
@@ -355,14 +355,14 @@
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg"
     },
     {
-      "id": "cb821fc8556d1645",
-      "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
-      "summary": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do with, another round of compromised Android devices available for purchase at major retailers like Amazon, and zero-click spyware delivered through behavioral ads . These issues are only going to get more prevalent in the coming year, but EFF is here to explain what is going on, build tools to help you protect yourself, and cut through the hyperbole to deliver sensible advice. Computer security is the linchpin of so much of how we interact with the internet. It protects our personal privacy, allows us to shop online without fear of identity theft, safeguards our ability to speak anonymously, speak privately, speak without censorship, and so much more. If these issues are important to you, join the fight and donate today . EFF is building a world where strong security is the default for everyone. Much of our security work functions quietly, in the background, like a software update that doesn’t require a restart. For example, Certbot , our tool to help website owners simplify and automate HTTPS certificate set-up and renewal on over 50 million domains , had its ten-year anniversary . When government and industry warned of issues of foundational cryptographic ciphers and called for an immediate upgrade to post-quantum cryptography late this year, the team jumped into action to explain what that means to real people and service providers, and ship the necessary changes for Certbot as well . We will continue this work into the new year to ensure Certbot remains rock-solid as the web transitions to post-quantum encryption. Computer security is the linchpin of so much of how we interact with the internet. Certbot isn’t the only free security and privacy tool EFF makes available. Privacy Badger, our tracker blocker web extension, which has over 4 million users, finally launched on the Safari web browser this fall . And Surveillance Self-Defense , our multilingual repository of personal security guidance, launched three new guides ( Privacy Considerations with AI Tools , Online Privacy for Parents and Youth , and Creating and Managing Signal Groups ) and nine updates to existing guides. When it comes to research and investigations, we released a blog…",
+      "id": "f8937e73a5703e46",
+      "title": "Meeting the Moment: Standing Up to Online Intimidation",
+      "summary": "Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding Copyright to Silence Your Voice First, when someone, or a company, files a claim under the Digital Millennium Copyright Act (DMCA) and gets posted work removed, the target of the claim, such as an online creator, can file a counternotice saying that the claim was invalid and get their content restored. To counternotice, though, you have to turn over your real name and contact information, which is transmitted to the person who filed the claim. That alone can prevent some people from pushing back, as they don’t want their personal information given to someone they feel is harassing them. If this happens to you, please know that a lawyer can file a counternotice for you and provide their office contact info while keeping you anonymous. Copyright—or any IP law—should not be used as a cudgel to suppress speech or as a tool to enable harassment or retaliation. Another way people weaponize the DMCA to unmask anonymous speech is through DMCA subpoenas. These let copyright holders obtain identities of allegedly infringing internet users just by asking a court clerk—not even a judge—to issue one and attaching a copy of the infringement notice. Those subpoenas can then be sent to a service provider, such as an internet service provider (ISP) or the service, like YouTube, that you posted the content on, requesting your information. You might not even know it’s happening until it’s too late, since you aren’t the one getting the subpoena and request. How We Fight for You EFF has opposed this…",
       "contentStatus": "Source-provided feed summary",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
       "source": "Electronic Frontier Foundation",
       "publisher": "Electronic Frontier Foundation",
-      "published": "2026-12-23T17:50:27Z",
+      "published": "2026-12-24T17:16:02Z",
       "category": "Tech",
       "region": "US",
       "labels": [
@@ -372,12 +372,12 @@
       "sourceWeight": 4,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 378,
+      "wordCount": 397,
       "readingMinutes": 2,
       "isShort": false,
       "isBreaking": false,
-      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg",
-      "imageAlt": "2027 Meeting the Moment text with crossed keys in the \"0\" and a striped border"
+      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_creativity.jpg",
+      "imageAlt": "2027 Meeting the Moment text with a light bulb in the \"0\" and a striped border"
     },
     {
       "id": "6922d7ecd8a4b35f",
@@ -1255,7 +1255,7 @@
       "isShort": false,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
-      "body": "MP Al Carns has had all of his medals stolen from his partner's home\n\nPublished 23 December 2026\n\nFormer armed forces minister Al Carns has said he has had all of his medals stolen, adding that they recognise 24 years of service and are worth more to him than their monetary value.\n\nIn a post on social media, the Birmingham Selly Oak MP and Afghanistan veteran said his Distinguished Service Order (DSO), Military Cross, OBE, and his mention in dispatches had been taken from his partner's home in Dorset on Tuesday night.\n\nDorset Police confirmed an investigation was under way into the break-in but no arrests have been made so far.\n\nLord Ashcroft, the chairman of the charity Crimestoppers, has personally offered a £50,000 reward in the hunt for the stolen medals.\n\nHe said: \"The selfish and heartless theft of a war veteran's medals representing nearly a quarter of a century of service has prompted me to step in with the offer of a £50,000 reward...\n\n\"Please share what you know anonymously about those involved and Crimestoppers will pass it on for you.\"\n\nCarns resigned from Sir Keir Starmer's government earlier this year in a row over defence spending.\n\nConservative Party leader Kemi Badenoch said the theft was appalling on many levels and a grotesque act from the morally bankrupt.\n\nCarns said the medals were \"worth more to me than their value\"\n\nSpeaking to the BBC, Carns described the break-in as \"completely gutting\".\n\nHe said: \"It looks like a couple of individuals have used something to smash a big double door, window. They have sneaked into the house. Rifled through every cupboard from top to bottom.\n\n\"They have stolen medals, watches, anything of value.\n\n\"Christmas is a time of celebration, being with family, peace, love, being together. I'm supposed to be with my kids for Christmas, I now can't, because I have to go and sort this out.\"\n\nHe added: \"Together, they are a recognition of 24 years of service and are worth more to me than their value.\"\n\nThe prime minister has been in touch with Carns following the theft of his medals, the BBC understands.\n\nMore stories from Birmingham\n\nPeople smugglers sentenced after lorry stopped Published 1 day ago\n\nThe day I carried Clint Eastwood's bags Published 2 days ago\n\nThe night of football violence outside Villa Park that took three years to unpick Published 2 days ago\n\nThe burglary was reported on Wednesday at 10:18 GMT with war medals taken from the property, a Dorset Police spokesperson added.\n\n\"The incident occurred sometime between 16:00 on Tuesday 22 December and 10.15 on Wednesday 23 December 2026.\"\n\nBrought up on an Aberdeen estate by his single mum in the 1980s, Carns joined the Royal Marines aged 19.\n\nHe went on to have a 24-year military career, though much of it is shrouded in secrecy.\n\nNow 46, he was awarded the Military Cross for gallantry displayed in Afghanistan in 2011, though the citation for his actions remains classified.\n\nThe veteran is calling on people to report any information they may have about the burglary anonymously to the charity Crimestoppers.\n\nHe said: \"I think it's an absolute disgrace. I hope these individuals are caught. I hope the full weight of the law lands on them, square and flat.\n\n\"I hope they are held accountable, and I hope it doesn't happen to anyone else.\"\n\nIn his social media post, Carns added: \"They also took an Omega with SBS on it and a Bremont with SBS engraved on the back.\"\n\nCarns posted photos of the stolen items on social media\n\nResponding on social media, Badenoch said: \"Very very sorry to hear this.\n\n\"This is appalling on so many levels. Stealing medals from veterans is a grotesque act from the morally bankrupt. What a vile thing to do at Christmas.\n\n\"Please share widely so these medals make their way back to their rightful owner.\"\n\nAdditional reporting by Joe Pike\n\nGet in touch\n\nTell us which stories we should cover in Birmingham and the Black Country\n\nFollow BBC Birmingham on BBC Sounds , Facebook , external , X , external and Instagram , external .\n\nRelated topics\n\nBirmingham\n\nVeterans\n\nDorset\n\nMore on this story\n\nCrimestoppers",
+      "body": "MP Al Carns has had all of his medals stolen from his partner's home\n\nPublished 23 December 2026\n\nFormer armed forces minister Al Carns has said he has had all of his medals stolen, adding that they recognise 24 years of service and are worth more to him than their monetary value.\n\nIn a post on social media, the Birmingham Selly Oak MP and Afghanistan veteran said his Distinguished Service Order (DSO), Military Cross, OBE, and his mention in dispatches had been taken from his partner's home in Dorset on Tuesday night.\n\nDorset Police confirmed an investigation was under way into the break-in but no arrests have been made so far.\n\nLord Ashcroft, the chairman of the charity Crimestoppers, has personally offered a £50,000 reward in the hunt for the stolen medals.\n\nHe said: \"The selfish and heartless theft of a war veteran's medals representing nearly a quarter of a century of service has prompted me to step in with the offer of a £50,000 reward...\n\n\"Please share what you know anonymously about those involved and Crimestoppers will pass it on for you.\"\n\nCarns resigned from Sir Keir Starmer's government earlier this year in a row over defence spending.\n\nConservative Party leader Kemi Badenoch said the theft was appalling on many levels and a grotesque act from the morally bankrupt.\n\nCarns said the medals were \"worth more to me than their value\"\n\nSpeaking to the BBC, Carns described the break-in as \"completely gutting\".\n\nHe said: \"It looks like a couple of individuals have used something to smash a big double door, window. They have sneaked into the house. Rifled through every cupboard from top to bottom.\n\n\"They have stolen medals, watches, anything of value.\n\n\"Christmas is a time of celebration, being with family, peace, love, being together. I'm supposed to be with my kids for Christmas, I now can't, because I have to go and sort this out.\"\n\nHe added: \"Together, they are a recognition of 24 years of service and are worth more to me than their value.\"\n\nThe prime minister has been in touch with Carns following the theft of his medals, the BBC understands.\n\nMore stories from Birmingham\n\nPeople smugglers sentenced after lorry stopped Published 2 days ago\n\nThe day I carried Clint Eastwood's bags Published 2 days ago\n\nThe night of football violence outside Villa Park that took three years to unpick Published 2 days ago\n\nThe burglary was reported on Wednesday at 10:18 GMT with war medals taken from the property, a Dorset Police spokesperson added.\n\n\"The incident occurred sometime between 16:00 on Tuesday 22 December and 10.15 on Wednesday 23 December 2026.\"\n\nBrought up on an Aberdeen estate by his single mum in the 1980s, Carns joined the Royal Marines aged 19.\n\nHe went on to have a 24-year military career, though much of it is shrouded in secrecy.\n\nNow 46, he was awarded the Military Cross for gallantry displayed in Afghanistan in 2011, though the citation for his actions remains classified.\n\nThe veteran is calling on people to report any information they may have about the burglary anonymously to the charity Crimestoppers.\n\nHe said: \"I think it's an absolute disgrace. I hope these individuals are caught. I hope the full weight of the law lands on them, square and flat.\n\n\"I hope they are held accountable, and I hope it doesn't happen to anyone else.\"\n\nIn his social media post, Carns added: \"They also took an Omega with SBS on it and a Bremont with SBS engraved on the back.\"\n\nCarns posted photos of the stolen items on social media\n\nResponding on social media, Badenoch said: \"Very very sorry to hear this.\n\n\"This is appalling on so many levels. Stealing medals from veterans is a grotesque act from the morally bankrupt. What a vile thing to do at Christmas.\n\n\"Please share widely so these medals make their way back to their rightful owner.\"\n\nAdditional reporting by Joe Pike\n\nGet in touch\n\nTell us which stories we should cover in Birmingham and the Black Country\n\nFollow BBC Birmingham on BBC Sounds , Facebook , external , X , external and Instagram , external .\n\nRelated topics\n\nBirmingham\n\nVeterans\n\nDorset\n\nMore on this story\n\nCrimestoppers",
       "imageWidth": 1200,
       "imageHeight": 675
     },
@@ -1446,7 +1446,7 @@
       "id": "ed152a8ae8f3ad18",
       "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
       "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing forward with electric cars, to the detriment of American drivers and the climate crisis. Last week, the US Congress passed legislation to ban Chinese cars until at least 2042 over national security and job concerns , with Donald Trump set to sign the law into effect. Bernie Moreno, a Republican senator and former car dealer who sponsored the bill, said that the ban would halt “predatory and massively subsidized Chinese state enterprises hellbent on the destruction of our economy” and prevent an attempt to “undermine our industries”. Continue reading...",
-      "contentStatus": "Freely readable article text extracted from publisher page",
+      "contentStatus": "Source-provided feed summary",
       "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
       "source": "The Guardian China",
       "publisher": "The Guardian",
@@ -1460,20 +1460,17 @@
       "sourceWeight": 5,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 1145,
-      "readingMinutes": 6,
-      "isShort": false,
+      "wordCount": 160,
+      "readingMinutes": 1,
+      "isShort": true,
       "isBreaking": false,
-      "imageUrl": "https://i.guim.co.uk/img/media/972fb729c16d36f28fd4fbfdc932f048a8472500/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=099562a04db654640cd1dcf5ce1b15c6",
-      "body": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis\n\nThe US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing forward with electric cars, to the detriment of American drivers and the climate crisis.\n\nLast week, the US Congress passed legislation to ban Chinese cars until at least 2042 over national security and job concerns , with Donald Trump set to sign the law into effect. Bernie Moreno, a Republican senator and former car dealer who sponsored the bill, said that the ban would halt “predatory and massively subsidized Chinese state enterprises hellbent on the destruction of our economy” and prevent an attempt to “undermine our industries”.\n\nThe sale of such cars was already restricted before the bill due to a 100% tariff on Chinese cars and a crackdown on their car software put in place under the Biden administration. The Chinese government has urged the US to “stop politicizing and weaponizing economic and trade issues” in the wake of the ban.\n\nThe US car industry has been terrified of the low-cost yet high-quality Chinese EVs that have fueled a surge in electric vehicles around the world, with one in four cars sold last year electric. Across Europe so far this year, about a quarter of car sales have been electric , while in China the proportion is even higher, at 40%.\n\n“Their cost, their quality of their vehicles is far superior to what I see in the west,” Jim Farley, the chief executive officer of Ford, has said, admitting that his trips to China to witness its burgeoning EV sector had been the “most humbling thing I have ever seen”. Last year, Farley imported an electric Xiaomi SU7 from Shanghai to use for six months and conceded that he didn’t want to return it.\n\nYet only 6% of car sales made in the US in the third quarter of this year were electric , despite rising gasoline costs due to the Iran war making fossil fuel car ownership even more expensive than it was before.\n\nAmerican automakers continue to favor large, profitable pickup trucks and SUVs that more easily injure and kill pedestrians and spew out copious pollution that fouls the air and worsens the climate crisis. Transportation, largely via the operation of cars, remains the largest sectoral contributor of planet-heating pollution in the US.\n\n“US automakers and their congressional buddies are afraid Americans will prefer better-made, higher-tech and money-saving Chinese EVs over American gas guzzlers,” said Dan Becker, director of the Safe Climate Transport Campaign at the Center for Biological Diversity and an expert in cleaner cars. “So rather than compete, they’re banning them. This is the first stop on the road to oblivion for the US auto industry.”\n\nBecker said that the decision to ban Chinese cars was “idiocy” that would allow the “big three” – Ford, General Motors and Stellantis, the parent of Chrysler – to make short-term profits on larger gasoline vehicles but then lose out in the longer term.\n\n“They are making bad judgments out of fear; they know the future is electric and they don’t know what to do,” he said. “They can sell gas guzzlers in the US for the next few years, but the rest of the world is going electric.\n\n“The biggest single step we can take to deal with climate change is switch from gasoline cars to electric, and this will make that a lot more difficult,” he added. “We have to wean ourselves off oil eventually and it would be cheaper to do that now.”\n\nThe rapid progress of China’s car industry means that even a US innovator like Tesla is now making inferior cars yet charging about $10,000 more for them than a similar Chinese EV counterpart, according to Terry Woychowski, a veteran automotive executive and engineer who is now president of Caresoft Global .\n\n“If they’re not scared, they should surely respect the threat that it poses,” Woychowski said of US automakers. “I believe it’s an existential threat; I think you need to address this. But at the end of the day, you want to be competitive and to be competitive, one thing helps is to have tough competitors. It’s a pain in the neck, but they do make you stronger.”\n\nEven though US automakers have pared back their electric car offerings in recent years, the industry insists that its ability to compete is hindered by Chinese state support for its EV companies that makes the competition unfair.\n\n“This debate was never about whether automakers in the US could compete with Chinese companies. Of course they can,” said John Bozzella, chief executive of the Alliance for Automotive Innovation, which represents almost all of the large US carmakers.\n\n“But what we have right now is auto companies competing with the entire country of China – namely its industrial policy of state-owned enterprises, heavily subsidized vehicles and unfair trade.”\n\nCritics reject this, however, pointing out that Tesla has set up in China and has taken a sizable market share there. Many automakers in the US already use parts made or assembled in China. Countries in Europe and Canada, meanwhile, have opted to limit the number of Chinese car imports rather than block them entirely.\n\nThe US ban, by comparison, risks isolating Americans from the rest of the world by offering them hulking gasoline cars that are increasingly unwanted in other countries as electric cars start to dominate.\n\n“This idea of fairness is such bullshit. The concept that there are rules in a global economy is crazy to me,” said Jason Marks, chief executive of Telo Trucks , an EV truck startup.\n\n“I’m hugely in favor of competition; the idea of fairness is just whining. Competition should drive innovation; that is what Tesla has done by going to China and competing. We don’t need to overcomplicate this – if you build shitty EVs that are far too expensive then people won’t buy them.”\n\nThe bailout of US carmakers in 2009 is one of a series of US government interventions to support its car industry, Marks pointed out, including previous tariffs to stop the import of Japanese cars, which were seen as a threat in the 1980s and 1990s as Chinese cars are viewed now.\n\n“Now we have Toyotas everywhere and they have this reputation for reliability,” said Marks. “The US should learn from history what has worked and shutting out competition has never worked. It doesn’t make sense to let Chinese cars in an unfettered way, but just declaring surrender is not the right approach.”\n\nAutomotive industry\n\nTrump administration\n\nElectric, hybrid and low-emission cars\n\nChina\n\nTravel and transport\n\nTariffs\n\nanalysis",
-      "imageWidth": 1200,
-      "imageHeight": 630
+      "imageUrl": "https://i.guim.co.uk/img/media/972fb729c16d36f28fd4fbfdc932f048a8472500/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=5827a5da77eeb0dd3764d7714b355e21"
     },
     {
       "id": "dfaa67230fdc6b3b",
       "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
       "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-      "contentStatus": "Freely readable article text extracted from publisher page",
+      "contentStatus": "Source-provided feed summary",
       "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
       "source": "BBC Business",
       "publisher": "BBC",
@@ -1487,20 +1484,17 @@
       "sourceWeight": 5,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 1064,
-      "readingMinutes": 5,
-      "isShort": false,
+      "wordCount": 14,
+      "readingMinutes": 1,
+      "isShort": true,
       "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2189/live/3ba4a3d0-feb4-11f1-9254-ef00a0bb8b1e.png",
-      "body": "To play this video you need to enable JavaScript in your browser.\n\nThis video can not be played\n\nAn off-grid Christmas means having to be \"frugal with our energy\"\n\nPublished 24 December 2026\n\nNo turkey for dinner and only putting on the Christmas tree lights when the weather is good.\n\nThese are the Christmas realities for Matthew and Charis Watkinson who have just marked 10 years living off-grid.\n\nAs their home is totally reliant on solar panels, the couple have to be frugal with their energy use so they don't have to worry about losing power on Christmas Day.\n\nBut at least they will be able to relax in their wood-fired hot tub as they enjoy the festive period.\n\nThey describe a turkey dinner with all the trimmings as too energy and labour-intensive, so have their favourite steak pie for lunch, while children Elsa, 12, and Billy, nine, opt for a prawn ring.\n\nOne of the first jobs of Christmas morning is making a fire to heat the hot tub for the children\n\n\"All the presents are second hand, from Vinted and charity shops,\" said Matthew, 49.\n\n\"There's so much out there, I can't believe charity shops turn away books and DVDs because nobody wants them.\n\n\"We are trying to inspire a fascination with books, It's better than being obsessed with their phones.\"\n\nMatthew said there would be \"very little tradition\" at their home near Newport, Pembrokeshire.\n\nThe couple lit a fire on Christmas morning to warm the hot tub, with the children then in and out of it all day.\n\nIt is made from \"old junk\" but provides them with hours of fun.\n\nThe couple have built their home bit by bit over the past decade\n\nMatthew said the family would all eat their favourite food, adding: \"We only light the Christmas tree when the kids are here and only when the weather's good enough.\n\n\"A big roast dinner went out the window a long time ago. So dropping that requirement gives us a lot more free time than we would have had before.\"\n\nBut there is work to be done around the house on Christmas Day, just like every other day.\n\nHe said: \"There's no gas pipes, there's no electricity cables, there's no telephone lines coming in, there's no waste pipes going out.\n\n\"Everything we use here has to be produced and dealt with here.\"\n\nWith the house completely reliant on solar panels, it can be challenging with the Welsh weather.\n\nMatthew added: \"These six weeks around Christmas is when it gets toughest.\n\n\"We're on a mountain which kind of collects clouds, so we've had to adapt to a life with less electricity.\"\n\nBy saving power in the run-up to the festive period, there should be enough for them all to get cosy in the snug and watch a festive movie together in the afternoon on Christmas Day.\n\nMatthew and Charis have been living off grid for 10 years\n\nIt is a life they wouldn't change for the world, having moved into their off-grid dream home during the Winter Solstice in 2016.\n\nBoth trained vets from Essex, Charis was working in the profession and Matthew had become a film extra and even had appearances in Captain America and Skyfall.\n\n\"We were kind of at a crossroads, committing to a mortgage and job, it didn't feel right,\" he said.\n\n\"So we decided to buy land somewhere beautiful to visit more than anything. But we would be here more and more, so went for it.\"\n\nThrough the Welsh government's One Planet scheme , external - which promotes environmentally friendly living - they were able to move in and turn that piece of land into a home.\n\nThe family have to be selective over when to light up their Christmas tree\n\nThey described what they moved into initially as both basic and their dream home.\n\n\"At the start, we had a horse lorry, campervan and caravan, arranged into a wagon fort,\" said Matthew.\n\n\"We had heating and hot water and just wanted to live on our land. It went from there.\"\n\nThey have built it slowly and their favourite parts now include a wood-burning stove and a cosy winter snug where they will spend much of Christmas Day.\n\n\"It's all from recycled material which helps to keep cost down,\" said Matthew.\n\n\"The average UK house price is about £275,000, but we have built this for between £30,000 and £35,000, which is insane, as it's out of junk basically.\n\n\"We have no mortgage, no debt and it's as good as anything.\"\n\nThe couple do still need an income though, but now choose jobs that give them a good work-life balance.\n\nCharis, 41, cleans at a bed and breakfast while Matthew takes odd jobs.\n\nHe joked: \"I just wish Pembrokeshire had more of a film industry.\"\n\nThe children have grown up in beautiful countryside\n\nCharis admitted they're always keeping an eye on the forecast: \"When we've got really sunny days coming up we can put the washing machine on.\n\n\"It's quite simple to work around those types of challenges.\"\n\nShe said they had had moments of thinking \"are we doing the right thing?\" but added that the thought of moving back to a conventional way of living would be \"stressful\" given the current energy crisis.\n\nDespite those fleeting moments of doubt, the family seem set to have many more Christmases in their dream off-grid home.\n\n\"The cost of all of those bills we'd have to deal with all of that,\" Charis said.\n\n\"And I mean, it's stressful thinking about it just for other people and you don't know what your bills are going to do from year to year.\n\n\"I'm just so pleased that we don't have to deal with that. Really, it just sounds terrifying.\"\n\nMatthew said: \"Christmas is a lot more than just being able to put on the same meal as everybody else that day.\n\n\"It's just about getting us together and spending time together. So that's what we've done.\"\n\nRelated topics\n\nSolar power\n\nWales\n\nCost of Living\n\nNewport\n\nChristmas\n\nMore top stories\n\nMum of boy, 6, with childhood dementia targeted by scammers raising money in her name Published 1 day ago\n\nCouple told to move caravan parked outside their flood-wrecked home Published 21 hours ago\n\nBonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her Published 1 day ago",
-      "imageWidth": 1200,
-      "imageHeight": 675
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2189/live/3ba4a3d0-feb4-11f1-9254-ef00a0bb8b1e.png"
     },
     {
       "id": "d6fcc805e3a741c0",
       "title": "Christmas shows 'our fears can be met with hope beyond measure'",
       "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
-      "contentStatus": "Freely readable article text extracted from publisher page",
+      "contentStatus": "Source-provided feed summary",
       "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo",
       "source": "BBC Business",
       "publisher": "BBC",
@@ -1514,14 +1508,11 @@
       "sourceWeight": 5,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 660,
-      "readingMinutes": 3,
-      "isShort": false,
+      "wordCount": 20,
+      "readingMinutes": 1,
+      "isShort": true,
       "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9eae/live/b0b07520-fd63-11f1-9a65-0bf1ce1069b4.jpg",
-      "body": "Rt Rev Tricia Hillas became the Bishop of Sodor and Man in 2024\n\nPublished 7 hours ago\n\nAt the heart of Christmas is a sense of hope for the future, the Isle of Man's bishop has said.\n\nTricia Hillas said it was accepted that the island was not immune to the \"huge impact of world events\", which contributed to \"what we pay at the petrol station or what we pay at the supermarkets\".\n\nThose pressures were \"a really big thing\" and added to the strain for everybody, she said.\n\nHowever, she added, Christmas celebrations did not ignore those things, but rather brought a sense that \"our fears can be met with hope beyond measure\".\n\nSome events during the year, she said, had given rise to a sense positivity for the future, including September's general election, which allowed people a \"hope of transformation\".\n\nBut she warned that while it was \"easy to run quick fixes\" in politics, sometimes that meant the nuance was lost, and it was \"very easy to jump to conclusions\" in times of uncertainty.\n\nWith calls for preparedness to face disruption on the island echoing calls made in the UK earlier this year, she said they also offered the chance to improve \"neighbourliness\" and community spirit.\n\nReflecting on the Christmas season itself, the bishop said: \"There's something for me about Christmas that grows and changes as we do.\n\n\"I'm always sorry when adults say all of Christmas is for the children.\n\n\"Absolutely it is, it really is. But I also think there's a way of finding Christmas for us, you know, individually.\"\n\nBishop Tricia Hillas has been taking part in carol service and events across the island throughout Decemeber\n\nShe said to be approaching her second Christmas without her husband, Andrew, who died of cancer in June 2025, \"felt very strange\".\n\n\"I think there's something about a first Christmas [after] we've lost someone,\" she said.\n\n\"For me it was kind of getting through it really. And it's the second Christmas... you are thinking, 'Oh, actually, he really isn't here'.\n\n\"All the usual things that I would have done just didn't carry the same.\"\n\nAnd it was an origami angel made by a friend arriving in the post, she said, that helped to change that outlook.\n\n\"That was the first decoration in my house that went up, and it's the simplest thing, but it just for me unlocked Christmas for me.\n\n\"Christmas has a very different tone for me this year, but it's what Christmas is like this year.\n\n\"It might not be what Christmas is like next year, and it's not what Christmas was like five years ago.\n\n\"And I think there's something about Christmas having that capacity to breathe and expand with us, and to contract and just be a bit more tiny.\"\n\nShe said that was something that \"can be true for any of us who choose it\".\n\n\"So keeping Christmas is, for me, about where am I now? Where is God now?\n\n\"That's the heart of it, actually, that God comes into our lives however they are, bringing that hope, taking up all our fears and our concerns and the uncertainties.\"\n\n\"Every generation has its hopes and its fears, each of us do too,\" she said.\n\n\"The truth is that the Christmas story doesn't ask us to pretend that our concerns don't exist.\n\n\"But it does tell us that our fears can be met with hope beyond measure.\"\n\nGet in touch\n\nTell us which stories we should cover on the Isle of Man\n\nRead more stories from the Isle of Man on the BBC, watch BBC North West Tonight on BBC iPlayer and follow BBC Isle of Man on Facebook , external and X , external .\n\nRelated topics\n\nChristmas\n\nCommunity\n\nCost of Living\n\nMore like this story\n\n'The Christmas light can never be extinguished' Published 25 December 2025\n\nNew Bishop of Sodor and Man enthroned Published 16 November 2024\n\nRelated internet links\n\nDiocese of Sodor and Man",
-      "imageWidth": 1200,
-      "imageHeight": 675
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eae/live/b0b07520-fd63-11f1-9a65-0bf1ce1069b4.jpg"
     },
     {
       "id": "b39374e305c57484",
@@ -1862,6 +1853,29 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b0c/live/1c1e5db0-fed4-11f1-839e-310ed0f73c2d.jpg"
     },
     {
+      "id": "65e8fa3409c157e3",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T20:12:52Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 18,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "919fb3defa5ebb92",
       "title": "Clark to stay at Gloucester until 2030",
       "summary": "Gloucester Rugby lock Arthur Clark signs a new deal that will keep him at the club until 2030.",
@@ -1885,6 +1899,29 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07d8/live/d6ccc400-fedc-11f1-9964-5fae67907ab3.jpg"
+    },
+    {
+      "id": "b33d51b6ddb9adc6",
+      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+      "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T19:12:43Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 15,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
     },
     {
       "id": "4d6aa643e9b53af8",
@@ -2466,29 +2503,6 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg"
-    },
-    {
-      "id": "3ea3c90e718370ae",
-      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-      "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T08:54:51Z",
-      "category": "Politics",
-      "region": "US",
-      "labels": [
-        "Politics",
-        "US"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 20,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
     },
     {
       "id": "29d633a70d215a2b",
@@ -3598,6 +3612,29 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2cd/live/03848cb0-fb06-11f1-857b-116d6e26972c.jpg"
     },
     {
+      "id": "e0bc62b71b868024",
+      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+      "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "publisher": "DW",
+      "published": "2026-12-25T20:54:00Z",
+      "category": "Politics",
+      "region": "Africa",
+      "labels": [
+        "Politics",
+        "Africa"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 24,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "59f399b06beaaba7",
       "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
       "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
@@ -3670,6 +3707,29 @@
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg"
     },
     {
+      "id": "19866712527fcd1c",
+      "title": "Saudi pop music is thriving — but for the right reasons?",
+      "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "publisher": "DW",
+      "published": "2026-12-25T18:30:00Z",
+      "category": "Politics",
+      "region": "Europe",
+      "labels": [
+        "Politics",
+        "Europe"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 35,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "af009d4fe8cfd50d",
       "title": "Four big derbies in Irish Premiership on Boxing Day",
       "summary": "BBC Sport NI looks at all six of the Irish Premiership's Boxing Day fixtures.",
@@ -3692,6 +3752,30 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f52/live/a7f8c7e0-fe1a-11f1-8a12-ff4890b186c7.png"
+    },
+    {
+      "id": "d6b8a23b880fbc95",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-25T21:01:04Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 23,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg"
     },
     {
       "id": "b709e76ffc38e67e",
@@ -3764,6 +3848,53 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10df/live/a8b50b60-febc-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "333b2ac7090b6a4f",
+      "title": "UK homeless remain on streets despite PM’s festive pledge",
+      "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T20:56:10Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 21,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "b65c300ff8aa534e",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-25T21:15:05Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 20,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
     },
     {
       "id": "cb22b719e2dde4f4",
@@ -3862,6 +3993,30 @@
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg"
     },
     {
+      "id": "489d0a241f716eaf",
+      "title": "UK sees one of its mildest Christmas Days on record",
+      "summary": "After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-25T19:24:16Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 22,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6521/live/ee52d640-0095-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
       "id": "c2146c0a652c05bc",
       "title": "US AI regulations, from principles to (a lack of) actions",
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
@@ -3884,6 +4039,29 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
+    },
+    {
+      "id": "18ec1e2a739a5bd5",
+      "title": "Nigeria: Christmas Day stampede leaves many dead",
+      "summary": "Police are investigating whether the deadly gathering in Nigeria's Cross River State, an alleged food drive, was planned or the product of misinformation.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "publisher": "DW",
+      "published": "2026-12-25T18:50:00Z",
+      "category": "Politics",
+      "region": "Africa",
+      "labels": [
+        "Politics",
+        "Africa"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 23,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
     },
     {
       "id": "0e7a2938ab773168",
@@ -3958,6 +4136,52 @@
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg"
     },
     {
+      "id": "b1484f44d2867a3b",
+      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T20:51:52Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 13,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "024a2760ceddd63b",
+      "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+      "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "publisher": "DW",
+      "published": "2026-12-25T18:28:00Z",
+      "category": "Politics",
+      "region": "Europe",
+      "labels": [
+        "Politics",
+        "Europe"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 23,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "cc7baa08618afa94",
       "title": "Are female athletes being left behind in battle for brand power?",
       "summary": "Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.",
@@ -4006,6 +4230,29 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
     },
     {
+      "id": "8a22cedc3197cd01",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T20:18:38Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 12,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "ddea0d6d12f3545e",
       "title": "Slate starts truck production, says deliveries will start in 2026",
       "summary": "Now it’s time to see how many of those preorders turn into real orders.",
@@ -4052,6 +4299,53 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://i.guim.co.uk/img/media/33d8cdd1aa2b4213dedeb9ba598e348934beedb1/469_0_3291_2634/master/3291.jpg?width=700&quality=85&auto=format&fit=max&s=60ac0441b526d5701f2a667b1bd5260a"
+    },
+    {
+      "id": "9e74c158b9421e17",
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T19:45:43Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 14,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "99f72bf08e21b1d0",
+      "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
+      "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-25T19:25:43Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 17,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg"
     },
     {
       "id": "59d608ceef7491b1",
@@ -4150,6 +4444,53 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png"
     },
     {
+      "id": "4c488144c9e4db0a",
+      "title": "Strictly Come Dancing crowns its Christmas champions",
+      "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-25T18:38:38Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 17,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg"
+    },
+    {
+      "id": "6ef1365140ba1536",
+      "title": "How is Iran exporting oil despite the US naval blockade?",
+      "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T18:18:20Z",
+      "category": "Politics",
+      "region": "Middle East",
+      "labels": [
+        "Politics",
+        "Middle East"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 16,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "f7724001c7b5784a",
       "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
       "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional Christmas Day service at Sandringham as she recovered from the flu . Charles warned against allowing the “white heat of technology” to eclipse the “light of humanity”. He also said that in his travels he had encountered those reaching out to help others in need – the very essence of being human – and something that cannot be “written in computer code or embedded in a microchip”. Continue reading...",
@@ -4198,6 +4539,30 @@
       "imageUrl": "https://fastly.restofworld.org/uploads/2026/12/Malawi_AI_Farmers-scaled.jpg?width=380&dpr=2&crop=16:9"
     },
     {
+      "id": "1979b97c9def33dc",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-25T19:26:38Z",
+      "category": "Politics",
+      "region": "Africa",
+      "labels": [
+        "Politics",
+        "Africa"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 13,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
+    },
+    {
       "id": "6117d1b7570ab2d3",
       "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
       "summary": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF joined the Digital Defense Fund (DDF) in filing a friend-of-the-court brief to protect that information lifeline. The brief, submitted to the U.S. Court of Appeals for the Eighth Circuit in Mayday Health v. Rhoden , argues that enforcing a South Dakota law against “advertising” information about abortion would violate Section 230 of the Communications Decency Act and the First Amendment. The law, H.B. 1274 , threatens the online speech rights of advocacy and education groups who provide information and resources about reproductive healthcare. The law makes it a felony to “dispense, distribute, sell, or advertise ” anything for the purpose of “an unlawful abortion.” South Dakota wants to enforce the advertising ban against groups that merely provide information about medication abortion, including information shared online. Mayday Health is one of those groups. Mayday is a non-profit that provides education about medication abortions and how to access them in the United States. It shares information offline and online, where its website is a huge part of how it reaches people. Mayday does not sell, dispense, or distribute any medication itself—it simply provides information and links to external healthcare providers. By going after websites like Mayday’s, South Dakota is trying to censor and criminalize protected speech by claiming it encourages or facilitates a crime. Mayday Health has been targeted by South Dakota in the past, before H.B. 1274 was passed. Last year, South Dakota’s Attorney General Marty Jackley sued them over billboards that read “Pregnant? Don’t want to be?” and pointed people to Mayday’s website. That dispute settled in March 2026. Weeks later, the governor signed H.B. 1274 into law, and his press release tied the new law to the Mayday fight. Mayday, along with South Dakota attorney Nancy Turbak Berry, sued the state’s governor and attorney general to block enforcement of H.B. 1274. The trial court granted a preliminary injunction, barring South Dakota from enforcing the law against Mayday and Turbak while the litigation proceeds. The state then appealed to the Eighth Circuit. In our amicus brief, EFF and DDF offered two main arguments…",
@@ -4221,6 +4586,76 @@
       "isBreaking": false,
       "imageUrl": "https://www.eff.org/files/banner_library/04_stopcensoringabortion-07.png",
       "imageAlt": "A hand holding a mifepristone pill, with access denied symbols in the background"
+    },
+    {
+      "id": "3cfdfc602116cfe6",
+      "title": "Stampede at Nigeria Christmas charity event kills 19",
+      "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T17:57:12Z",
+      "category": "Politics",
+      "region": "Africa",
+      "labels": [
+        "Politics",
+        "Africa"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 15,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "1bf39c0520fdc3b8",
+      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "summary": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T17:51:58Z",
+      "category": "Politics",
+      "region": "Middle East",
+      "labels": [
+        "Politics",
+        "Middle East"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 19,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "6d20918d278e31c1",
+      "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+      "summary": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were denied timely treatment in the last year, the Guardian can reveal. The NHS target is for at least 85% of patients to wait no more than 62 days from referral to starting treatment. Beginning care rapidly is crucial, as every four-week delay reduces patient survival by an average of 10%. Continue reading...",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+      "source": "The Guardian UK",
+      "publisher": "The Guardian",
+      "published": "2026-12-25T18:06:22Z",
+      "category": "Politics",
+      "region": "UK",
+      "labels": [
+        "Politics",
+        "UK"
+      ],
+      "sourceWeight": 3,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 99,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://i.guim.co.uk/img/media/d014a6918a0dae17085d33af2d5696edf8a7f50e/0_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f0f397da16504069d488af88e4b51051"
     },
     {
       "id": "c1a8c16be663179d",
@@ -4248,6 +4683,29 @@
       "imageAlt": "Reform 702 text with rainbow coming out of a spying eye"
     },
     {
+      "id": "358c51d4573da1f8",
+      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "summary": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T18:45:31Z",
+      "category": "Politics",
+      "region": "Middle East",
+      "labels": [
+        "Politics",
+        "Middle East"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 9,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "597897af74fabfb6",
       "title": "Who am I? Plus today's other quizzes",
       "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -4272,6 +4730,53 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
     },
     {
+      "id": "648dda62b4065797",
+      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "summary": "Israeli strikes leave widespread destruction across Gaza",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T19:15:44Z",
+      "category": "Politics",
+      "region": "Middle East",
+      "labels": [
+        "Politics",
+        "Middle East"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 7,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "89dbe134e662948f",
+      "title": "Christmas in Gaza: Wishes of peace and justice for all",
+      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+      "source": "UN News",
+      "publisher": "UN News",
+      "published": "2026-12-25T12:00:00Z",
+      "category": "Politics",
+      "region": "Middle East",
+      "labels": [
+        "Politics",
+        "Middle East"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 43,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNNews_Gaza_Christmas_Eve_03.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "ee2f50d8dadd428f",
       "title": "Yemen: Women forced into roadside births amid funding cuts",
       "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
@@ -4294,6 +4799,30 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg"
+    },
+    {
+      "id": "249ca722468966b0",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-25T17:42:42Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 18,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "id": "aeaae8e821954537",
@@ -4343,6 +4872,30 @@
       "isBreaking": false
     },
     {
+      "id": "653a7d826b241fc5",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-25T16:09:00Z",
+      "category": "Politics",
+      "region": "Middle East",
+      "labels": [
+        "Politics",
+        "Middle East"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 20,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
       "id": "09cbfca3646b7fad",
       "title": "Ars Technica's top video games of 2026",
       "summary": "Wait, were there games released this year that weren't GTA VI ?",
@@ -4389,576 +4942,13 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=700&quality=85&auto=format&fit=max&s=11ef4987b3aa76941fcf2fcec8ebbe36"
-    },
-    {
-      "id": "e44fb2d51c11ec3b",
-      "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-      "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T15:33:54Z",
-      "category": "Tech",
-      "region": "World",
-      "labels": [
-        "Tech",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 20,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "2fcfc2164f723743",
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T15:10:00Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 17,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "a9538a296f9092d5",
-      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
-      "summary": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&&&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
-      "source": "BBC Rugby Union",
-      "publisher": "BBC",
-      "published": "2026-12-21T22:01:00Z",
-      "category": "Sports",
-      "region": "England",
-      "labels": [
-        "Sports",
-        "England"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 14,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/358a/live/3b36cd00-f9b5-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "e73af17437c83c20",
-      "title": "Europe’s far right says it is saving Christmas; but from whom?",
-      "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T15:11:51Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 16,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "1274fccabbdb00d3",
-      "title": "Iran: Victims without justice one year after protests",
-      "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "publisher": "DW",
-      "published": "2026-12-25T13:20:00Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 23,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "1ce71a4f031f3da6",
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T14:29:32Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 19,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "5f18809730b9d66f",
-      "title": "Watch: The King's Christmas message in full",
-      "summary": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T15:10:04Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 15,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bcf/live/42ca33d0-0078-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "ed6753bc103a8d26",
-      "title": "Georgia's surrogacy industry is booming, but at what cost?",
-      "summary": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "publisher": "DW",
-      "published": "2026-12-25T10:51:00Z",
-      "category": "Politics",
-      "region": "Europe",
-      "labels": [
-        "Politics",
-        "Europe"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 34,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "00c171518abad897",
-      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of Brent crude slipped by about 3% on Wednesday to $91.01 a barrel, ending a five-day run of rising prices that had lifted it from $83.10 a week ago. Continue reading...",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-      "source": "The Guardian Business",
-      "publisher": "The Guardian",
-      "published": "2026-12-23T14:22:17Z",
-      "category": "Economics",
-      "region": "US",
-      "labels": [
-        "Economics",
-        "US"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 84,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/164_70_1288_1030/master/1288.jpg?width=700&quality=85&auto=format&fit=max&s=872602ae3d39f5567b6f21af7c80e4fe"
-    },
-    {
-      "id": "e7c8d3e145adc493",
-      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-      "summary": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T14:15:09Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 18,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "fa947b3031507a09",
-      "title": "Camilla misses traditional service at Sandringham due to flu",
-      "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T14:18:05Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 16,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a9b/live/08c6f660-004f-11f2-a018-bd4753dcd909.jpg"
-    },
-    {
-      "id": "f2f4e49af6741979",
-      "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
-      "summary": "A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
-      "source": "NPR Business",
-      "publisher": "NPR",
-      "published": "2026-12-23T23:27:39Z",
-      "category": "Economics",
-      "region": "US",
-      "labels": [
-        "Economics",
-        "US"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 28,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089989"
-    },
-    {
-      "id": "16be9f7038d1f534",
-      "title": "Russia says ceasefire holding as both sides report thousands of violations",
-      "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T13:23:27Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 20,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "f0c1b9afd6ebedfb",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T13:03:48Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 19,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png"
-    },
-    {
-      "id": "678a0b373fdaab9f",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T13:26:26Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 18,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
-    },
-    {
-      "id": "6d9102b0ee625f1c",
-      "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
-      "summary": "The pope said he hoped the \"peace of Christmas\" would spread around the world and warned of the dangers of artificial intelligence.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "publisher": "DW",
-      "published": "2026-12-25T12:30:00Z",
-      "category": "Politics",
-      "region": "Europe",
-      "labels": [
-        "Politics",
-        "Europe"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 22,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "4d64d35a457fe23f",
-      "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
-      "summary": "A Christmas ceasefire was still holding as of Friday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "publisher": "DW",
-      "published": "2026-12-25T10:03:00Z",
-      "category": "Politics",
-      "region": "Europe",
-      "labels": [
-        "Politics",
-        "Europe"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 33,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "2c975b38d75d369e",
-      "title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T12:02:24Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 25,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg"
-    },
-    {
-      "id": "d34e2dcc94ed4138",
-      "title": "Sydney records coldest Christmas in 14 years",
-      "summary": "Syndey sees one of the coldest Christmas Day in years after heavy rainfall in the state of New South Wales. Destructive weather also left thousands without power.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "publisher": "DW",
-      "published": "2026-12-25T11:05:00Z",
-      "category": "Politics",
-      "region": "Europe",
-      "labels": [
-        "Politics",
-        "Europe"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 27,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "c0715d651dd3ad8b",
-      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T12:38:55Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 17,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "dcec157415a9eed6",
-      "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
-      "summary": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T12:20:19Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 19,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "249ca722468966b0",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T13:00:11Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 18,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "1d690b82b1c0591c",
-      "title": "Ignore talk of a divided society, Archbishop of Canterbury says",
-      "summary": "Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more \"inspiring\" story about ourselves.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T12:09:34Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 19,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40c0/live/35f14e50-005a-11f2-a018-bd4753dcd909.png"
-    },
-    {
-      "id": "6f03ffb448055ef6",
-      "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-      "summary": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T12:05:58Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 17,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
     }
   ],
   "sourceStatus": [
     {
       "source": "BBC News",
       "ok": true,
-      "items": 27
+      "items": 28
     },
     {
       "source": "BBC Politics",
@@ -5188,23 +5178,31 @@
       "title": "Watch: The King's Christmas message in full",
       "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo",
       "description": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3bcf/live/42ca33d0-0078-11f2-857b-116d6e26972c.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8d20/live/903105e0-008c-11f2-b462-6bbda1ac84cb.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
     },
     {
-      "title": "Camilla misses traditional service at Sandringham due to flu",
-      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
-      "description": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8a9b/live/08c6f660-004f-11f2-a018-bd4753dcd909.jpg",
+      "title": "Strictly Come Dancing crowns its Christmas champions",
+      "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
+      "description": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg",
       "imageWidth": 1024,
-      "imageHeight": 576
+      "imageHeight": 575
     },
     {
       "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-      "description": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
+      "description": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 575
+    },
+    {
+      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+      "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o",
+      "description": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg",
       "imageWidth": 1024,
       "imageHeight": 575
     },
@@ -5233,26 +5231,10 @@
       "imageHeight": 576
     },
     {
-      "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo",
-      "description": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ae5d/live/bb007490-ffec-11f1-83aa-1be806eb3ef7.png",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
-      "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
-      "description": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
-      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
-      "description": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7a49/live/f7c090a0-002c-11f2-857b-116d6e26972c.jpg",
+      "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
+      "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno",
+      "description": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
     },
@@ -5260,9 +5242,9 @@
       "title": "The 26 best sports photos of 2026 - and the stories behind them",
       "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo",
       "description": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c727/live/ad3e1900-0048-11f2-83aa-1be806eb3ef7.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ea40/live/aa0300b0-0094-11f2-83aa-1be806eb3ef7.jpg",
       "imageWidth": 1024,
-      "imageHeight": 576
+      "imageHeight": 682
     },
     {
       "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
@@ -5281,18 +5263,50 @@
       "imageHeight": 576
     },
     {
-      "title": "UK records its mildest Christmas Day morning on record",
+      "title": "UK sees one of its mildest Christmas Days on record",
       "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo",
-      "description": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f4fc/live/67d090e0-0067-11f2-b462-6bbda1ac84cb.jpg",
+      "description": "After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6521/live/ee52d640-0095-11f2-83aa-1be806eb3ef7.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
     },
     {
-      "title": "Ignore talk of a divided society, Archbishop of Canterbury says",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo",
-      "description": "Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more \"inspiring\" story about ourselves.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/40c0/live/35f14e50-005a-11f2-a018-bd4753dcd909.png",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
+      "description": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+      "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 575
+    },
+    {
+      "title": "Camilla misses traditional service at Sandringham due to flu",
+      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
+      "description": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8a9b/live/08c6f660-004f-11f2-a018-bd4753dcd909.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+      "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+      "imageWidth": 1024,
+      "imageHeight": 575
+    },
+    {
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+      "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
       "imageWidth": 1024,
       "imageHeight": 575
     },
@@ -5303,22 +5317,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/14f8/live/188234f0-0065-11f2-a06d-cf1182b337bc.png",
       "imageWidth": 1024,
       "imageHeight": 575
-    },
-    {
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-      "description": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-      "imageWidth": 1024,
-      "imageHeight": 575
-    },
-    {
-      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o",
-      "description": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
     },
     {
       "title": "Download now",
@@ -5388,10 +5386,10 @@
   "bbcTopStoriesStatus": {
     "source": "BBC News",
     "feedUrl": "https://feeds.bbci.co.uk/news/rss.xml",
-    "checkedAt": "2026-12-25T15:41:41.642267Z",
+    "checkedAt": "2026-12-25T21:17:57.455197Z",
     "available": true,
     "fresh": true,
-    "fetchedAt": "2026-12-25T15:41:41.642267Z"
+    "fetchedAt": "2026-12-25T21:17:57.455197Z"
   },
   "policies": {
     "topPublisherCap": 2,
