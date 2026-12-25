@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T00:12:22.289694Z",
+  "generatedAt": "2026-12-25T05:56:02.873535Z",
   "topStoryIds": [
-    "797528e1e049f59b",
+    "71c5e79df25a32e1",
     "1f9dc5cdfa2478cc",
     "87d28ff4cef3e5a9",
     "e0e170a9eae0c347",
@@ -12,10 +12,11 @@
   ],
   "sectionStoryIds": {
     "Politics": [
+      "71c5e79df25a32e1",
       "797528e1e049f59b",
       "2a7682840f421fa9",
       "021c088df687e554",
-      "e142e33259df5156"
+      "40505a6257528976"
     ],
     "Tech": [
       "1f9dc5cdfa2478cc",
@@ -32,7 +33,6 @@
       "f766310a2d3a23f3"
     ],
     "Sports": [
-      "0c740c3a83e2f072",
       "e44b5b1a75c15f69",
       "87e51c0b0e3e4c5a",
       "949c7c0b974480aa",
@@ -43,12 +43,13 @@
       "fba0ec4512c14388",
       "e2eabd2336a24e2f",
       "65e5cc647fb721eb",
-      "70ecd2fa1c38a548"
+      "70ecd2fa1c38a548",
+      "e6844ef3409d3a63"
     ],
     "Editorial": [
+      "f7b94d53d5012fda",
       "032033fa85da9872",
       "2d6280351fad2b73",
-      "32ae1dc9c3a107ca",
       "78c00955be9df1fd",
       "90e7ab0d1ccd6cec",
       "155a8b5d0824b1e5",
@@ -59,29 +60,29 @@
   },
   "stories": [
     {
-      "id": "797528e1e049f59b",
-      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-      "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
+      "id": "71c5e79df25a32e1",
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur. It was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work. Continue reading...",
       "contentStatus": "Freely readable article text extracted from publisher page",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
       "source": "The Guardian China",
       "publisher": "The Guardian",
-      "published": "2026-12-24T21:41:34Z",
+      "published": "2026-12-25T05:00:46Z",
       "category": "Politics",
-      "region": "US",
+      "region": "China",
       "labels": [
         "Politics",
-        "US"
+        "China"
       ],
       "sourceWeight": 5,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 783,
-      "readingMinutes": 4,
+      "wordCount": 618,
+      "readingMinutes": 3,
       "isShort": false,
       "isBreaking": false,
-      "imageUrl": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4eddfc6258704c834b7d3d330c8bff42",
-      "body": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks\n\nDonald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment.\n\nThe new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO.\n\n“I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News in a phone interview. “I’m not going to do a veto.”\n\nThe US president also said he will decide in the “next couple of weeks” whether to launch any military operations against Cuba , amid increasing talk in Washington over possible action against the Caribbean island that is grappling with a dire economy.\n\nTrump gave a characteristically ambiguous response when asked about US initiation of or involvement in overseas conflict – yet if genuine it indicated that any such military action in Cuba is not absolutely imminent.\n\n“We don’t know, but over the next couple of weeks we’ll figure it out,” Trump said in a Christmas Eve phone call from his Mar-a-Lago residence with the network TV news channel. He added that “nobody knows” whether some sort of US military intervention in Cuba might precipitate a change in that country’s communist leadership.\n\nMeanwhile, the latest US legislation over chip technology gives Congress power over advanced chip exports and imposes new regulations for businesses to track their chips to combat smuggling. It also requires US allies to restrict more sales of chipmaking equipment after it emerged that China was able to access prohibited American products through third countries.\n\nDespite Congress’ overwhelming approval of the bill, some analysts warned that it could usher in a new era of tensions with Beijing, as well as with the European Union.\n\nChina warned that it would respond to the new bill after accusing the US of an “abuse” of export controls and “overstretching the concept of national security”.\n\n“China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises,” a Chinese foreign ministry spokesperson said.\n\nThe Chinese embassy in Washington DC repeated previous calls for the US to stop “politicizing and weaponizing” trade and technology issues between the two countries and to call a halt to the latest legislation in process.\n\nThe new law will also affect US allies, including the Netherlands and Japan, home to major suppliers of chipmaking equipment.\n\nThe EU – which has said it shares the US aim of “preventing technological leakage” and the misuse of advanced tech, but that the US strategy was not “appropriate” between partners – had said on Tuesday it was ready to take “necessary steps” to protect its interests.\n\n“Our focus now is to coordinate closely with our member states, engage with the US and we keep all options on the table to protect our legitimate EU interests,” a European Commission spokesperson, Olof Gill, said in Brussels. Gill did not say what countermeasures Brussels might take.\n\nTrump’s indication that he would sign the new US bill came one day after the US and China agreed to extend a trade truce for another six months.\n\nThe Busan agreement, first struck in October 2025 following a bilateral meeting between Trump and Xi Jinping, in South Korea, saw Washington and Beijing agree to keep the tariff rate low and ease export restrictions, such as on China’s rare earth products.\n\nAs the race for AI progresses and Sam Altman, the OpenAI CEO, continues to call for more comprehensive federal oversight of the artificial intelligence industry, Democrats and Republicans have shown Trump that they are not aligned with his more freewheeling stance.\n\nLyle Goldstein, an international affairs fellow and China specialist at Brown University, warned it could presage a downturn in relations between Washington and Beijing, which he said had “stabilized” as a result of the encounters between the two leaders after tensions escalated during Joe Biden’s presidency.\n\n“It’s fair to say that Democrats are the hawks on China now and bashing China is popular and helps people get elected,” he said. But he added: “It should be common sense that in a nuclear-armed world that great powers need to find a way to get along.”\n\nTrump on Thursday said he would sign the legislation “soon, as it gets sent to me” even though it is expected to increase friction between Washington and Beijing.\n\nReuters and the Associated Press contributed reporting\n\nDonald Trump\n\nChina\n\nCuba\n\nAI (artificial intelligence)\n\nUS Congress\n\nJensen Huang\n\nXi Jinping\n\nnews",
+      "imageUrl": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b2dc3732e81e36668586331317acf5ad",
+      "body": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019\n\nIn one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur.\n\nIt was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work.\n\nCamera traps also photographed a second all-white panda – a cub pictured near its mother – in 2024.\n\nThe team’s seven-year study involved deploying 135 cameras around the park, which yielded hundreds of photos and videos of the original white panda and just a few of the second, even more elusive individual. The most recent images of the older white panda, whose fur has become slightly darker over time, date from April this year.\n\n“It’s amazing that this animal survived,” said Tim Caro, a professor in the University of Bristol’s school of biological sciences, who was not involved in the work.\n\nThe regular black and white colouring of giant pandas is thought to break up their visible outline against the backdrop of their dense forest habitat. Lacking that camouflage, this more conspicuous individual may have faced a greater-than-normal threat, especially as a youngster, from predators such as leopards and black bears, said Caro.\n\nThe researchers’ work “really illustrates the capacity the natural world still has to surprise us”, said Paul De Ornellas, the UK chief adviser on wildlife at the World Wide Fund for Nature (WWF), also not involved in the study.\n\nThere are an estimated 1,800 giant pandas in the wild in China, and the Chinese government said in 2021 that the bears were no longer endangered .\n\nThe Chinese researchers could not tell exactly why the two white pandas did not have the colouring typical for their species, though a group of rare brown and white pandas in a separate population owe those markings to a mutated gene .\n\nDou said she was worried about the risks faced by all-white pandas in the wild, and that any genetic mutations might also give rise to health problems for these bears. She and her colleagues plan to gather genetic material from the pandas’ faeces for further study.\n\nCaro said the older of the two white pandas was probably an albino because its pink eyes were clearly visible in the pictures, adding: “That’s normally a giveaway.” Genetic analysis could confirm this.\n\nafter newsletter promotion\n\nIn 2013, a study revealed that a famous western lowland gorilla called Snowflake, who had lived at a zoo in Spain, was born an albino as a result of inbreeding. He was probably the offspring of a pair of related gorillas, most likely an aunt and nephew or an uncle and niece.\n\nInbreeding has been documented in giant pandas before . “We have hypothesised about that but we need more evidence,” said Dou of the white pandas.\n\nThankfully, the Wolong population, to which the two white individuals belong, is a large, generally healthy group, said Dr Binbin Li at Duke Kunshan University, who was not involved in the study.\n\nBiological samples from the pandas, if ever obtained, could help to establish the likelihood of other members of their population inheriting the all-white trait. “There could be more out there,” said Li.\n\nGiant pandas\n\nWildlife\n\nMammals\n\nConservation\n\nChina\n\nAsia Pacific\n\nnews",
       "imageWidth": 1200,
       "imageHeight": 630
     },
@@ -135,7 +136,7 @@
       "isShort": false,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-      "body": "Published 4 hours ago\n\nSome Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.\n\nCanada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.\n\nA series of cyber-attacks and outages have raised concerns in recent weeks over the security of Canadians' financial assets.\n\nCanadian media outlets have reported that some people have been unable to withdraw the exact amounts they want from their banks, or were told there was not enough cash on hand.\n\nSome said they were turned away or told that there were not enough small notes available.\n\nThe Bank of Canada said in a statement to media that demand to withdraw cash has surged \"over and above regular holiday demand\", leading some branches to run short on physical cash.\n\nIt said it is working to meet the increased demand.\n\nThe Desjardins Group, a Canadian financial services cooperative, also told the BBC it has seen higher cash demand at certain locations.\n\nIn its statement, Desjardins likened keeping cash on hand to maintaining a food and water supply in case of a power outage, but said people should \"exercise caution\".\n\n\"We welcome the federal government's efforts to better prepare Canadians for emergencies, including potential cyber threats,\" Desjardins said, adding it is important to be cautious, as keeping large amounts of cash at home also carries risks, including theft.\n\nWhy Canada is asking citizens to keep cash on hand Published 3 days ago\n\nThe Canadian Bankers Association, speaking on behalf of the industry, said that banks routinely forecast customer demand for cash and work to ensure branches and cash machines are adequately stocked, including during periods of higher demand.\n\n\"This is part of normal banking operations,\" a spokesperson said in a statement to the BBC.\n\n\"Canadians can be confident that banks have well-established processes in place to manage fluctuations in cash demand and are working to ensure customers continue to have access to cash,\" the spokesperson said.\n\nFour of Canada's six major banks - Scotiabank, Bank of Montreal, Royal Bank of Canada and Canadian Imperial Bank of Commerce (CIBC) - referred to the industry association's statement when contacted by the BBC.\n\nCash machine operators have also reported an increase in withdrawals.\n\nBill Eaton, president of RapidCash, a company that operates around 2,000 cash machines across Canada, told the BBC there has been \"a clear increase\".\n\n\"This is not a bank run and it is not a solvency issue,\" he said. \"It is a logistics issue.\n\n\"When millions of people decide at the same time to hold a few days of essential expenses in small bills, branches and ATMs that are stocked for normal demand run short of particular denominations first, especially $5, $10 and $20 bills, and deliveries take time to catch up, particularly in Christmas week.\"\n\nTinned food and long-life milk boost retail sales after 'Be Ready' campaign launch Published 20 November\n\nWe have never seen this many cyber-attacks. This is why they're happening Published 6 days ago\n\nEconomist Don Drummond told the BBC on Thursday that bank branches and cash machines typically hold a set amount of cash and can sometimes run short.\n\n\"A small number of people at precise times found cash wasn't there,\" he said.\n\nLast week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.\n\nThe uptick in cash withdrawals came after the statement, which also brought fresh attention to a checklist released this month by Ottawa to help households prepare for a natural disaster or an Artificial Intelligence-enabled digital outage.\n\nThat list included guidance on digital security and advice to keep some cash, food and water on hand for such events.\n\nThe CDIC statement heightened concerns among Canadians already worried about possible cyber-attacks. It later issued an apology for \"any confusion it caused\".\n\n\"Canadians' deposits are safe and CDIC is an important part of that protection. We protect eligible deposits should a member institution become unable to meet its financial obligations, including as a result of a cyberattack,\" it clarified.\n\nThe first CDIC statement was \"absolutely incompetent on their part\", Drummond said.\n\n\"They stated something that was true but gave absolutely no context for it.\"\n\nDrummond expects any cash shortages to be short-lived.\n\n\"And I suspect the government will clarify things and try to calm people,\" he said.\n\n[Cash machines] \"will be stuffed with a lot of cash they don't need for a little while\".\n\nRelated topics\n\nCanada",
+      "body": "Published 24 December 2026\n\nSome Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.\n\nCanada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.\n\nA series of cyber-attacks and outages have raised concerns in recent weeks over the security of Canadians' financial assets.\n\nCanadian media outlets have reported that some people have been unable to withdraw the exact amounts they want from their banks, or were told there was not enough cash on hand.\n\nSome said they were turned away or told that there were not enough small notes available.\n\nThe Bank of Canada said in a statement to media that demand to withdraw cash has surged \"over and above regular holiday demand\", leading some branches to run short on physical cash.\n\nIt said it is working to meet the increased demand.\n\nThe Desjardins Group, a Canadian financial services cooperative, also told the BBC it has seen higher cash demand at certain locations.\n\nIn its statement, Desjardins likened keeping cash on hand to maintaining a food and water supply in case of a power outage, but said people should \"exercise caution\".\n\n\"We welcome the federal government's efforts to better prepare Canadians for emergencies, including potential cyber threats,\" Desjardins said, adding it is important to be cautious, as keeping large amounts of cash at home also carries risks, including theft.\n\nWhy Canada is asking citizens to keep cash on hand Published 3 days ago\n\nThe Canadian Bankers Association, speaking on behalf of the industry, said that banks routinely forecast customer demand for cash and work to ensure branches and cash machines are adequately stocked, including during periods of higher demand.\n\n\"This is part of normal banking operations,\" a spokesperson said in a statement to the BBC.\n\n\"Canadians can be confident that banks have well-established processes in place to manage fluctuations in cash demand and are working to ensure customers continue to have access to cash,\" the spokesperson said.\n\nFour of Canada's six major banks - Scotiabank, Bank of Montreal, Royal Bank of Canada and Canadian Imperial Bank of Commerce (CIBC) - referred to the industry association's statement when contacted by the BBC.\n\nCash machine operators have also reported an increase in withdrawals.\n\nBill Eaton, president of RapidCash, a company that operates around 2,000 cash machines across Canada, told the BBC there has been \"a clear increase\".\n\n\"This is not a bank run and it is not a solvency issue,\" he said. \"It is a logistics issue.\n\n\"When millions of people decide at the same time to hold a few days of essential expenses in small bills, branches and ATMs that are stocked for normal demand run short of particular denominations first, especially $5, $10 and $20 bills, and deliveries take time to catch up, particularly in Christmas week.\"\n\nTinned food and long-life milk boost retail sales after 'Be Ready' campaign launch Published 20 November\n\nWe have never seen this many cyber-attacks. This is why they're happening Published 6 days ago\n\nEconomist Don Drummond told the BBC on Thursday that bank branches and cash machines typically hold a set amount of cash and can sometimes run short.\n\n\"A small number of people at precise times found cash wasn't there,\" he said.\n\nLast week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.\n\nThe uptick in cash withdrawals came after the statement, which also brought fresh attention to a checklist released this month by Ottawa to help households prepare for a natural disaster or an Artificial Intelligence-enabled digital outage.\n\nThat list included guidance on digital security and advice to keep some cash, food and water on hand for such events.\n\nThe CDIC statement heightened concerns among Canadians already worried about possible cyber-attacks. It later issued an apology for \"any confusion it caused\".\n\n\"Canadians' deposits are safe and CDIC is an important part of that protection. We protect eligible deposits should a member institution become unable to meet its financial obligations, including as a result of a cyberattack,\" it clarified.\n\nThe first CDIC statement was \"absolutely incompetent on their part\", Drummond said.\n\n\"They stated something that was true but gave absolutely no context for it.\"\n\nDrummond expects any cash shortages to be short-lived.\n\n\"And I suspect the government will clarify things and try to calm people,\" he said.\n\n[Cash machines] \"will be stuffed with a lot of cash they don't need for a little while\".\n\nRelated topics\n\nCanada",
       "imageWidth": 1200,
       "imageHeight": 675
     },
@@ -249,6 +250,33 @@
       "imageHeight": 648
     },
     {
+      "id": "797528e1e049f59b",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
+      "contentStatus": "Freely readable article text extracted from publisher page",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "source": "The Guardian China",
+      "publisher": "The Guardian",
+      "published": "2026-12-25T00:33:24Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 5,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 816,
+      "readingMinutes": 4,
+      "isShort": false,
+      "isBreaking": false,
+      "imageUrl": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4eddfc6258704c834b7d3d330c8bff42",
+      "body": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks\n\nDonald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment.\n\nThe new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO.\n\n“I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News in a phone interview. “I’m not going to do a veto.”\n\nThe US president also said he will decide in the “next couple of weeks” whether to launch any military operations against Cuba , amid increasing talk in Washington over possible action against the Caribbean island that is grappling with a dire economy.\n\nTrump gave a characteristically ambiguous response when asked about US initiation of or involvement in overseas conflict – yet if genuine it indicated that any such military action in Cuba is not absolutely imminent.\n\n“We don’t know, but over the next couple of weeks we’ll figure it out,” Trump said in a Christmas Eve phone call from his Mar-a-Lago residence with the network TV news channel. He added that “nobody knows” whether some sort of US military intervention in Cuba might precipitate a change in that country’s communist leadership.\n\nTrump said Marco Rubio, the secretary of state, had been in touch with Cuba, while also saying Cuba was in ⁠a weakened state and warning it “can’t have anything that’s even potentially offensive”.\n\nMeanwhile, the latest US legislation over chip technology gives Congress power over advanced chip exports and imposes new regulations for businesses to track their chips to combat smuggling. It also requires US allies to restrict more sales of chipmaking equipment after it emerged that China was able to access prohibited American products through third countries.\n\nDespite Congress’ overwhelming approval of the bill, some analysts warned that it could usher in a new era of tensions with Beijing, as well as with the European Union.\n\nChina warned that it would respond to the new bill after accusing the US of an “abuse” of export controls and “overstretching the concept of national security”.\n\n“China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises,” a Chinese foreign ministry spokesperson said.\n\nThe Chinese embassy in Washington DC repeated previous calls for the US to stop “politicizing and weaponizing” trade and technology issues between the two countries and to call a halt to the latest legislation in process.\n\nThe new law will also affect US allies, including the Netherlands and Japan, home to major suppliers of chipmaking equipment.\n\nThe EU – which has said it shares the US aim of “preventing technological leakage” and the misuse of advanced tech, but that the US strategy was not “appropriate” between partners – had said on Tuesday it was ready to take “necessary steps” to protect its interests.\n\n“Our focus now is to coordinate closely with our member states, engage with the US and we keep all options on the table to protect our legitimate EU interests,” a European Commission spokesperson, Olof Gill, said in Brussels. Gill did not say what countermeasures Brussels might take.\n\nTrump’s indication that he would sign the new US bill came one day after the US and China agreed to extend a trade truce for another six months.\n\nThe Busan agreement, first struck in October 2025 following a bilateral meeting between Trump and Xi Jinping, in South Korea, saw Washington and Beijing agree to keep the tariff rate low and ease export restrictions, such as on China’s rare earth products.\n\nAs the race for AI progresses and Sam Altman, the OpenAI CEO, continues to call for more comprehensive federal oversight of the artificial intelligence industry, Democrats and Republicans have shown Trump that they are not aligned with his more freewheeling stance.\n\nLyle Goldstein, an international affairs fellow and China specialist at Brown University, warned it could presage a downturn in relations between Washington and Beijing, which he said had “stabilized” as a result of the encounters between the two leaders after tensions escalated during Joe Biden’s presidency.\n\n“It’s fair to say that Democrats are the hawks on China now and bashing China is popular and helps people get elected,” he said. But he added: “It should be common sense that in a nuclear-armed world that great powers need to find a way to get along.”\n\nTrump on Thursday said he would sign the legislation “soon, as it gets sent to me” even though it is expected to increase friction between Washington and Beijing.\n\nReuters and the Associated Press contributed reporting\n\nDonald Trump\n\nChina\n\nCuba\n\nAI (artificial intelligence)\n\nUS Congress\n\nJensen Huang\n\nXi Jinping\n\nnews",
+      "imageWidth": 1200,
+      "imageHeight": 630
+    },
+    {
       "id": "2a7682840f421fa9",
       "title": "Medal thieves are scum of the earth, MP Carns says",
       "summary": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
@@ -271,7 +299,7 @@
       "isShort": false,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/737e/live/427c0090-ff77-11f1-b462-6bbda1ac84cb.jpg",
-      "body": "Al Carns believes the raid on his partner's house was targeted and the thieves \"knew what they were doing\"\n\nPublished 24 December 2026\n\nFormer armed forces minister Al Carns has appealed to thieves to return his collection of military medals, \"if they have a shred of humanity in them\".\n\nThe Afghanistan veteran said his Distinguished Service Order (DSO), Military Cross and OBE were among items taken from his partner's home in Dorset on Tuesday night along with jewellery and watches.\n\nCarns, Birmingham Selly Oak MP, said the raiders were the \"scum of the earth\" and believed they may have been targeting other homes in the area before Christmas.\n\nOn Wednesday, Lord Ashcroft offered a £50,000 reward for information on the medals' return, with Carns added he hoped the money would be an incentive to the thieves to \"rat each other out\".\n\nDorset Police confirmed an investigation was under way, but on Wednesday it said no arrests had yet been made.\n\nCarns, who served in Sir Keir Starmer's government, said he had been in Scotland when he heard the news of the break in in Poole.\n\nHe then drove for 11 hours to \"come back to a house that's got a smashed window and has pretty much been ransacked from the bottom to the top\", he said.\n\nMore stories from Birmingham\n\nFive-day New Street Christmas closure begins Published 14 hours ago\n\nCommunity spirit helps people in need at Christmas Published 18 hours ago\n\nTeen to run 100km on Christmas Day for 15th birthday Published 18 hours ago\n\nThe medals were awarded to him over a 24-year military career, which also included tours of duty in Northern Ireland and Iraq.\n\nAsked by BBC Radio WM how he won the Military Cross, he replied simply: \"Halfway up a mountain in Afghanistan, me against them and I won.\n\n\"We'd love to get the medals back, [they've] got real sentimental value, but let's get these individuals behind bars so they can't do it to other people.\n\n\"We won't let them get ahead of us, and we'll enjoy ourselves [this Christmas].\"\n\nSpeaking on BBC Radio Four's Today programme, Carns said he thought selling them on would be \"almost impossible\", because they were engraved with his name and his unit.\n\n\"Anyone who was buying them would know they were stolen and so they're worthless to a thief,\" he said, but to him they have great sentimental value.\n\n\"People in the military will tell you this, once you leave you have very little to show for your service,\" Carns explained.\n\n\"Usually, the medals and a couple of bits of memorabilia are what you have to show for what is usually a fantastic part of your life - so to have them taken away is pretty gut-wrenching.\"\n\nHe believed the thieves had used an angle grinder and said: \"I won't be the only one.\n\n\"This looks like a targeted job, they're probably doing multiple houses as they run into Christmas.\"\n\nCarns said the medals were 'a recognition of 24 years of service'\n\nIt is possible to get replacements, but Carns said they would have \"(r)\" on them to indicate that.\n\nOf the thieves, he said: \"If they have a shred of humanity, an element of Christmas spirit in them, they'll hand them in, leave them where someone can find them and see if we'll get them back in time for Christmas.\n\n\"More important even than getting the medals back, I hope that justice descends on them, that the lure of a £50,000 reward makes them rat each other out or someone rat them out.\"\n\nOn the timing of the break in, Carns added: \"This is Christmas Eve, people should be celebrating being together with their family, the year that's just gone past and the year to come, not having to deal with police investigations.\n\n\"To have people rummaging and raiding through your house at will is just a violation of your privacy and your safe space.\"\n\nGet in touch\n\nTell us which stories we should cover in Birmingham and the Black Country\n\nFollow BBC Birmingham on BBC Sounds , Facebook , external , X , external and Instagram , external .\n\nRelated topics\n\nBirmingham\n\nVeterans\n\nDorset\n\nMore on this story\n\n£50k reward offered in hunt for ex-minister's stolen medals Published 18 hours ago\n\nRelated internet links\n\nDorset Police",
+      "body": "Al Carns believes the raid on his partner's house was targeted and the thieves \"knew what they were doing\"\n\nPublished 24 December 2026\n\nFormer armed forces minister Al Carns has appealed to thieves to return his collection of military medals, \"if they have a shred of humanity in them\".\n\nThe Afghanistan veteran said his Distinguished Service Order (DSO), Military Cross and OBE were among items taken from his partner's home in Dorset on Tuesday night along with jewellery and watches.\n\nCarns, Birmingham Selly Oak MP, said the raiders were the \"scum of the earth\" and believed they may have been targeting other homes in the area before Christmas.\n\nOn Wednesday, Lord Ashcroft offered a £50,000 reward for information on the medals' return, with Carns added he hoped the money would be an incentive to the thieves to \"rat each other out\".\n\nDorset Police confirmed an investigation was under way, but on Wednesday it said no arrests had yet been made.\n\nCarns, who served in Sir Keir Starmer's government, said he had been in Scotland when he heard the news of the break in in Poole.\n\nHe then drove for 11 hours to \"come back to a house that's got a smashed window and has pretty much been ransacked from the bottom to the top\", he said.\n\nMore stories from Birmingham\n\nFive-day New Street Christmas closure begins Published 19 hours ago\n\nCommunity spirit helps people in need at Christmas Published 23 hours ago\n\nTeen to run 100km on Christmas Day for 15th birthday Published 23 hours ago\n\nThe medals were awarded to him over a 24-year military career, which also included tours of duty in Northern Ireland and Iraq.\n\nAsked by BBC Radio WM how he won the Military Cross, he replied simply: \"Halfway up a mountain in Afghanistan, me against them and I won.\n\n\"We'd love to get the medals back, [they've] got real sentimental value, but let's get these individuals behind bars so they can't do it to other people.\n\n\"We won't let them get ahead of us, and we'll enjoy ourselves [this Christmas].\"\n\nSpeaking on BBC Radio Four's Today programme, Carns said he thought selling them on would be \"almost impossible\", because they were engraved with his name and his unit.\n\n\"Anyone who was buying them would know they were stolen and so they're worthless to a thief,\" he said, but to him they have great sentimental value.\n\n\"People in the military will tell you this, once you leave you have very little to show for your service,\" Carns explained.\n\n\"Usually, the medals and a couple of bits of memorabilia are what you have to show for what is usually a fantastic part of your life - so to have them taken away is pretty gut-wrenching.\"\n\nHe believed the thieves had used an angle grinder and said: \"I won't be the only one.\n\n\"This looks like a targeted job, they're probably doing multiple houses as they run into Christmas.\"\n\nCarns said the medals were 'a recognition of 24 years of service'\n\nIt is possible to get replacements, but Carns said they would have \"(r)\" on them to indicate that.\n\nOf the thieves, he said: \"If they have a shred of humanity, an element of Christmas spirit in them, they'll hand them in, leave them where someone can find them and see if we'll get them back in time for Christmas.\n\n\"More important even than getting the medals back, I hope that justice descends on them, that the lure of a £50,000 reward makes them rat each other out or someone rat them out.\"\n\nOn the timing of the break in, Carns added: \"This is Christmas Eve, people should be celebrating being together with their family, the year that's just gone past and the year to come, not having to deal with police investigations.\n\n\"To have people rummaging and raiding through your house at will is just a violation of your privacy and your safe space.\"\n\nGet in touch\n\nTell us which stories we should cover in Birmingham and the Black Country\n\nFollow BBC Birmingham on BBC Sounds , Facebook , external , X , external and Instagram , external .\n\nRelated topics\n\nBirmingham\n\nVeterans\n\nDorset\n\nMore on this story\n\n£50k reward offered in hunt for ex-minister's stolen medals Published 23 hours ago\n\nRelated internet links\n\nDorset Police",
       "imageWidth": 1200,
       "imageHeight": 675
     },
@@ -303,31 +331,27 @@
       "imageHeight": 675
     },
     {
-      "id": "e142e33259df5156",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Continue reading...",
-      "contentStatus": "Freely readable article text extracted from publisher page",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "source": "The Guardian China",
-      "publisher": "The Guardian",
-      "published": "2026-12-23T17:14:53Z",
+      "id": "40505a6257528976",
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T00:00:00Z",
       "category": "Politics",
-      "region": "US",
+      "region": "Middle East",
       "labels": [
         "Politics",
-        "US"
+        "Middle East"
       ],
-      "sourceWeight": 5,
+      "sourceWeight": 4,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 733,
-      "readingMinutes": 4,
-      "isShort": false,
-      "isBreaking": false,
-      "imageUrl": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e8c34557190f420d85b49d9ca1edf47d",
-      "body": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions\n\nChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.\n\nChina is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US.\n\nRare earths are a group of metallic elements that are crucial to the manufacture of high-tech sectors such as carmaking, electronics, renewable energy and defence. China dominates both supply and refining capacity.\n\nBeijing has already shown it can successfully leverage that supremacy on the world stage. Previous restrictions on rare earths were credited by many analysts for hastening a trade truce between China and the US, which is set to expire on 10 January.\n\nThe reported discussions signal Beijing’s willingness to use its strategic advantage against the US again. They raise the prospect that US efforts to hobble China’s chip industry could disrupt semiconductor supply chains at home and among its allies.\n\nThe US Congress on Monday approved legislation that would pressure allies including the Netherlands and Japan to tighten restrictions on chipmaking equipment sales to China or face unilateral US ⁠curbs. China’s foreign ministry said on Monday that it would “take resolute measures to firmly safeguard its sovereignty, security and development interests”, a warning repeated by its commerce ministry on Tuesday.\n\nDonald Trump declined on Tuesday to say whether he would sign the bill. In a 2am text message, he told the Wall Street Journal the legislation would “likely cause a large-scale trade war, and worse”.\n\nChinese officials have warned European chipmaking equipment suppliers since October that they could face consequences ​for complying with US restrictions that harm Chinese companies, Reuters reported.\n\nBeijing introduced regulations in ​April allowing it to penalise foreign companies that help enforce overseas restrictions ​it deems unlawful, including through asset freezes, trade bans and fines.\n\n“US and potential Chinese policy moves could put foreign semiconductor toolmakers in an impossible position,” said Kyle Chan, a fel­low at Brook­ings who is an expert on China’s indus­trial policy. “If they comply with either side, they could be severely punished by the other. Foreign toolmakers are critically dependent on both US technology and Chinese rare earths and magnets.”\n\nReuters said it could not determine whether Beijing had ‌decided to implement any of the measures or which markets might be targeted.\n\nIf the US were to rally its allies to effectively strangle China’s AI development, the situation would become a “‘life-or-death’ struggle over the right to develop”, Hu Xijin, a former chief editor of the state-backed tabloid Global Times, wrote on X, adding that China would respond with a “‘mutually destructive’ counter-stance”.\n\nafter newsletter promotion\n\n“If the US were to completely sever China’s access to external AI technologies, how could China possibly continue to supply the US with rare earths? I am confident that, under such circumstances, they would not be able to obtain even a single gram of Chinese rare earth materials,” he wrote.\n\nChina accounted for 91% of ​global refined output of rare earths used in magnets and 94% of production of high-performance sintered permanent magnets in 2024, according to the International Energy Agency.\n\nIts existing export controls are narrowly targeted, requiring licences for seven of the 17 rare earth elements and certain related products.\n\nThey pale in comparison to those Beijing introduced in October 2025, when it announced restrictions requiring licences for certain foreign-made products containing controlled Chinese rare earth materials worth as little as 0.1% of their value.\n\nLater that month, they were suspended when presidents Trump and Xi announced a truce in the escalating trade war between the world’s two largest economies. Ahead of the G20 summit earlier this month, where he and Xi met again, Trump said the truce would be extended. However, there has been no formal announcement on either side.\n\nThe moves come at a time of heightened scrutiny on the US-China technology race, after the scandal over an affair by the chief executive of the AI company Nvidia, Jensen Huang, with a woman US intelligence reportedly suspected was a Chinese spy .\n\nReuters contributed to this report.\n\nChina\n\nCritical minerals\n\nAI (artificial intelligence)\n\nUS foreign policy\n\nComputing\n\nAsia Pacific\n\nnews",
-      "imageWidth": 1200,
-      "imageHeight": 630
+      "wordCount": 22,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": true
     },
     {
       "id": "cb821fc8556d1645",
@@ -428,31 +452,6 @@
       "body": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of living\n\nWorkers in the UK are facing the biggest drop in real wages since Liz Truss was prime minister, economists have warned, as the cost of living crisis sparked by the Iran war intensifies.\n\nFour former Bank of England policymakers told the Guardian that consumers tightening their belts in response to the damage to their finances would drag down economic growth in the first half of 2027.\n\nAfter official figures showed wage growth after inflation ground to a halt in October , they said the amount people are paid in relation to their living costs would fall into negative territory over coming months.\n\n“There is a squeeze coming up,” said Charlie Bean, a former deputy governor at Threadneedle Street.\n\n“Households will have a squeeze in the first part of the year, absent the government riding to the rescue, which I don’t think it has the fiscal space to do – unless they get cold feet and decide to do some emergency measure.”\n\nForecasts made by the Bank show private sector earnings will fall by 0.6% in the fourth quarter after taking account of inflation.\n\nAs households brace for a surge in energy bills from the start of January, and as wages across the economy continue to slow, the central bank predicts average real wages will fall in every quarter of 2027.\n\nIt forecasts a drop of as much as 1.4% in the third quarter – the biggest year-on-year decline since the final three months of 2022, which began during Truss’s short-lived premiership and saw real wages fall by 3.1% . At that time, Russia’s invasion of Ukraine had pushed headline inflation in the UK to 11.1%, the highest rate in four decades.\n\nSushil Wadhwani, a former member of the Bank’s rate-setting monetary policy committee (MPC), said households “can foresee bad things” amid forecasts for headline inflation to reach close to 5% in 2027.\n\n“It makes it even more important that the AI boom keeps growing. I don’t see where UK growth comes from otherwise. [You have a] weak housing market, weak employment, and weak real wage growth.”\n\nThe warnings will underscore the challenge facing Andy Burnham’s government as he pushes to grow the economy and support households struggling with the cost of living.\n\nLabour has capitalised on official figures showing robust growth in real wages since Keir Starmer’s landslide election victory in 2024, after years of stagnant progress under successive Conservative governments. However, living standards are forecast to rise at among the slowest rates on record for the remainder of the current parliament.\n\nAfter the burst of inflation triggered by the war in Ukraine, wages rose sharply as workers pushed for greater compensation. However, annual pay growth is slowing and the outbreak of the Iran war has rekindled inflationary pressures.\n\nHoward Davies, a former chair of NatWest Group, who was also previously a Bank of England deputy governor, said: “It’s not going to be good news, and I think that – although we go into 2027 with a bit of momentum on the economy – that [falling real wages] is going to knock that on the head. I suspect growth [in 2027] will be modest.”\n\nEarlier this month official figures showed annual growth in regular pay slowed to 3.4% in the three months to October. Growth in total earnings, including bonuses, eased to 3.3%. The Office for National Statistics said after adjusting for inflation, growth in regular pay was 0%, while total pay fell by 0.1%.\n\nThe headline inflation rate in October was 3.6% and held steady at that level in November . The official pay figure does not yet show an outright decline in real terms because the ONS uses an average over a three-month period.\n\nAgainst a volatile backdrop in the Middle East, the economists said the “severe squeeze” facing households would force consumers to cut back on spending – hitting economic growth.\n\nBean said this would “take a bit of oomph out of the economy”, but that a continued boom in AI investment could help to offset a slowdown. Bean said some households would run down their savings or borrow more money to keep spending.\n\n“There is always a question to what extent households may look through it; if they have savings they can draw on … You may find slowing in household spending is not quite so much.”\n\nThe economists said the Bank would probably be forced to raise interest rates to contain higher levels of inflation, even as the economy slows. Financial markets predict the central bank could raise rates from 4% to as high as 4.5% before the end of 2027.\n\nMichael Saunders, another former MPC member, said: “This will be painful for many households … but it is essential to ensure that second-round effects on pay growth and firms’ pricing behaviour do not create persistent inflation.”\n\nPay\n\nInflation\n\nUK cost of living crisis\n\nEconomic growth (GDP)\n\nEconomics\n\nWork & careers\n\nFamily finances\n\nnews",
       "imageWidth": 1200,
       "imageHeight": 630
-    },
-    {
-      "id": "0c740c3a83e2f072",
-      "title": "KYLE SINCKLER SIGNS FOR SARACENS",
-      "summary": "Saracens are delighted to announce the signing of England international and two-time British & Irish Lion Kyle Sinckler from RC Toulon on a one-year deal ahead of the 2027/28 season. The tighthead prop will arrive in North London with a wealth of experience at the highest level of both domestic and international rugby, following three […]",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://saracens.com/kyle-sinckler-signs-for-saracens/",
-      "source": "Saracens",
-      "publisher": "Saracens",
-      "published": "2026-12-24T12:00:24Z",
-      "category": "Sports",
-      "region": "UK",
-      "labels": [
-        "Sports",
-        "UK",
-        "Rugby",
-        "Saracens"
-      ],
-      "sourceWeight": 5,
-      "focus": "Saracens",
-      "sourceType": "news",
-      "wordCount": 55,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
     },
     {
       "id": "e44b5b1a75c15f69",
@@ -731,6 +730,58 @@
       "isBreaking": false
     },
     {
+      "id": "e6844ef3409d3a63",
+      "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
+      "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
+      "source": "Sky Sports",
+      "publisher": "Sky Sports",
+      "published": "2026-12-24T17:25:00Z",
+      "category": "Sports",
+      "region": "UK",
+      "labels": [
+        "Sports",
+        "UK",
+        "Rugby",
+        "Saracens"
+      ],
+      "sourceWeight": 3,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 22,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-kyle-sinckler-england-rugby-union_7441083.jpg?20261224172019"
+    },
+    {
+      "id": "f7b94d53d5012fda",
+      "title": "Carnival Calabar: the history, bands and politics of Nigeria’s Christmas festival",
+      "summary": "Dancers in a band at Carnival Calabar, which runs between Christmas and new year in Nigeria. Ben Iwara/Unsplash Carnival Calabar , held between Christmas and New Year, is billed as Africa’s biggest street party. Launched in 2004 in Calabar, in the southern part of Nigeria, the carnival has become a new form of cultural expression that adds to the country’s festive landscape. Started by the state and modelled on Caribbean celebrations, it soon took on local themes and political expressions. Theatre and performance scholar Bassey Ekpenyong Bassey has studied the carnival and, in particular, the Freedom Band . One of the original carnival troupes, it’s known for its yellow costumes, political stories and success at the Parade of the Bands . We asked her to tell us more. What can a first-time visitor expect to see and do? Carnival Calabar is all about participating in the entertainment. It’s not a regular spectacle that takes place on a stage. It’s a collective celebration that takes the form of processions over a few days. Bands move through the street and stop and perform at judging stations to be considered for prizes each year. It actually brings to mind the “ theatre on wheels ” form of entertainment during the medieval period, when performances happened on wagons moving through the street. This lends itself to social encounters and not just entertainment. While Carnival Calabar events run for five days, the Calabar Festival is on for the whole month of December. Apart from watching the parades, visitors can shop at the Christmas village market, attend theatre and carol festivals, and watch a boat regatta. There’s a bikers’ carnival, a golf tournament, a football match and a mountain race. You could see traditional masquerades and cultural displays, or go to a street party, a pool party or the governor’s ball. The sound of Afrobeats fills the air. How did it become distinctly African? Carnival Calabar came to life in 2004, first in the form of a parade. But, by the second year, it appropriated the carnival model from Trinidad. This is reflected in the large, bright costumes, Caribbean steel drums and so on. African drumming would follow. As the carnival developed, remarkable shifts have been recorded as aspects of African heritage began to shape it. Unlike the Trinidadian carnival, costumes are designed to cover more of the body. African music, dance,…",
+      "contentStatus": "Freely readable article text extracted from publisher page",
+      "url": "https://theconversation.com/carnival-calabar-the-history-bands-and-politics-of-nigerias-christmas-festival-298512",
+      "source": "The Conversation — Africa",
+      "publisher": "The Conversation",
+      "published": "2026-12-25T04:45:04Z",
+      "category": "Editorial",
+      "region": "Africa",
+      "labels": [
+        "Editorial",
+        "Africa"
+      ],
+      "sourceWeight": 5,
+      "focus": "",
+      "sourceType": "editorial",
+      "wordCount": 991,
+      "readingMinutes": 5,
+      "isShort": false,
+      "isBreaking": false,
+      "imageUrl": "https://counter.theconversation.com/content/298512/count.gif",
+      "imageAlt": "The Conversation",
+      "body": "Carnival Calabar , held between Christmas and New Year, is billed as Africa’s biggest street party. Launched in 2004 in Calabar, in the southern part of Nigeria, the carnival has become a new form of cultural expression that adds to the country’s festive landscape. Started by the state and modelled on Caribbean celebrations, it soon took on local themes and political expressions.\n\nTheatre and performance scholar Bassey Ekpenyong Bassey has studied the carnival and, in particular, the Freedom Band . One of the original carnival troupes, it’s known for its yellow costumes, political stories and success at the Parade of the Bands . We asked her to tell us more.\n\nWhat can a first-time visitor expect to see and do?\n\nCarnival Calabar is all about participating in the entertainment. It’s not a regular spectacle that takes place on a stage. It’s a collective celebration that takes the form of processions over a few days. Bands move through the street and stop and perform at judging stations to be considered for prizes each year.\n\nIt actually brings to mind the “ theatre on wheels ” form of entertainment during the medieval period, when performances happened on wagons moving through the street. This lends itself to social encounters and not just entertainment.\n\nWhile Carnival Calabar events run for five days, the Calabar Festival is on for the whole month of December. Apart from watching the parades, visitors can shop at the Christmas village market, attend theatre and carol festivals, and watch a boat regatta. There’s a bikers’ carnival, a golf tournament, a football match and a mountain race. You could see traditional masquerades and cultural displays, or go to a street party, a pool party or the governor’s ball. The sound of Afrobeats fills the air.\n\nHow did it become distinctly African?\n\nCarnival Calabar came to life in 2004, first in the form of a parade. But, by the second year, it appropriated the carnival model from Trinidad. This is reflected in the large, bright costumes, Caribbean steel drums and so on.\n\nAfrican drumming would follow. As the carnival developed, remarkable shifts have been recorded as aspects of African heritage began to shape it. Unlike the Trinidadian carnival, costumes are designed to cover more of the body. African music, dance, narrative, costumes, make-up and visual creativity lead the carnival’s creative trends.\n\nRead more: Detty December started as a Nigerian cultural moment. Now it’s spreading across the continent – and minting money\n\nFor example, Freedom Band’s stories are indigenous. They revolve around everyday African realities and struggles. When this is combined with elements of the Caribbean carnival, it offers an interesting and eclectic site of cultural synthesis.\n\nWhat is Freedom Band and how does it preserve cultural heritage?\n\nFreedom Band is one of the five competing bands formed in the first year of Carnival Calabar. Two more were added in 2022.\n\nA typical band has about a 30-member frontline and backline dance troupes. Membership is open to the public and has no size limit; thousands join in. The band moves along the 12km route and stops at judging points, where it performs its story as a show. This might involve a short drama, dance drama, choreographed dancing, songs, narration and large floats. Characters and effects abound: masquerades, fire dancers, entertainers and magicians, and floats with robotics and automation.\n\nThe dancing is a form of storytelling. In 2023, for example, Freedom Band acted out the year’s theme, Season of Sweetness, with an answer to a riddle in dance. Their performance asked, What is sweeter than honey? In 2024, protest dances and chants carried the event because of widespread youth protests in Nigeria.\n\nFreedom Band has stood out consistently for its use of indigenous performance forms, social commentary and historical narratives. Also, rather than outsource costumes, scenery, props and other performance materials, the band produces them using its members in Calabar. In my paper I argue that the band’s performance can be viewed as an archive through which African and Nigerian history has been interpreted and reconstructed. History is performed rather than just being narrated.\n\nFor instance, Freedom Band revisits ancestral figures, precolonial African ideas, ritual forms and traditional storytelling – mixed with today’s materials, technology and special effects. The reference to the earth goddess in the band’s 2023 performance establishes a symbolic connection between the past and present.\n\nIn 2023, Freedom Band presented the fictitious Kingdom of Rabalac – a reversed spelling of “Calabar”. In 2024, the band came up with the Republic of Airegin (“Nigeria”). In Airegin, they presented the transformation of an agriculturally productive society after the discovery of crude oil. Oil wealth, corruption, economic inequality and elite enrichment became the conflict of the performance.\n\nThrough these creative enactments, Freedom Band transfers cultural and historical knowledge across generations, while accommodating evolving social dynamics.\n\nThe carnival is organised by the state. How does politics fit in?\n\nThe carnival’s political edge comes from how it’s run: the Cross River State Carnival Commission sets the rules and the annual theme, but the bands are free to interpret it. Its competitive form gives them space for artistic interpretation. In 2005 and 2006, bands were allowed to choose their themes but by 2007, the Carnival Commission introduced the central theme from which bands were expected to develop sub-themes.\n\nBut political messages are seldom presented in direct forms. Rather, they are passed through allegory, parody, satire, fictional narrative, costume, music, characters and floats.\n\nIn 2019, Freedom Band’s performance, The Mask Falls, used the role of “whiteness” to interrogate underdevelopment in Africa, and the role of privileged Africans in sustaining exploitation. Instead of naming political actors, the band constructed satirical stories using visual symbols and masks.\n\nIn two decades, Carnival Calabar has grown from a borrowed Caribbean model into a stage where Nigerians perform their history and interrogate their future – all while dancing in the street.\n\nNigeria\n\nCarnival\n\nStorytelling\n\nstreet theatre\n\nCaribbean culture\n\nNigerian culture\n\nNigerian theatre\n\nNigerian politics\n\nAfrican festivals\n\nParade\n\nAfrican cities + societies\n\nAfrican history + heritage"
+    },
+    {
       "id": "032033fa85da9872",
       "title": "The formidable Thomas Hobbes had a fun side – we only know about it thanks to his friendship with John Aubrey",
       "summary": "John Aubrey and Thomas Hobbes were close friends who shaped each other's lives and legacies. Wikimedia Thomas Hobbes published Leviathan, a foundational work of political philosophy, 375 years ago. It made him notorious. In Leviathan, Hobbes argued that a strong government rested on a social contract and an absolute sovereign who controlled religion. The state protected the lives and property of its people; in return, people obeyed its laws and could not rebel. Without this contract, life, he believed, would be “solitary, poor, nasty, brutish, and short” . Many churchmen saw atheism in the book; royalists saw the expectation to submit to the republic that had executed King Charles I. It was perhaps a bleak view of the world, but Hobbes was actually quite witty and good-natured. For instance, Hobbes loved to sing in bed, believing it to strengthen his lungs and extend his life. We know this largely because of his friend, John Aubrey (1626 to 1697). In fact, much of what is known about Hobbes’s life, including his singing and late-life love of poetry, comes from Aubrey, who included minute details of Hobbes’s life in his biography of his friend, The Life of Mr Thomas Hobbes of Malmesbury (1680). The friendship shaped both men and also modern biography. That’s because, spurred on by a promise to Hobbes, Aubrey went on to become the father of the genre as we know it. The making of two great men Aubrey was only eight when he first met Hobbes in 1634. Hobbes was visiting Aubrey’s school, in the village of Leigh Delamere in Wiltshire. The school was run by Robert Latimer, who had also taught and nurtured Hobbes when he was a young boy. According to Aubrey’s biography of Hobbes, the philosopher “was then pleased to take notice of me” . Soon after, Hobbes left Wiltshire forever and Aubrey likely didn’t see him again for 20 years. From 1646, Hobbes was in Paris and the mathematics tutor to the exiled future king, Charles II. Hobbes was already a well-known philosopher. He carried a notebook, pen and ink wherever he went, and later told Aubrey that “as soon as a thought darted, he presently entred it into his booke, or otherwise he might perhaps have lost it. He had drawne the designe of the booke into chapters, etc. so he knew whereabout it would come in. Thus that booke [Leviathan] was made.” In the 1650s, after the publication of Leviathan, the friendship between…",
@@ -780,32 +831,6 @@
       "isBreaking": false,
       "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/09/CitizensOGv3.jpg?w=459&h=306&crop=1",
       "body": "The disclosure to Congress came after lawmakers responded to ProPublica’s investigation by demanding the Trump administration reveal how many Americans had been held by immigration agents. The count, though, is still incomplete.\n\nImmigration agents have arrested far more U.S. citizens during the current administration than previously known, according to figures that the Department of Homeland Security recently shared with Congress.\n\nThe disclosures — demanded by lawmakers citing ProPublica’s reporting on citizens who were detained — undermine the administration’s oft-repeated statements denying that Americans have been caught in its immigration dragnet or downplaying the incidents.\n\nAdministration officials told lawmakers that ICE agents arrested nearly three thousand citizens for allegedly obstructing or assaulting its agents in the first roughly year and a half of President Donald Trump’s second administration. ProPublica and others have previously found a few hundred such cases, which have often fallen apart when, or even before, reaching the courts.\n\nImmigration and Customs Enforcement also appeared to acknowledge that immigration operations have mistakenly caught Americans. The agency disclosures noted 15 such cases of what it termed citizens detained “during civil immigration enforcement,” compared to the 2,638 citizens it claimed were arrested for assaulting officers.\n\nOverall, DHS, which oversees ICE, disclosed that ICE agents have arrested at least 6,835 Americans since the start of the administration, though that tally includes arrests for an unknown number of nonimmigration crimes such as smuggling and child sex abuse cases that have long been handled by a branch of ICE.\n\nIndeed, all of the figures, which were first reported by Roll Call, come with significant questions and caveats. For instance, they only reflect arrests by agents from ICE even though we have also documented detentions by other agencies, such as Border Patrol.\n\nIt’s also not clear what types of cases ICE included in its count. ProPublica’s recent tally of more than 500 Americans detained was limited to detentions without a warrant, and it excluded areas where immigration agents have long exercised greater authority, such as airports and borders. ICE’s figures offer no such breakdown.\n\nRead More\n\nThe agency did not answer ProPublica’s questions about the numbers it disclosed.\n\nA DHS spokesperson wrote that ICE agents have authority to make “lawful arrests” and use reasonable suspicion “to investigate immigration status and probable cause to make arrests consistent with the statute and the Fourth Amendment to the U.S. Constitution.”\n\nWithout DHS disclosing how often all its agencies detain citizens and under what circumstances, it remains impossible to know the full scale of the impact that the administration’s immigration sweeps have on American citizens.\n\nMississippi Rep. Bennie Thompson, the incoming chair of the Homeland Security Committee, said there would be oversight investigations on the issue next year.\n\n“ICE targeting and arresting thousands of U.S. citizens is just one of the ways the Trump administration is weaponizing DHS against our fellow citizens,” Thompson said. “It is a heinous and unconstitutional abuse of power that we will be investigating thoroughly next year. Oversight and accountability — finally — are coming.”\n\nDo You Have a Tip for ProPublica?\n\nWe’re still reporting. If you know more about this topic, please get in touch.\n\nContributors\n\nNicole Foy X Bluesky LinkedIn I cover immigration at ProPublica, with a particular focus on how immigration enforcement changes communities around the country. Have a Tip for a Story? Send me tips about immigration enforcement tactics, racial profiling, the detention of citizens or how immigration policy is changing your industry, community, local government or workplace.\n\nRepublish This Story for Free\n\nCreative Commons License (CC BY-NC-ND 3.0)\n\nThank you for your interest in republishing this story. You are free to republish it so long as you do the following:\n\nYou have to credit ProPublica and any co-reporting partners . In the byline, we prefer \"Author Name, Publication(s).\" At the top of the text of your story, include a line that reads: \"This story was originally published by ProPublica.\" You must link the word \"ProPublica\" to the original URL of the story.\n\nIf you're republishing online, you must link to the URL of this story on propublica.org, include all of the links from our story, including our newsletter sign up language and link, and use our PixelPing tag .\n\nIf you use canonical metadata, please use the ProPublica URL. For more information about canonical metadata, refer to this Google SEO link .\n\nYou can't edit our material, except to reflect relative changes in time, location and editorial style. (For example, \"yesterday\" can be changed to \"last week,\" and \"Portland, Ore.\" to \"Portland\" or \"here.\")\n\nYou cannot republish our photographs or illustrations without specific permission. Please contact [email protected] .\n\nIt's okay to put our stories on pages with ads, but not ads specifically sold against our stories. You can't state or imply that donations to your organization support ProPublica's work.\n\nYou can't sell our material separately or syndicate it. This includes publishing or syndicating our work on platforms or apps such as Apple News, Google News, etc.\n\nYou can't republish our material wholesale, or automatically; you need to select stories to be republished individually. (To inquire about syndication or licensing opportunities, contact [email protected] .)\n\nYou can't use our work to populate a website designed to improve rankings on search engines or solely to gain revenue from network-based advertisements.\n\nWe do not generally permit translation of our stories into another language.\n\nAny website our stories appear on must include a prominent and effective way to contact you.\n\nProtect Journalism That Demands Accountability\n\nThe story you just read was made possible by our readers. We hope it inspires you to support ProPublica, so we can continue producing investigations that shine a light on power, uncover the truth and drive real change.\n\nProPublica is a nonprofit newsroom dedicated to nonpartisan, evidence-based journalism that holds power accountable. Founded in 2008 to address the decline in investigative reporting, we've spent over 15 years uncovering injustice, corruption and abuse of power — work that is slow, expensive and more critical than ever to our democracy. With nine Pulitzer Prizes and reforms sparked in state and local governments, businesses, institutions and more, our reporting ensures that the public interest comes first.\n\nToday, the stakes are higher than ever. From ethics in our government offices, to reproductive health care, to the climate crisis and beyond, ProPublica remains on the front lines of the stories that matter most. Your gift helps keep the powerful accountable and the truth accessible.\n\nJoin over 90,000 supporters nationwide in standing up for investigative journalism that informs, inspires and creates lasting impact. Thank you for making this work possible."
-    },
-    {
-      "id": "32ae1dc9c3a107ca",
-      "title": "Constitutions africaines : une étude dans huit pays montre que les quotas de genre comptent davantage que les pronoms",
-      "summary": "Le Ghana a une vice-présidente depuis janvier 2025. Trois femmes ont occupé le poste de présidente de la Cour suprême. Pourtant, la Constitution de 1992 de ce pays désigne tous les titulaires de fonctions officielles par le pronom « il ». Le Ghana n’est pas un cas isolé à cet égard. Je suis doctorant en études africaines. Mes recherches portent sur la gouvernance, la philosophie, le langage constitutionnel, ainsi que le genre et la politique en Afrique. Dans une étude récente , j’ai recensé tous les pronoms genrés présents dans huit Constitutions africaines. La Constitution du Nigeria utilise « il », « lui » ou « son » 524 fois et ne mentionne pas une seule fois « elle ». Le texte anglais de la Constitution de la Tanzanie comporte 373 pronoms masculins et aucun pronom féminin. La Sierra Leone compte 439 pronoms masculins pour un seul pronom féminin — il s’agit d’une référence coloniale héritée de la reine Élisabeth II. Le Ghana affiche un rapport de 427 pour huit. Ce schéma est un héritage colonial. Une loi britannique de 1889 précisait que les mots masculins incluaient les femmes, et les juristes coloniaux ont rédigé les Constitutions africaines selon ce principe. La Grande-Bretagne elle-même a abandonné cette règle unidirectionnelle en 1978 . Ce modèle jure également avec les langues propres au continent. Le kiswahili, le twi, le yoruba et le kinyarwanda (parlés respectivement en Tanzanie, au Ghana, au Nigeria et au Rwanda) ne comportent absolument pas de « il » ni de « elle ». La version juridiquement contraignante de la Constitution tanzanienne est en kiswahili , où aucun biais en faveur du pronom masculin n’apparaît. Ce biais n’existe que dans la traduction anglaise . Read more: Les femmes ont toujours été marginalisées dans la politique au Sénégal : les trois mesures que le gouvernement doit prendre Les militants en faveur de Constitutions respectueuses de l’égalité des sexes partent depuis longtemps du principe que corriger les formulations aiderait à corriger les chiffres. Des recherches antérieures ont montré que les formulations au masculin amènent les gens à considérer les femmes comme moins aptes à occuper de hautes fonctions . À ma connaissance, cependant, aucune étude n’avait encore analysé les Constitutions africaines elles-mêmes ni vérifié si un texte inclusif s’accompagnait effectivement d’une plus grande présence des femmes au parlement.…",
-      "contentStatus": "Freely readable article text extracted from publisher page",
-      "url": "https://theconversation.com/constitutions-africaines-une-etude-dans-huit-pays-montre-que-les-quotas-de-genre-comptent-davantage-que-les-pronoms-299002",
-      "source": "The Conversation — Africa",
-      "publisher": "The Conversation",
-      "published": "2026-12-24T08:57:10Z",
-      "category": "Editorial",
-      "region": "Africa",
-      "labels": [
-        "Editorial",
-        "Africa"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "editorial",
-      "wordCount": 1407,
-      "readingMinutes": 7,
-      "isShort": false,
-      "isBreaking": false,
-      "imageUrl": "https://counter.theconversation.com/content/299002/count.gif",
-      "imageAlt": "The Conversation",
-      "body": "Le Ghana a une vice-présidente depuis janvier 2025. Trois femmes ont occupé le poste de présidente de la Cour suprême. Pourtant, la Constitution de 1992 de ce pays désigne tous les titulaires de fonctions officielles par le pronom « il ».\n\nLe Ghana n’est pas un cas isolé à cet égard.\n\nJe suis doctorant en études africaines. Mes recherches portent sur la gouvernance, la philosophie, le langage constitutionnel, ainsi que le genre et la politique en Afrique. Dans une étude récente , j’ai recensé tous les pronoms genrés présents dans huit Constitutions africaines.\n\nLa Constitution du Nigeria utilise « il », « lui » ou « son » 524 fois et ne mentionne pas une seule fois « elle ». Le texte anglais de la Constitution de la Tanzanie comporte 373 pronoms masculins et aucun pronom féminin. La Sierra Leone compte 439 pronoms masculins pour un seul pronom féminin — il s’agit d’une référence coloniale héritée de la reine Élisabeth II. Le Ghana affiche un rapport de 427 pour huit.\n\nCe schéma est un héritage colonial. Une loi britannique de 1889 précisait que les mots masculins incluaient les femmes, et les juristes coloniaux ont rédigé les Constitutions africaines selon ce principe. La Grande-Bretagne elle-même a abandonné cette règle unidirectionnelle en 1978 .\n\nCe modèle jure également avec les langues propres au continent. Le kiswahili, le twi, le yoruba et le kinyarwanda (parlés respectivement en Tanzanie, au Ghana, au Nigeria et au Rwanda) ne comportent absolument pas de « il » ni de « elle ». La version juridiquement contraignante de la Constitution tanzanienne est en kiswahili , où aucun biais en faveur du pronom masculin n’apparaît. Ce biais n’existe que dans la traduction anglaise .\n\nRead more: Les femmes ont toujours été marginalisées dans la politique au Sénégal : les trois mesures que le gouvernement doit prendre\n\nLes militants en faveur de Constitutions respectueuses de l’égalité des sexes partent depuis longtemps du principe que corriger les formulations aiderait à corriger les chiffres. Des recherches antérieures ont montré que les formulations au masculin amènent les gens à considérer les femmes comme moins aptes à occuper de hautes fonctions . À ma connaissance, cependant, aucune étude n’avait encore analysé les Constitutions africaines elles-mêmes ni vérifié si un texte inclusif s’accompagnait effectivement d’une plus grande présence des femmes au parlement. C’est donc ce que j’ai fait.\n\nJ’ai constaté que les pays dotés de Constitutions inclusives sur le plan du genre ne comptaient pas nécessairement davantage de femmes au parlement. Ce qui distinguait ces pays, c’était l’existence ou non de quotas de genre applicables.\n\nIl existe toutefois des raisons impérieuses de modifier la formulation des constitutions africaines. Les républiques africaines qui continuent de désigner leur président par le pronom « il » dans leurs lois perpétuent une convention rédactionnelle victorienne que leurs propres langues rejettent. Abandonner cette pratique ne permettra pas à une seule femme d’accéder à la présidence, mais aucune république ne devrait continuer à dire à la moitié de ses citoyens, dans son texte fondateur, que cette fonction appartient à quelqu’un d’autre.\n\nLe masculin par défaut\n\nMa méthodologie était simple. J’ai extrait les textes en anglais des Constitutions du Ghana, du Nigeria, de la Sierra Leone, de la Gambie, du Kenya, de l’Ouganda, de la Tanzanie et du Rwanda à partir du Constitute Project puis j’ai comptabilisé les occurrences de chaque pronom genré.\n\nJ’ai ensuite comparé ces chiffres à deux décennies de données sur la présence des femmes au parlement, issues de l’ Union interparlementaire , ainsi qu’aux quotas de genre de chaque pays (les règles qui réservent ou imposent une part de sièges aux femmes).\n\nJ’ai identifié trois façons de rédiger une Constitution dans mes études de cas.\n\nQuatre pays conservent le masculin comme norme par défaut : le Nigeria, la Tanzanie, la Sierra Leone et le Ghana.\n\nTrois utilisent une formulation par paire, en indiquant « il ou elle » tout au long du texte : la Gambie, l’Ouganda et le Rwanda.\n\nLa Constitution de 2010 du Kenya est allée le plus loin. Son texte compte environ 48 000 mots et n’utilise des pronoms genrés que cinq fois, trois fois au masculin et deux fois au féminin. Elle désigne plutôt les fonctions par leur nom, comme « le président », « le président de l’Assemblée nationale », « un membre du Parlement ».\n\nRead more: Craintes ou courtisées, les femmes et la politique africaine\n\nTous les pays dans mon étude qui ont abandonné le masculin par défaut l’ont fait dans le cadre de la vague d’élaboration de Constitutions qui a suivi la guerre froide entre 1995 et 2010 , ce qui indique que le masculin par défaut est un choix. La Gambie l’a supprimé en 1997 et a introduit « il ou elle ». Le Nigeria l’a conservé lors de l’adoption de sa Constitution de 1999 .\n\nCe qui fait la différence\n\nLes chiffres ont toutefois révélé quelque chose à laquelle je ne m’attendais pas : les pays ayant adopté une formulation inclusive ne comptaient pas davantage de femmes au parlement. La Gambie affiche ainsi l’un des taux de représentation féminine les plus faibles de mon échantillon. La Tanzanie, qui conserve un texte anglais purement masculin, affiche l’un des taux les plus élevés.\n\nLa différence entre ces pays réside dans la réglementation. Les cinq pays dotés de quotas contraignants — la Sierra Leone, le Kenya, l’Ouganda, la Tanzanie et le Rwanda — affichent en moyenne 36,8 % de femmes au parlement. Les trois qui n’en ont pas — le Ghana, le Nigeria et la Gambie — affichent une moyenne de 9 %.\n\nLa Sierra Leone a laissé son texte, à dominante masculine, inchangé et a plutôt modifié les règles . Le pays a adopté en novembre 2022 la loi sur l’égalité des sexes et l’autonomisation des femmes, qui fixe un quota de 30 % de femmes au Parlement, au sein du gouvernement et dans d’autres organismes publics. La proportion de femmes au Parlement est ainsi passée d’environ 13 % à 28,2 % lors des élections suivantes, en juin 2023.\n\nRead more: Sexisme parlementaire en RDC : pourquoi les femmes élues restent des cibles\n\nLe Kenya a modifié à la fois son texte et sa législation en 2010, en introduisant une disposition constitutionnelle stipulant que pas plus des deux tiers des membres des organes élus ou nommés ne peuvent être du même sexe. Son parlement compte désormais 23,3 % de femmes, contre une moyenne de 6,6 % au cours des cinq années précédant la réforme.\n\nLe Nigeria n’a modifié ni l’un ni l’autre et affiche un taux de 3,9 %, le plus bas d’Afrique subsaharienne .\n\nPourquoi le langage reste important\n\nUn pays qui prend au sérieux la représentation des femmes a besoin de règles applicables. Le langage à lui seul ne suffira pas à garantir des sièges. Quiconque serait tenté de considérer une nouvelle formulation comme une victoire devrait se souvenir du quart de siècle de texte inclusif de la Gambie, qui n’a guère donné de résultats concrets.\n\nLe constat sur la langue plaide en faveur d’un changement pour différentes raisons. Le masculin par défaut est un héritage britannique dont on peut se débarrasser et que la moitié de mon échantillon a déjà supprimé, sans aucun coût. Une Constitution désignant chaque titulaire de fonction par le pronom « il » indique à chaque jeune fille qui la lit à qui appartient cette république.\n\nRead more: Accords de paix sur la RD Congo : où sont passées les femmes congolaises ?\n\nLa réforme constitutionnelle est en cours dans plusieurs pays du continent, ce qui m'amène à ces conclusions.\n\nLa révision constitutionnelle du Ghana en est à sa phase de mise en œuvre , et les organisations de femmes ont exigé que le texte révisé cesse de considérer que les références au genre masculin incluent automatiquement les femmes. Les rédacteurs au Ghana — et ailleurs — devraient formuler chaque amendement à l’instar du Kenya : en désignant explicitement la fonction.\n\nLes législateurs devraient également associer ces nouvelles formulations à des quotas contraignants, comme l’ont fait la Sierra Leone et le Kenya. Le Ghana s’est également engagé dans cette voie avec sa loi de 2024 sur la discrimination positive (égalité des sexes) . Sa mise en œuvre permettra de vérifier si la voie législative peut y donner des résultats, comme cela a été le cas en Sierra Leone.\n\nLes traducteurs méritent eux aussi une mission. La traduction des Constitutions dans les langues africaines — comme le montre la traduction de la Constitution en akuapem twi réalisée par un avocat ghanéen — élimine complètement le biais masculin, car ces langues ne l’ont jamais comporté. L’Afrique n’a pas inventé le pronom générique « il ».\n\nAfrique\n\ndroit\n\nlangue\n\ngenre\n\nConstitution\n\nRwanda\n\nKenya\n\nOuganda\n\nNigeria\n\nreprésentations\n\nGambie\n\nSierra Leone\n\nTanzanie\n\nGhana\n\néquité\n\ninclusion\n\nfemmes politiques"
     },
     {
       "id": "78c00955be9df1fd",
@@ -963,7 +988,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
       "source": "BBC News",
       "publisher": "BBC",
-      "published": "2026-12-24T23:14:29Z",
+      "published": "2026-12-25T01:21:15Z",
       "category": "Politics",
       "region": "Canada",
       "labels": [
@@ -978,33 +1003,6 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
-    },
-    {
-      "id": "9fb4b07747f3bc74",
-      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-      "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
-      "contentStatus": "Freely readable article text extracted from publisher page",
-      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-      "source": "The Guardian China",
-      "publisher": "The Guardian",
-      "published": "2026-12-23T10:30:22Z",
-      "category": "Politics",
-      "region": "China",
-      "labels": [
-        "Politics",
-        "China"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 725,
-      "readingMinutes": 4,
-      "isShort": false,
-      "isBreaking": false,
-      "imageUrl": "https://i.guim.co.uk/img/media/9d1182fdbc1c0de1acd3d97532db93ab5201b532/990_0_5042_4034/master/5042.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=04046a9a2bcb63c3bd6c607256ffd4ab",
-      "body": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law\n\nCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised.\n\nJimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time.\n\nOn Tuesday, local media and AFP reported that he had been taken to hospital, and noted a police presence outside the city’s Queen Mary hospital.\n\n“His physical condition is weaker and weaker. The two governments should release him immediately,” a friend of Lai told the Guardian, asking to remain anonymous for fear of repercussion.\n\nA spokesperson for the Hong Kong government declined to confirm the hospitalisation, citing privacy rules, but said prisoners could be transferred to public hospitals where necessary.\n\nLai’s lawyers say he has experienced significant weight loss in prison and has hypertension, diabetes and problems with his eyes and legs. In August last year, his trial was temporarily delayed when he reported experiencing heart palpitations.\n\nThe Hong Kong government spokesperson said authorities ensured “the custodial environment is safe, humane, appropriate and healthy in accordance with the law, including appropriate and timely medical support”.\n\nAlicia Kearns, the Conservative security spokesperson, urged the prime minister, Andy Burnham, to “urgently secure an update on [Lai’s] condition and access for British officials to assess his health”.\n\nKearns was one of a group of 20 cross-party parliamentarians who on 5 December wrote to Hong Kong’s chief executive asking to be able to visit Lai. She said on Tuesday that the request had been rejected. Asked about this, the Hong Kong government spokesperson said authorities handled “the custodial and visit arrangements for [Lai] in the same way as other persons in custody”.\n\nThe broader UK-China relationship has been warming, with Burnham meeting President Xi Jinping on the sidelines of the G20 summit in Miami earlier this month. The government says the Chinese premier, Li Qiang, will visit the UK in January and will be invited to Balmoral by King Charles.\n\nKearns said on Tuesday it would be “inconceivable for Premier Li to be welcomed at Balmoral next month” given the news about Lai. “He is a British citizen, and the government must bring him home before it is too late,” she said.\n\nA UK Foreign Office spokesperson said Lai’s case “continues to be a priority” for the government. “We continue to call for Jimmy Lai’s immediate release as part of our frank and constructive engagement with the Chinese and Hong Kong authorities, including at the highest levels,” they added.\n\nThe Chinese foreign ministry said on Wednesday it firmly opposed “external forces exploiting the Jimmy Lai case for smearing and hype”.\n\nLai was detained in 2020, soon after Beijing imposed a national security law on Hong Kong in response to huge and sometimes violent pro-democracy protests. The law in effect quashed the city’s once-vibrant political and civic opposition. Apple Daily, which had epitomised Hong Kong’s rabble-rousing press culture, closed in 2021.\n\nLai was found guilty last December of collusion with foreign countries. His sentence, the harshest yet imposed under the national security law, was condemned by governments and rights groups overseas as a sign of Hong Kong’s shrinking political freedoms.\n\nTomas Roberto of the Committee for Freedom in Hong Kong said: “The British government must join our call for transparency regarding Lai’s health and press for him to be released from prison on medical grounds as a matter of urgency. Foreign Secretary Ed Miliband should personally intervene on Lai’s behalf to make sure this happens.”\n\nReporters Without Borders echoed calls for the UK government to put pressure on the Hong Kong authorities. “His declining health and the reported lack of adequate medical treatment raise serious fears for his life,” the group said.\n\nThomas Benson of Hong Kong Watch, a UK-based advocacy group, said: “There is little to no chance a man in his condition will be able to survive the rest of his 20-year jail sentence. Without urgent intervention from the UK prime minister, Mr Lai, a British citizen, is sure to die behind bars.”\n\nAdditional reporting by Danny Vincent in Hong Kong\n\nJimmy Lai\n\nHong Kong\n\nChina\n\nPress freedom\n\nAsia Pacific\n\nNewspapers\n\nNewspapers & magazines\n\nnews",
-      "imageWidth": 1200,
-      "imageHeight": 630
     },
     {
       "id": "3e41e89d8fe256e9",
@@ -1152,6 +1150,33 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4620/live/7bd4fda0-ff87-11f1-9fa0-6d7365de9e4a.jpg"
     },
     {
+      "id": "e142e33259df5156",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Continue reading...",
+      "contentStatus": "Freely readable article text extracted from publisher page",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "source": "The Guardian China",
+      "publisher": "The Guardian",
+      "published": "2026-12-23T17:14:53Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 5,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 733,
+      "readingMinutes": 4,
+      "isShort": false,
+      "isBreaking": false,
+      "imageUrl": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e8c34557190f420d85b49d9ca1edf47d",
+      "body": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions\n\nChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.\n\nChina is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US.\n\nRare earths are a group of metallic elements that are crucial to the manufacture of high-tech sectors such as carmaking, electronics, renewable energy and defence. China dominates both supply and refining capacity.\n\nBeijing has already shown it can successfully leverage that supremacy on the world stage. Previous restrictions on rare earths were credited by many analysts for hastening a trade truce between China and the US, which is set to expire on 10 January.\n\nThe reported discussions signal Beijing’s willingness to use its strategic advantage against the US again. They raise the prospect that US efforts to hobble China’s chip industry could disrupt semiconductor supply chains at home and among its allies.\n\nThe US Congress on Monday approved legislation that would pressure allies including the Netherlands and Japan to tighten restrictions on chipmaking equipment sales to China or face unilateral US ⁠curbs. China’s foreign ministry said on Monday that it would “take resolute measures to firmly safeguard its sovereignty, security and development interests”, a warning repeated by its commerce ministry on Tuesday.\n\nDonald Trump declined on Tuesday to say whether he would sign the bill. In a 2am text message, he told the Wall Street Journal the legislation would “likely cause a large-scale trade war, and worse”.\n\nChinese officials have warned European chipmaking equipment suppliers since October that they could face consequences ​for complying with US restrictions that harm Chinese companies, Reuters reported.\n\nBeijing introduced regulations in ​April allowing it to penalise foreign companies that help enforce overseas restrictions ​it deems unlawful, including through asset freezes, trade bans and fines.\n\n“US and potential Chinese policy moves could put foreign semiconductor toolmakers in an impossible position,” said Kyle Chan, a fel­low at Brook­ings who is an expert on China’s indus­trial policy. “If they comply with either side, they could be severely punished by the other. Foreign toolmakers are critically dependent on both US technology and Chinese rare earths and magnets.”\n\nReuters said it could not determine whether Beijing had ‌decided to implement any of the measures or which markets might be targeted.\n\nIf the US were to rally its allies to effectively strangle China’s AI development, the situation would become a “‘life-or-death’ struggle over the right to develop”, Hu Xijin, a former chief editor of the state-backed tabloid Global Times, wrote on X, adding that China would respond with a “‘mutually destructive’ counter-stance”.\n\nafter newsletter promotion\n\n“If the US were to completely sever China’s access to external AI technologies, how could China possibly continue to supply the US with rare earths? I am confident that, under such circumstances, they would not be able to obtain even a single gram of Chinese rare earth materials,” he wrote.\n\nChina accounted for 91% of ​global refined output of rare earths used in magnets and 94% of production of high-performance sintered permanent magnets in 2024, according to the International Energy Agency.\n\nIts existing export controls are narrowly targeted, requiring licences for seven of the 17 rare earth elements and certain related products.\n\nThey pale in comparison to those Beijing introduced in October 2025, when it announced restrictions requiring licences for certain foreign-made products containing controlled Chinese rare earth materials worth as little as 0.1% of their value.\n\nLater that month, they were suspended when presidents Trump and Xi announced a truce in the escalating trade war between the world’s two largest economies. Ahead of the G20 summit earlier this month, where he and Xi met again, Trump said the truce would be extended. However, there has been no formal announcement on either side.\n\nThe moves come at a time of heightened scrutiny on the US-China technology race, after the scandal over an affair by the chief executive of the AI company Nvidia, Jensen Huang, with a woman US intelligence reportedly suspected was a Chinese spy .\n\nReuters contributed to this report.\n\nChina\n\nCritical minerals\n\nAI (artificial intelligence)\n\nUS foreign policy\n\nComputing\n\nAsia Pacific\n\nnews",
+      "imageWidth": 1200,
+      "imageHeight": 630
+    },
+    {
       "id": "30dc978d538d56d8",
       "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
       "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
@@ -1254,7 +1279,7 @@
       "isShort": false,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
-      "body": "MP Al Carns has had all of his medals stolen from his partner's home\n\nPublished 23 December 2026\n\nFormer armed forces minister Al Carns has said he has had all of his medals stolen, adding that they recognise 24 years of service and are worth more to him than their monetary value.\n\nIn a post on social media, the Birmingham Selly Oak MP and Afghanistan veteran said his Distinguished Service Order (DSO), Military Cross, OBE, and his mention in dispatches had been taken from his partner's home in Dorset on Tuesday night.\n\nDorset Police confirmed an investigation was under way into the break-in but no arrests have been made so far.\n\nLord Ashcroft, the chairman of the charity Crimestoppers, has personally offered a £50,000 reward in the hunt for the stolen medals.\n\nHe said: \"The selfish and heartless theft of a war veteran's medals representing nearly a quarter of a century of service has prompted me to step in with the offer of a £50,000 reward...\n\n\"Please share what you know anonymously about those involved and Crimestoppers will pass it on for you.\"\n\nCarns resigned from Sir Keir Starmer's government earlier this year in a row over defence spending.\n\nConservative Party leader Kemi Badenoch said the theft was appalling on many levels and a grotesque act from the morally bankrupt.\n\nCarns said the medals were \"worth more to me than their value\"\n\nSpeaking to the BBC, Carns described the break-in as \"completely gutting\".\n\nHe said: \"It looks like a couple of individuals have used something to smash a big double door, window. They have sneaked into the house. Rifled through every cupboard from top to bottom.\n\n\"They have stolen medals, watches, anything of value.\n\n\"Christmas is a time of celebration, being with family, peace, love, being together. I'm supposed to be with my kids for Christmas, I now can't, because I have to go and sort this out.\"\n\nHe added: \"Together, they are a recognition of 24 years of service and are worth more to me than their value.\"\n\nThe prime minister has been in touch with Carns following the theft of his medals, the BBC understands.\n\nMore stories from Birmingham\n\nPeople smugglers sentenced after lorry stopped Published 1 day ago\n\nThe day I carried Clint Eastwood's bags Published 1 day ago\n\nThe night of football violence outside Villa Park that took three years to unpick Published 1 day ago\n\nThe burglary was reported on Wednesday at 10:18 GMT with war medals taken from the property, a Dorset Police spokesperson added.\n\n\"The incident occurred sometime between 16:00 on Tuesday 22 December and 10.15 on Wednesday 23 December 2026.\"\n\nBrought up on an Aberdeen estate by his single mum in the 1980s, Carns joined the Royal Marines aged 19.\n\nHe went on to have a 24-year military career, though much of it is shrouded in secrecy.\n\nNow 46, he was awarded the Military Cross for gallantry displayed in Afghanistan in 2011, though the citation for his actions remains classified.\n\nThe veteran is calling on people to report any information they may have about the burglary anonymously to the charity Crimestoppers.\n\nHe said: \"I think it's an absolute disgrace. I hope these individuals are caught. I hope the full weight of the law lands on them, square and flat.\n\n\"I hope they are held accountable, and I hope it doesn't happen to anyone else.\"\n\nIn his social media post, Carns added: \"They also took an Omega with SBS on it and a Bremont with SBS engraved on the back.\"\n\nCarns posted photos of the stolen items on social media\n\nResponding on social media, Badenoch said: \"Very very sorry to hear this.\n\n\"This is appalling on so many levels. Stealing medals from veterans is a grotesque act from the morally bankrupt. What a vile thing to do at Christmas.\n\n\"Please share widely so these medals make their way back to their rightful owner.\"\n\nAdditional reporting by Joe Pike\n\nGet in touch\n\nTell us which stories we should cover in Birmingham and the Black Country\n\nFollow BBC Birmingham on BBC Sounds , Facebook , external , X , external and Instagram , external .\n\nRelated topics\n\nBirmingham\n\nVeterans\n\nDorset\n\nMore on this story\n\nCrimestoppers",
+      "body": "MP Al Carns has had all of his medals stolen from his partner's home\n\nPublished 23 December 2026\n\nFormer armed forces minister Al Carns has said he has had all of his medals stolen, adding that they recognise 24 years of service and are worth more to him than their monetary value.\n\nIn a post on social media, the Birmingham Selly Oak MP and Afghanistan veteran said his Distinguished Service Order (DSO), Military Cross, OBE, and his mention in dispatches had been taken from his partner's home in Dorset on Tuesday night.\n\nDorset Police confirmed an investigation was under way into the break-in but no arrests have been made so far.\n\nLord Ashcroft, the chairman of the charity Crimestoppers, has personally offered a £50,000 reward in the hunt for the stolen medals.\n\nHe said: \"The selfish and heartless theft of a war veteran's medals representing nearly a quarter of a century of service has prompted me to step in with the offer of a £50,000 reward...\n\n\"Please share what you know anonymously about those involved and Crimestoppers will pass it on for you.\"\n\nCarns resigned from Sir Keir Starmer's government earlier this year in a row over defence spending.\n\nConservative Party leader Kemi Badenoch said the theft was appalling on many levels and a grotesque act from the morally bankrupt.\n\nCarns said the medals were \"worth more to me than their value\"\n\nSpeaking to the BBC, Carns described the break-in as \"completely gutting\".\n\nHe said: \"It looks like a couple of individuals have used something to smash a big double door, window. They have sneaked into the house. Rifled through every cupboard from top to bottom.\n\n\"They have stolen medals, watches, anything of value.\n\n\"Christmas is a time of celebration, being with family, peace, love, being together. I'm supposed to be with my kids for Christmas, I now can't, because I have to go and sort this out.\"\n\nHe added: \"Together, they are a recognition of 24 years of service and are worth more to me than their value.\"\n\nThe prime minister has been in touch with Carns following the theft of his medals, the BBC understands.\n\nMore stories from Birmingham\n\nPeople smugglers sentenced after lorry stopped Published 1 day ago\n\nThe day I carried Clint Eastwood's bags Published 1 day ago\n\nThe night of football violence outside Villa Park that took three years to unpick Published 2 days ago\n\nThe burglary was reported on Wednesday at 10:18 GMT with war medals taken from the property, a Dorset Police spokesperson added.\n\n\"The incident occurred sometime between 16:00 on Tuesday 22 December and 10.15 on Wednesday 23 December 2026.\"\n\nBrought up on an Aberdeen estate by his single mum in the 1980s, Carns joined the Royal Marines aged 19.\n\nHe went on to have a 24-year military career, though much of it is shrouded in secrecy.\n\nNow 46, he was awarded the Military Cross for gallantry displayed in Afghanistan in 2011, though the citation for his actions remains classified.\n\nThe veteran is calling on people to report any information they may have about the burglary anonymously to the charity Crimestoppers.\n\nHe said: \"I think it's an absolute disgrace. I hope these individuals are caught. I hope the full weight of the law lands on them, square and flat.\n\n\"I hope they are held accountable, and I hope it doesn't happen to anyone else.\"\n\nIn his social media post, Carns added: \"They also took an Omega with SBS on it and a Bremont with SBS engraved on the back.\"\n\nCarns posted photos of the stolen items on social media\n\nResponding on social media, Badenoch said: \"Very very sorry to hear this.\n\n\"This is appalling on so many levels. Stealing medals from veterans is a grotesque act from the morally bankrupt. What a vile thing to do at Christmas.\n\n\"Please share widely so these medals make their way back to their rightful owner.\"\n\nAdditional reporting by Joe Pike\n\nGet in touch\n\nTell us which stories we should cover in Birmingham and the Black Country\n\nFollow BBC Birmingham on BBC Sounds , Facebook , external , X , external and Instagram , external .\n\nRelated topics\n\nBirmingham\n\nVeterans\n\nDorset\n\nMore on this story\n\nCrimestoppers",
       "imageWidth": 1200,
       "imageHeight": 675
     },
@@ -1389,6 +1414,33 @@
       "body": "Published 24 December 2026\n\nReform UK leader Nigel Farage's taxes are not being investigated by HMRC, a party spokesman has told the BBC.\n\nThe clarification follows Farage's comments in a podcast that tax authorities were \"all over\" him, adding: \"They will literally do anything to stop me.\"\n\nA Reform source said Farage was \"trying to illustrate a wider point\" about the pressure he was facing during the interview with Joe Lonsdale, co-founder of US tech firm Palantir.\n\nA spokesperson for HMRC said: \"We cannot comment on individual taxpayers due to confidentiality law.\"\n\nTax experts have previously speculated over Farage's tax liabilities from the £5m gift he received from crypto-billionaire Christopher Harborne.\n\nFarage told the American Optimist podcast: \"I've been through the stuff Trump was going through. I've got the lot.\n\n\"I've got leaked bank statements. I've got tax authorities all over me. I've got investigations into me. I've been through debanking, through all these things. They're desperate to stop change.\"\n\nLast month, in an interview with the BBC , external , Farage suggested an investigation by the Parliamentary Standards Commissioner into the £5m gift would find against him.\n\nAsked about its findings, he said: \"Do I think the establishment would find against me, the leader of an insurgent party? What a question to ask.\"\n\nFarage has said he was under \"no obligation\" to declare the gift from Harborne because it had been given before he was an MP.\n\nBridget Phillipson MP, chairwoman of the Labour Party, said: \"Nigel Farage ends 2026 how he started it - drowning in sleaze and scandal. The British public can clearly see he's not on their side, he's just in it for himself.\n\n\"If Farage has nothing to hide, he should have nothing to fear. He must for once be as open and transparent as possible to ensure no stone is left unturned in uncovering whether he's done anything wrong.\"\n\nFarage's comments come after Reform confirmed he would receive state-funded armed security after an increase in threats.\n\nFarage has previously said he will need protection \"until the day that I die\" in response to questions about the £5m gift he received.\n\nSign up for our Politics Essential newsletter to keep up with the inner workings of Westminster and beyond.\n\nRelated topics\n\nNigel Farage\n\nReform UK",
       "imageWidth": 1200,
       "imageHeight": 675
+    },
+    {
+      "id": "9fb4b07747f3bc74",
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
+      "contentStatus": "Freely readable article text extracted from publisher page",
+      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+      "source": "The Guardian China",
+      "publisher": "The Guardian",
+      "published": "2026-12-23T10:30:22Z",
+      "category": "Politics",
+      "region": "China",
+      "labels": [
+        "Politics",
+        "China"
+      ],
+      "sourceWeight": 5,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 725,
+      "readingMinutes": 4,
+      "isShort": false,
+      "isBreaking": false,
+      "imageUrl": "https://i.guim.co.uk/img/media/9d1182fdbc1c0de1acd3d97532db93ab5201b532/990_0_5042_4034/master/5042.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=04046a9a2bcb63c3bd6c607256ffd4ab",
+      "body": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law\n\nCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised.\n\nJimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time.\n\nOn Tuesday, local media and AFP reported that he had been taken to hospital, and noted a police presence outside the city’s Queen Mary hospital.\n\n“His physical condition is weaker and weaker. The two governments should release him immediately,” a friend of Lai told the Guardian, asking to remain anonymous for fear of repercussion.\n\nA spokesperson for the Hong Kong government declined to confirm the hospitalisation, citing privacy rules, but said prisoners could be transferred to public hospitals where necessary.\n\nLai’s lawyers say he has experienced significant weight loss in prison and has hypertension, diabetes and problems with his eyes and legs. In August last year, his trial was temporarily delayed when he reported experiencing heart palpitations.\n\nThe Hong Kong government spokesperson said authorities ensured “the custodial environment is safe, humane, appropriate and healthy in accordance with the law, including appropriate and timely medical support”.\n\nAlicia Kearns, the Conservative security spokesperson, urged the prime minister, Andy Burnham, to “urgently secure an update on [Lai’s] condition and access for British officials to assess his health”.\n\nKearns was one of a group of 20 cross-party parliamentarians who on 5 December wrote to Hong Kong’s chief executive asking to be able to visit Lai. She said on Tuesday that the request had been rejected. Asked about this, the Hong Kong government spokesperson said authorities handled “the custodial and visit arrangements for [Lai] in the same way as other persons in custody”.\n\nThe broader UK-China relationship has been warming, with Burnham meeting President Xi Jinping on the sidelines of the G20 summit in Miami earlier this month. The government says the Chinese premier, Li Qiang, will visit the UK in January and will be invited to Balmoral by King Charles.\n\nKearns said on Tuesday it would be “inconceivable for Premier Li to be welcomed at Balmoral next month” given the news about Lai. “He is a British citizen, and the government must bring him home before it is too late,” she said.\n\nA UK Foreign Office spokesperson said Lai’s case “continues to be a priority” for the government. “We continue to call for Jimmy Lai’s immediate release as part of our frank and constructive engagement with the Chinese and Hong Kong authorities, including at the highest levels,” they added.\n\nThe Chinese foreign ministry said on Wednesday it firmly opposed “external forces exploiting the Jimmy Lai case for smearing and hype”.\n\nLai was detained in 2020, soon after Beijing imposed a national security law on Hong Kong in response to huge and sometimes violent pro-democracy protests. The law in effect quashed the city’s once-vibrant political and civic opposition. Apple Daily, which had epitomised Hong Kong’s rabble-rousing press culture, closed in 2021.\n\nLai was found guilty last December of collusion with foreign countries. His sentence, the harshest yet imposed under the national security law, was condemned by governments and rights groups overseas as a sign of Hong Kong’s shrinking political freedoms.\n\nTomas Roberto of the Committee for Freedom in Hong Kong said: “The British government must join our call for transparency regarding Lai’s health and press for him to be released from prison on medical grounds as a matter of urgency. Foreign Secretary Ed Miliband should personally intervene on Lai’s behalf to make sure this happens.”\n\nReporters Without Borders echoed calls for the UK government to put pressure on the Hong Kong authorities. “His declining health and the reported lack of adequate medical treatment raise serious fears for his life,” the group said.\n\nThomas Benson of Hong Kong Watch, a UK-based advocacy group, said: “There is little to no chance a man in his condition will be able to survive the rest of his 20-year jail sentence. Without urgent intervention from the UK prime minister, Mr Lai, a British citizen, is sure to die behind bars.”\n\nAdditional reporting by Danny Vincent in Hong Kong\n\nJimmy Lai\n\nHong Kong\n\nChina\n\nPress freedom\n\nAsia Pacific\n\nNewspapers\n\nNewspapers & magazines\n\nnews",
+      "imageWidth": 1200,
+      "imageHeight": 630
     },
     {
       "id": "4dea4233e6ccb6d8",
@@ -2347,6 +2399,29 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
+      "id": "e07d8ba111b8547e",
+      "title": "Trump doesn't rule out US military action against Cuba",
+      "summary": "Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "publisher": "DW",
+      "published": "2026-12-25T04:29:00Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 26,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "b2344f293cc88e7c",
       "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
       "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
@@ -2421,6 +2496,29 @@
       "imageUrl": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Toronto-Maple-Leafs-Brandon-Duhaime.jpg"
     },
     {
+      "id": "acc9d0ea92b2966b",
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T04:52:42Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 20,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "ad3908bf5f640920",
       "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
       "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
@@ -2443,6 +2541,75 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg"
+    },
+    {
+      "id": "f88d2d3a78d97072",
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "summary": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T03:58:01Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 16,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "37953e667495a911",
+      "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+      "summary": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T03:07:41Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 14,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "9b1eb7e40a25bdef",
+      "title": "Can Libya overcome its divisions and build a unified army?",
+      "summary": "Saddam Haftar's appointment raises new questions about Washington's push to unite the country's rival forces.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T02:30:16Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 15,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
     },
     {
       "id": "853f5a252954a3ed",
@@ -2663,6 +2830,29 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51a9/live/6ce3c410-fee8-11f1-b9c5-a5d8fb8034de.jpg"
     },
     {
+      "id": "302b0768d080f93e",
+      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T00:21:25Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 14,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "4ec4227cc886c36f",
       "title": "Reform councillor charged over election papers",
       "summary": "Ryan Coogan is charged with making a false statement in a nomination paper.",
@@ -2831,29 +3021,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eed8/live/371a6960-fe07-11f1-8035-77e944f4cbcf.png"
     },
     {
-      "id": "7d12c28e9348d5be",
-      "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-      "summary": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-24T19:17:56Z",
-      "category": "Politics",
-      "region": "US",
-      "labels": [
-        "Politics",
-        "US"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 18,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
       "id": "5e3a5bfcad913d3a",
       "title": "Paedophile ex-MP Donaldson is 'skilled manipulator', review finds",
       "summary": "The report into his time in the UUP was commissioned after his conviction for child sex offences.",
@@ -2876,29 +3043,6 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/354a/live/b1c40160-fdfa-11f1-aeca-836e7cd560a6.jpg"
-    },
-    {
-      "id": "55f8ce9dc5bc30d2",
-      "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
-      "summary": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-24T18:51:14Z",
-      "category": "Politics",
-      "region": "Canada",
-      "labels": [
-        "Politics",
-        "Canada"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 22,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
     },
     {
       "id": "b28c95f806b75317",
@@ -3043,29 +3187,6 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/614a2eb0-fe01-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "7e9c00f1bed893dd",
-      "title": "Can India challenge China’s manufacturing dominance?",
-      "summary": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-24T17:00:00Z",
-      "category": "Politics",
-      "region": "Canada",
-      "labels": [
-        "Politics",
-        "Canada"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 20,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
     },
     {
       "id": "f25ce01d50c45456",
@@ -4270,56 +4391,6 @@
       "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089989"
     },
     {
-      "id": "e6844ef3409d3a63",
-      "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
-      "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
-      "source": "Sky Sports",
-      "publisher": "Sky Sports",
-      "published": "2026-12-24T17:25:00Z",
-      "category": "Sports",
-      "region": "UK",
-      "labels": [
-        "Sports",
-        "UK",
-        "Rugby",
-        "Saracens"
-      ],
-      "sourceWeight": 3,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 22,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://e2.365dm.com/26/12/1920x1080/skysports-kyle-sinckler-england-rugby-union_7441083.jpg?20261224172019"
-    },
-    {
-      "id": "11bd0764ffc8c604",
-      "title": "Who died in 2026? Notable deaths of the year",
-      "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-24T00:09:06Z",
-      "category": "Politics",
-      "region": "UK",
-      "labels": [
-        "Politics",
-        "UK"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 21,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png"
-    },
-    {
       "id": "f9d894684fda36a8",
       "title": "China confirms first Mers virus cases since 2015, including one death",
       "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said. Continue reading...",
@@ -4489,6 +4560,29 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31ec/live/2ee5e640-fd47-11f1-846a-eb263a05727a.jpg"
     },
     {
+      "id": "7203c62aa0996fbc",
+      "title": "A Ukrainian soldier prays for peace on Christmas",
+      "summary": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T05:47:58Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 19,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "04c423553bee1d46",
       "title": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
       "summary": "Parents of a 15-year-old in Lebanon say ChatGPT reinforced his suicidal thoughts, exposing cross-cultural gaps in safety guardrails.",
@@ -4537,6 +4631,52 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg"
     },
     {
+      "id": "e16a466b5f3e298a",
+      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "summary": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T05:28:55Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 15,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "d8951a666184ef6b",
+      "title": "Christmas Eve flooding hits California’s Bay Area",
+      "summary": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T04:23:51Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 16,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "d15410b6b3ffc10a",
       "title": "The best Minor League promos of 2026 -- one from every organization",
       "summary": "This feed supplied a headline but no article summary.",
@@ -4556,6 +4696,29 @@
       "focus": "Blue Jays",
       "sourceType": "news",
       "wordCount": 0,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "9fe33c17f1eb5739",
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "summary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T04:58:44Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 14,
       "readingMinutes": 1,
       "isShort": true,
       "isBreaking": false
@@ -4634,6 +4797,29 @@
       "imageUrl": "https://i.guim.co.uk/img/media/25af4f713e540aa062d031ae295a256946d12bbe/695_47_5131_4105/master/5131.jpg?width=700&quality=85&auto=format&fit=max&s=fadcc095474bfcc19b13e9fc6828b80b"
     },
     {
+      "id": "3d50cbe16ce08b4a",
+      "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "summary": "Cuba denounces Trinidad's decision to downgrade ties, calling it 'total submission' to US policy.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T04:16:29Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 14,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "cb8b8635a734b8e3",
       "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
       "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
@@ -4658,61 +4844,37 @@
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg"
     },
     {
-      "id": "b88dd2f2be67248c",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+      "id": "0990146cb9398ed2",
+      "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+      "summary": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
       "contentStatus": "Source-provided feed summary",
-      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "source": "Ars Technica",
-      "publisher": "Ars Technica",
-      "published": "2026-12-22T20:54:28Z",
-      "category": "Tech",
+      "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T03:31:33Z",
+      "category": "Politics",
       "region": "World",
       "labels": [
-        "Tech",
-        "World"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 12,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg"
-    },
-    {
-      "id": "1299d7488fd83ecc",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "publisher": "TechCrunch",
-      "published": "2026-12-24T22:32:42Z",
-      "category": "Tech",
-      "region": "World",
-      "labels": [
-        "Tech",
+        "Politics",
         "World"
       ],
       "sourceWeight": 4,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 35,
+      "wordCount": 15,
       "readingMinutes": 1,
       "isShort": true,
       "isBreaking": false
     },
     {
-      "id": "9267073157184cb4",
-      "title": "Paul knocked out before farcical KSI confrontation",
-      "summary": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+      "id": "abe23adc3c357959",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
       "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
       "source": "BBC News",
       "publisher": "BBC",
-      "published": "2026-12-24T23:52:31Z",
+      "published": "2026-12-25T03:16:22Z",
       "category": "Politics",
       "region": "World",
       "labels": [
@@ -4722,69 +4884,21 @@
       "sourceWeight": 4,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 25,
+      "wordCount": 18,
       "readingMinutes": 1,
       "isShort": true,
       "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4833/live/bde21e70-fff1-11f1-aa45-d19e6619669c.jpg"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "13fc7912088e7217",
-      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-      "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+      "id": "321361978fa9cbf9",
+      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+      "summary": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi's home.",
       "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T00:06:55Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 21,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d9/live/e3e56c70-fa2a-11f1-89f2-4ff09550d950.jpg"
-    },
-    {
-      "id": "1a6eb7f0a245d983",
-      "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
-      "summary": "The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules “People from overseas have always made a major contribution to the UK, economically and culturally,” says Andy Burnham in his ambitious 10-year plan for Britain. The government will “reject calls for net zero migration or even net minus”, according to the 200-page tome published last week. But more controlled migration will mean that “communities across Britain can genuinely welcome newcomers, without fearing that change will come too quickly”. Continue reading...",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
-      "source": "The Guardian Economics",
-      "publisher": "The Guardian",
-      "published": "2026-12-20T13:07:30Z",
-      "category": "Economics",
-      "region": "UK",
-      "labels": [
-        "Economics",
-        "UK"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 92,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://i.guim.co.uk/img/media/6403d1650f9b4ac86b7edb5dfab2c6dccc9fe186/833_0_6143_4916/master/6143.jpg?width=700&quality=85&auto=format&fit=max&s=bbca4de44b98e6445edce8e321048f0e"
-    },
-    {
-      "id": "912fd13fc6c419a2",
-      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-      "summary": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
       "source": "Al Jazeera",
       "publisher": "Al Jazeera",
-      "published": "2026-12-24T23:37:00Z",
+      "published": "2026-12-25T02:37:00Z",
       "category": "Politics",
       "region": "Middle East",
       "labels": [
@@ -4794,163 +4908,20 @@
       "sourceWeight": 4,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 18,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "91fd3c88f698e95a",
-      "title": "Libya’s eastern commander hands military command to son in succession move",
-      "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-24T23:28:18Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 18,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "f08441fd337a8eaf",
-      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-24T23:02:45Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 23,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
-    },
-    {
-      "id": "de924c551e54f29a",
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T00:02:53Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 15,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "92cef20d6c217ad2",
-      "title": "Four festive derbies key for Welsh URC prospects",
-      "summary": "Festive derbies will go a long way towards determining United Rugby Championship targets for Cardiff, Dragons, Ospreys and Scarlets.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cknvvy535y0qo",
-      "source": "BBC Rugby Union",
-      "publisher": "BBC",
-      "published": "2026-12-21T04:23:40Z",
-      "category": "Sports",
-      "region": "England",
-      "labels": [
-        "Sports",
-        "England",
-        "Rugby"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
       "wordCount": 19,
       "readingMinutes": 1,
       "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4434/live/0985c380-fd23-11f1-adc9-23e6e114da34.jpg"
-    },
-    {
-      "id": "d838ef8c945ae706",
-      "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-      "summary": "Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of \"calm\" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "publisher": "DW",
-      "published": "2026-12-24T18:59:00Z",
-      "category": "Politics",
-      "region": "Europe",
-      "labels": [
-        "Politics",
-        "Europe"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 33,
-      "readingMinutes": 1,
-      "isShort": true,
       "isBreaking": false
     },
     {
-      "id": "af0435688484c767",
-      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-      "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+      "id": "fc5c24e44ba9bdec",
+      "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+      "summary": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa.",
       "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-24T22:28:24Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 16,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "2c476bac36a55431",
-      "title": "What’s behind the $1 trillion US holiday shopping spree?",
-      "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
       "source": "Al Jazeera",
       "publisher": "Al Jazeera",
-      "published": "2026-12-24T22:08:21Z",
+      "published": "2026-12-25T03:45:37Z",
       "category": "Politics",
       "region": "World",
       "labels": [
@@ -4961,6 +4932,29 @@
       "focus": "",
       "sourceType": "news",
       "wordCount": 15,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "1c13f84d7acf7347",
+      "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+      "summary": "A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T02:30:55Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 19,
       "readingMinutes": 1,
       "isShort": true,
       "isBreaking": false
@@ -5151,16 +5145,16 @@
       "skipped": 2
     },
     {
-      "source": "ProPublica",
-      "succeeded": 2,
-      "failed": 0,
-      "skipped": 1
-    },
-    {
       "source": "The Conversation — Africa",
       "succeeded": 3,
       "failed": 0,
       "skipped": 0
+    },
+    {
+      "source": "ProPublica",
+      "succeeded": 2,
+      "failed": 0,
+      "skipped": 1
     },
     {
       "source": "Foreign Policy in Focus",
@@ -5189,20 +5183,28 @@
   ],
   "bbcTopStories": [
     {
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-      "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+      "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
     },
     {
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
       "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
       "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
+    },
+    {
+      "title": "Royal Family to attend traditional service at Sandringham",
+      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
+      "description": "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e766/live/7429c120-ffab-11f1-942a-a1fbc94268d0.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 575
     },
     {
       "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
@@ -5217,14 +5219,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o",
       "description": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
-      "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
-      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
     },
@@ -5245,7 +5239,7 @@
       "imageHeight": 576
     },
     {
-      "title": "Exceptionally mild Christmas puts century-old record at risk",
+      "title": "Exceptionally mild weather puts century-old record at risk",
       "url": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo",
       "description": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c5cc/live/884b8690-ff9f-11f1-857b-116d6e26972c.jpg",
@@ -5261,18 +5255,18 @@
       "imageHeight": 575
     },
     {
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
-      "description": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg",
+      "title": "Man arrested over teenager's stab death in Eltham",
+      "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o",
+      "description": "Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/44cf/live/07caad90-ffb6-11f1-8339-b1ccc0a8b0b9.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
     },
     {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
-      "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+      "title": "Congo river floods kill dozens in Kinshasa",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
     },
@@ -5285,44 +5279,68 @@
       "imageHeight": 576
     },
     {
-      "title": "The snow art Christmas scenes that have taken over part of Glasgow",
-      "url": "https://www.bbc.co.uk/news/articles/c3177gj5471ro",
-      "description": "Lisa Good has created snow art for the windows of more than two dozen shops and homes.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5923/live/b43a98e0-feb9-11f1-b629-6b90790b66f4.jpg",
+      "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+      "url": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o",
+      "description": "How much attention did you pay to what happened in the world between January and March 2026?",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5bfe/live/88fc3710-f94b-11f1-a177-cdd300155b36.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
     },
     {
-      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
-      "description": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3227/live/56e8a890-fee5-11f1-857b-116d6e26972c.jpg",
+      "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
+      "description": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+      "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
+      "url": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o",
+      "description": "Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1887/live/154308b0-f984-11f1-857b-116d6e26972c.jpg",
       "imageWidth": 1024,
       "imageHeight": 575
     },
     {
-      "title": "Take on BBC Sport's Christmas crossword",
-      "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo",
-      "description": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
+      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
+      "description": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
       "imageWidth": 1024,
       "imageHeight": 576
     },
     {
-      "title": "Who died in 2026? Notable deaths of the year",
-      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko",
-      "description": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
-      "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
-      "url": "https://www.bbc.co.uk/news/articles/c5744lpv293jo",
-      "description": "Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/10c4/live/afd181a0-fd75-11f1-bba7-8df62552dfa9.jpg",
+      "title": "Warning for festive swims as large waves and high tides forecast",
+      "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po",
+      "description": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/490d/live/18ff9f20-fdf0-11f1-aeca-836e7cd560a6.jpg",
       "imageWidth": 1024,
       "imageHeight": 575
+    },
+    {
+      "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
+      "description": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
     },
     {
       "title": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
@@ -5357,30 +5375,6 @@
       "imageHeight": 575
     },
     {
-      "title": "Medal thieves are scum of the earth, MP Carns says",
-      "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro",
-      "description": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/737e/live/427c0090-ff77-11f1-b462-6bbda1ac84cb.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 571
-    },
-    {
-      "title": "Tube strike on New Year's Eve called off",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo",
-      "description": "The day of industrial action by the TSSA union would have affected services on the Piccadilly line.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9bf8/live/02dfc200-ffb8-11f1-8339-b1ccc0a8b0b9.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 575
-    },
-    {
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-      "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
       "title": "Download now",
       "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo",
       "description": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
@@ -5393,14 +5387,6 @@
       "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&&&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
       "description": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/358a/live/3b36cd00-f9b5-11f1-b462-6bbda1ac84cb.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
-      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
-      "description": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
       "imageWidth": 1024,
       "imageHeight": 576
     },
@@ -5429,6 +5415,14 @@
       "imageHeight": 575
     },
     {
+      "title": "Take on BBC Sport's Christmas crossword",
+      "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo",
+      "description": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
       "title": "Barry to remain with England as Ipswich move off",
       "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o",
       "description": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
@@ -5448,10 +5442,10 @@
   "bbcTopStoriesStatus": {
     "source": "BBC News",
     "feedUrl": "https://feeds.bbci.co.uk/news/rss.xml",
-    "checkedAt": "2026-12-25T00:12:22.289694Z",
+    "checkedAt": "2026-12-25T05:56:02.873535Z",
     "available": true,
     "fresh": true,
-    "fetchedAt": "2026-12-25T00:12:22.289694Z"
+    "fetchedAt": "2026-12-25T05:56:02.873535Z"
   },
   "policies": {
     "topPublisherCap": 2,
