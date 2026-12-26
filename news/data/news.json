@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T21:17:57.455197Z",
+  "generatedAt": "2026-12-26T05:48:20.525766Z",
   "topStoryIds": [
     "71c5e79df25a32e1",
     "825312f3cd7f4b44",
-    "87d28ff4cef3e5a9",
+    "cad2c398e440eb75",
     "e0e170a9eae0c347",
-    "f766310a2d3a23f3",
+    "87d28ff4cef3e5a9",
     "92af7d4382dbd74c",
     "1f9dc5cdfa2478cc"
   ],
@@ -16,7 +16,8 @@
       "2a7682840f421fa9",
       "021c088df687e554",
       "e142e33259df5156",
-      "d508b82f6493c7f6"
+      "84c4691e26354003",
+      "5fc8e6455d80c9d0"
     ],
     "Tech": [
       "825312f3cd7f4b44",
@@ -28,9 +29,9 @@
     ],
     "Economics": [
       "e0e170a9eae0c347",
+      "cad2c398e440eb75",
       "87d28ff4cef3e5a9",
-      "c145f3cda8427d55",
-      "f766310a2d3a23f3"
+      "c145f3cda8427d55"
     ],
     "Sports": [
       "dbb77d31d83d8bca",
@@ -115,29 +116,29 @@
       "imageHeight": 600
     },
     {
-      "id": "87d28ff4cef3e5a9",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "id": "cad2c398e440eb75",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "contentStatus": "Freely readable article text extracted from publisher page",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
       "source": "BBC Business",
       "publisher": "BBC",
-      "published": "2026-12-24T19:16:27Z",
+      "published": "2026-12-25T14:01:20Z",
       "category": "Economics",
-      "region": "Canada",
+      "region": "US",
       "labels": [
         "Economics",
-        "Canada"
+        "US"
       ],
       "sourceWeight": 5,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 782,
+      "wordCount": 846,
       "readingMinutes": 4,
       "isShort": false,
       "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-      "body": "Published 24 December 2026\n\nSome Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.\n\nCanada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.\n\nA series of cyber-attacks and outages have raised concerns in recent weeks over the security of Canadians' financial assets.\n\nCanadian media outlets have reported that some people have been unable to withdraw the exact amounts they want from their banks, or were told there was not enough cash on hand.\n\nSome said they were turned away or told that there were not enough small notes available.\n\nThe Bank of Canada said in a statement to media that demand to withdraw cash has surged \"over and above regular holiday demand\", leading some branches to run short on physical cash.\n\nIt said it is working to meet the increased demand.\n\nThe Desjardins Group, a Canadian financial services cooperative, also told the BBC it has seen higher cash demand at certain locations.\n\nIn its statement, Desjardins likened keeping cash on hand to maintaining a food and water supply in case of a power outage, but said people should \"exercise caution\".\n\n\"We welcome the federal government's efforts to better prepare Canadians for emergencies, including potential cyber threats,\" Desjardins said, adding it is important to be cautious, as keeping large amounts of cash at home also carries risks, including theft.\n\nWhy Canada is asking citizens to keep cash on hand Published 3 days ago\n\nThe Canadian Bankers Association, speaking on behalf of the industry, said that banks routinely forecast customer demand for cash and work to ensure branches and cash machines are adequately stocked, including during periods of higher demand.\n\n\"This is part of normal banking operations,\" a spokesperson said in a statement to the BBC.\n\n\"Canadians can be confident that banks have well-established processes in place to manage fluctuations in cash demand and are working to ensure customers continue to have access to cash,\" the spokesperson said.\n\nFour of Canada's six major banks - Scotiabank, Bank of Montreal, Royal Bank of Canada and Canadian Imperial Bank of Commerce (CIBC) - referred to the industry association's statement when contacted by the BBC.\n\nCash machine operators have also reported an increase in withdrawals.\n\nBill Eaton, president of RapidCash, a company that operates around 2,000 cash machines across Canada, told the BBC there has been \"a clear increase\".\n\n\"This is not a bank run and it is not a solvency issue,\" he said. \"It is a logistics issue.\n\n\"When millions of people decide at the same time to hold a few days of essential expenses in small bills, branches and ATMs that are stocked for normal demand run short of particular denominations first, especially $5, $10 and $20 bills, and deliveries take time to catch up, particularly in Christmas week.\"\n\nTinned food and long-life milk boost retail sales after 'Be Ready' campaign launch Published 20 November\n\nWe have never seen this many cyber-attacks. This is why they're happening Published 7 days ago\n\nEconomist Don Drummond told the BBC on Thursday that bank branches and cash machines typically hold a set amount of cash and can sometimes run short.\n\n\"A small number of people at precise times found cash wasn't there,\" he said.\n\nLast week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.\n\nThe uptick in cash withdrawals came after the statement, which also brought fresh attention to a checklist released this month by Ottawa to help households prepare for a natural disaster or an Artificial Intelligence-enabled digital outage.\n\nThat list included guidance on digital security and advice to keep some cash, food and water on hand for such events.\n\nThe CDIC statement heightened concerns among Canadians already worried about possible cyber-attacks. It later issued an apology for \"any confusion it caused\".\n\n\"Canadians' deposits are safe and CDIC is an important part of that protection. We protect eligible deposits should a member institution become unable to meet its financial obligations, including as a result of a cyberattack,\" it clarified.\n\nThe first CDIC statement was \"absolutely incompetent on their part\", Drummond said.\n\n\"They stated something that was true but gave absolutely no context for it.\"\n\nDrummond expects any cash shortages to be short-lived.\n\n\"And I suspect the government will clarify things and try to calm people,\" he said.\n\n[Cash machines] \"will be stuffed with a lot of cash they don't need for a little while\".\n\nRelated topics\n\nCanada",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "body": "Donald Trump speaks at Mar-a-Lago in Palm Beach, Florida on 24 December\n\nPublished 25 December 2026\n\nChina has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law.\n\nLate on Thursday, President Trump said \"I'll sign it\" after Congress passed the legislation earlier in the week.\n\nIt means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.\n\nThe most advanced technology is crucial to the AI race, and scrutiny over it has increased because of the Nvidia scandal .\n\nIn an unusually strong and direct statement on its website, the Chinese Commerce Ministry said the legislation \"seriously interferes with the sovereignty of other countries\" and \"severely undermines the international economic and trade order\".\n\nIt added that \"China will definitely take resolute countermeasures\" to protect its own interests.\n\n\"If the US legislation is implemented, it will inevitably trigger massive disruption and chaos in international supply chains, and the US should bear full responsibility for this,\" the statement said.\n\nTrump acknowledged the potentially serious impact on the global economy Wednesday when he told the Wall Street Journal the new laws would \"likely cause a large-scale trade war, and worse\".\n\nThe strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week.\n\nIt was intended to remove uncertainty about tariffs and the flow of rare earths from China to the US. The raw materials are crucial to much technology manufacturing, including computer chips.\n\nBeijing controls global supplies with around 90% of refining capacity and has used them as leverage in trade talks in the past.\n\nThe US government has been working to reduce that dependence and the six-month extension gave it more time to boost domestic production and find alternative sources.\n\nIn a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that \"a lot of the details are up to the president\", before adding that \"we want to guard our elite chips, but other chips, we want to sell\".\n\nThe details of how any US laws are applied are likely to draw close scrutiny from Congress given that issue was at the heart of the combative testimony Commerce Secretary Howard Lutnick gave last week.\n\nHe rejected accusations that he hadn't been strong enough in enforcing the rules but acknowledged that chip \"smuggling happens\".\n\nCommerce Secretary Howard Lutnick testifies to Congress on 17 December\n\nSince 2022, the US has banned the most advanced chips from being sent to China over fears they could aid Beijing's military and technological capabilities.\n\nThe chips have become crucial to the development of AI technology and related tools that both of the world's biggest economies want to dominate .\n\nWhen it comes to the chips that make AI possible \"the US plus its partners in Taiwan and Korea have a commanding lead\" over China, according to Chris Miller of Tufts University, author of Chip War.\n\nTrade in computer chips and other goods that enable AI reached nearly $4.2tn (£3.3tn) last year and is on course to grow again as the world uses more AI services.\n\nThat growth has offset negative global economic effects from the war in the Middle East, but could now be in jeopardy.\n\nUS allies the European Union (EU) and Japan have criticised the new controls given they have companies that stand to lose out on sales to China.\n\nAmongst those is Netherlands-based ASML, which is Europe's most valuable company and makes the most advanced chipmaking machines in the world.\n\nThose are already banned from China, but lower-level machines and maintenance services could be affected by the new laws which the company warned \"could further disrupt global semiconductor supply chains, exacerbating existing shortages\".\n\nThe EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply, and Chinese retaliation for complying.\n\nUS firms have also warned that their sales will be hurt and that could dent the country's economic growth.\n\nNvidia is regarded as the world's key producer of AI chips, and according to the tech analyst Dan Ives \"in a worst case scenario\" 15%-20% of its chip sales could be affected.\n\nPresident Trump may feel he has little choice but to sign the new laws into force given the strong support in Washington from both Republicans and Democrats.\n\nHowever, he may have to deal with even more retaliation from Beijing in the new year given that Democrats are already talking about trying to impose more export controls when they take control of Congress.\n\nRelated topics\n\nChina-US relations\n\nChina\n\nArtificial intelligence\n\nDonald Trump\n\nMore on this story\n\nUS and China agree to extend trade truce by six months Published 1 day ago\n\nUS government to invest in rare earths production Published 10 July 2025\n\nLutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing Published 17 December",
       "imageWidth": 1200,
       "imageHeight": 675
     },
@@ -169,29 +170,29 @@
       "imageHeight": 630
     },
     {
-      "id": "f766310a2d3a23f3",
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "id": "87d28ff4cef3e5a9",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "contentStatus": "Freely readable article text extracted from publisher page",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
       "source": "BBC Business",
       "publisher": "BBC",
-      "published": "2026-12-24T14:25:11Z",
+      "published": "2026-12-24T19:16:27Z",
       "category": "Economics",
-      "region": "US",
+      "region": "Canada",
       "labels": [
         "Economics",
-        "US"
+        "Canada"
       ],
       "sourceWeight": 5,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 851,
+      "wordCount": 781,
       "readingMinutes": 4,
       "isShort": false,
       "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-      "body": "Chinese leader Xi Jinping and President Donald Trump in Beijing in May\n\nPublished 23 December 2026\n\nThe US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.\n\nThe pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".\n\nThe move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised .\n\nChina's Commerce Ministry confirmed the agreement, saying the sides will work together to \"promote the stable development\" of their economic ties.\n\nThe extension follows \"important consensus reached by the two heads of state\" during their most recent meeting in Miami this month, the Ministry added.\n\nBessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.\n\n\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote.\n\nThe existing trade truce, which put a pause to steep tariffs threatened between the sides, was set to expire on 10 January.\n\nTrump confirmed the six-month extension during an event in Florida, saying the move would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\".\n\nThe truce extension would also be great for farmers, Trump said during a signing of a new law that will expand access to loans and other measures for American producers.\n\nBeijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House.\n\nThe latest agreement was \"good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said.\n\nUS Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer pictured in September\n\nThe president has long argued that tariffs would address trade imbalances between the US and its economic partners.\n\nLast year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak.\n\nThe extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.\n\nThe sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.\n\nAs well as agreeing to buy more US agricultural goods under the deal, Beijing promised to suspend export restrictions on rare earths , which are essential for most technology manufacturing and of which China refines 90% of global supplies.\n\nThe latest extension will benefit both sides given the new export controls on computer chips passed by Congress this week, former Assistant US Trade Representative for China Jeff Moon told the BBC.\n\nMichael Beeman, a former US trade official during Trump's first term, told the BBC the US administration \"appears eager to provide assurance to markets that the status quo with China will not be disrupted for now\".\n\nWhat remained unsaid, according to Beeman, was whether any progress had been made on moving beyond the current status quo.\n\nA person familiar with the agreement told the BBC it was achieved thanks to the success of this year's four meetings between President Trump and President Xi.\n\nThe extension will give the two sides more time to work through their outstanding disagreements, such as export controls on computer chips and other technology.\n\nIt will also allow the US to make more progress in its efforts to expand domestic supplies of critical minerals and magnets.\n\nThe US government has been supporting companies such as MP Materials and USA Rare Earths in increasing their production.\n\nTo play this video you need to enable JavaScript in your browser.\n\nThis video can not be played\n\nWatch: Why the US plans to restrict AI chip exports matters\n\nTrump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad.\n\nSemiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness.\n\nThe US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said.\n\nBeijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress's tougher measures through weak enforcement, Moon added.\n\nBeijing has threatened retaliation over the proposed chip law , calling the rules \"egregious in nature\".\n\nRelated topics\n\nInternational Business\n\nChina\n\nTrade\n\nEconomics\n\nTrump tariffs\n\nDonald Trump\n\nMore on this story\n\nChina is winning one AI race, the US another - but either might pull ahead Published 7 April\n\nWhy new US chip controls will be all but impossible to enforce Published 2 days ago",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+      "body": "Published 24 December 2026\n\nSome Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.\n\nCanada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.\n\nA series of cyber-attacks and outages have raised concerns in recent weeks over the security of Canadians' financial assets.\n\nCanadian media outlets have reported that some people have been unable to withdraw the exact amounts they want from their banks, or were told there was not enough cash on hand.\n\nSome said they were turned away or told that there were not enough small notes available.\n\nThe Bank of Canada said in a statement to media that demand to withdraw cash has surged \"over and above regular holiday demand\", leading some branches to run short on physical cash.\n\nIt said it is working to meet the increased demand.\n\nThe Desjardins Group, a Canadian financial services cooperative, also told the BBC it has seen higher cash demand at certain locations.\n\nIn its statement, Desjardins likened keeping cash on hand to maintaining a food and water supply in case of a power outage, but said people should \"exercise caution\".\n\n\"We welcome the federal government's efforts to better prepare Canadians for emergencies, including potential cyber threats,\" Desjardins said, adding it is important to be cautious, as keeping large amounts of cash at home also carries risks, including theft.\n\nWhy Canada is asking citizens to keep cash on hand Published 4 days ago\n\nThe Canadian Bankers Association, speaking on behalf of the industry, said that banks routinely forecast customer demand for cash and work to ensure branches and cash machines are adequately stocked, including during periods of higher demand.\n\n\"This is part of normal banking operations,\" a spokesperson said in a statement to the BBC.\n\n\"Canadians can be confident that banks have well-established processes in place to manage fluctuations in cash demand and are working to ensure customers continue to have access to cash,\" the spokesperson said.\n\nFour of Canada's six major banks - Scotiabank, Bank of Montreal, Royal Bank of Canada and Canadian Imperial Bank of Commerce (CIBC) - referred to the industry association's statement when contacted by the BBC.\n\nCash machine operators have also reported an increase in withdrawals.\n\nBill Eaton, president of RapidCash, a company that operates around 2,000 cash machines across Canada, told the BBC there has been \"a clear increase\".\n\n\"This is not a bank run and it is not a solvency issue,\" he said. \"It is a logistics issue.\n\n\"When millions of people decide at the same time to hold a few days of essential expenses in small bills, branches and ATMs that are stocked for normal demand run short of particular denominations first, especially $5, $10 and $20 bills, and deliveries take time to catch up, particularly in Christmas week.\"\n\nTinned food and long-life milk boost retail sales after 'Be Ready' campaign launch Published 20 November\n\nWe have never seen this many cyber-attacks. This is why they're happening Published 18 December\n\nEconomist Don Drummond told the BBC on Thursday that bank branches and cash machines typically hold a set amount of cash and can sometimes run short.\n\n\"A small number of people at precise times found cash wasn't there,\" he said.\n\nLast week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.\n\nThe uptick in cash withdrawals came after the statement, which also brought fresh attention to a checklist released this month by Ottawa to help households prepare for a natural disaster or an Artificial Intelligence-enabled digital outage.\n\nThat list included guidance on digital security and advice to keep some cash, food and water on hand for such events.\n\nThe CDIC statement heightened concerns among Canadians already worried about possible cyber-attacks. It later issued an apology for \"any confusion it caused\".\n\n\"Canadians' deposits are safe and CDIC is an important part of that protection. We protect eligible deposits should a member institution become unable to meet its financial obligations, including as a result of a cyberattack,\" it clarified.\n\nThe first CDIC statement was \"absolutely incompetent on their part\", Drummond said.\n\n\"They stated something that was true but gave absolutely no context for it.\"\n\nDrummond expects any cash shortages to be short-lived.\n\n\"And I suspect the government will clarify things and try to calm people,\" he said.\n\n[Cash machines] \"will be stuffed with a lot of cash they don't need for a little while\".\n\nRelated topics\n\nCanada",
       "imageWidth": 1200,
       "imageHeight": 675
     },
@@ -331,28 +332,51 @@
       "imageHeight": 630
     },
     {
-      "id": "d508b82f6493c7f6",
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-      "source": "UN News",
-      "publisher": "UN News",
-      "published": "2026-12-21T12:00:00Z",
+      "id": "84c4691e26354003",
+      "title": "Ecuador floods and landslides kill at least 17",
+      "summary": "Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.",
+      "contentStatus": "Freely readable article text extracted from publisher page",
+      "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "publisher": "DW",
+      "published": "2026-12-26T03:09:00Z",
       "category": "Politics",
-      "region": "Africa",
+      "region": "US",
       "labels": [
         "Politics",
-        "Africa"
+        "US"
       ],
       "sourceWeight": 4,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 51,
+      "wordCount": 257,
+      "readingMinutes": 2,
+      "isShort": false,
+      "isBreaking": false,
+      "body": "Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.\n\nAt least 17 people have been killed in landslides and flooding following heavy rains in Ecuador , authorities said on Friday.\n\nThe most recent floods began on Thursday, triggering landslides in the northwest coastal region of Esmeraldas.\n\nThey destroyed homes, blocked roads and buried people.\n\nImages shared on social media showed people as they walked through the streets, with water up to their waists, and searched through the rubble.\n\nInfrastructure Minister Roberto Luque said that the government had deployed heavy machinery, including pumping equipment, to clear the blocked roads and drain accumulated floodwater.\n\nIt also set up a temporary shelter in Esmeraldas and was preparing two additional shelters for affected families, he posted on X.\n\nEcuador grapples with El Nino effects\n\nThe Latin American country has been suffering from the effects of El Nino, a weather phenomenon which causes water temperatures in the tropical Pacific Ocean to rise, disrupting rainfall patterns worldwide.\n\nIt brings severe droughts to some areas of the world and intense flooding to others.\n\nThe UN's World Meteorological Organization says this year's El Nino is the strongest since modern recordkeeping began in 1950.\n\nEcuadoran President Daniel Noboa declared a 90-day state of emergency in mid-December to cope with the effects of El Nino.\n\nThe announcement freed up more resources to deal with the challenge.\n\nThe country's National Risk Management Secretariat recorded 89 fatalities due to extreme weather for the period between August 29 and December 24."
+    },
+    {
+      "id": "5fc8e6455d80c9d0",
+      "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+      "summary": "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T00:00:00Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 17,
       "readingMinutes": 1,
       "isShort": true,
-      "isBreaking": true,
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg"
+      "isBreaking": true
     },
     {
       "id": "f8937e73a5703e46",
@@ -981,6 +1005,30 @@
       "body": "Being called a cancer warrior was supposed to boost my morale. Instead, it made me want to punch someone in the face.\n\nCarrie Arnold is a contributing writer for Noema based in Virginia.\n\n“And a special warm welcome to our newest cancer warriors!”\n\nMy brain immediately short-circuited upon reading my Facebook notification. Not that this was much harder than what I had already been through. Last June, just over a week after an emergency appendectomy, I learned that the cause of my perforated appendix was actually a lime-sized tumor.\n\nI joined an online support group for people with various types of colon cancer (the umbrella under which the cancer community had pigeonholed those of us with rare appendix cancers), and I was immediately greeted with posts cheerily calling me a “cancer warrior.”\n\nI felt welcome and grateful to have a place to ask questions and gather advice for surviving what was probably the most shocking news I had ever received. But I didn’t feel like a warrior, nor did I want to be one. At the time, I was too shell-shocked by the diagnosis, my thoughts too jumbled ( IhavecancerIhavecancerIhavecancer ) to conceive of fighting anything. Cancer warrior? More like cancer worrier.\n\nNor was I itching for another fight. I have dealt with a huge variety of chronic illnesses since high school, and I finally found peace with my diagnoses not by fighting them but by integrating them into my life story. To be sure, I had no intention of dying from cancer if I could help it, but I wanted acceptance, not scorched-Earth policies. And despite the centrality of war metaphors to the modern cancer experience — she lost her battle, he is fighting cancer — I’m not the only one who finds this language wanting. For one, it presupposes any efforts at prevention are futile. For another, it divides people with cancer into winners and losers, victors and the vanquished.\n\nPoet Andrea Gibson, who died from metastatic ovarian cancer not long after my own diagnosis, wrote that their death was not a loss but rather a victory. “When I realized the storm was inevitable, I made it my medicine,” they wrote in a 2021 poem .\n\nWhereas cancer’s militaristic lingo was once accepted as the lingua franca of patients, scientists and physicians alike, a newer generation of linguists and scholars has begun to question the utility of these metaphors. Linguist and philosopher Elena Semino at Lancaster University agrees. She has spent the last several years helping cancer patients develop a menu of different metaphors to define their cancer experiences, and although battle metaphors continue to be popular, they are far from the only option.\n\nThe goal, Semino says, isn’t to be the metaphor police but rather to give people a range of options to narrate their own experiences. Some prefer to conceive of their disease as a journey. Bethany Adair, who has Stage 4 metastatic breast cancer, thinks of her illness as a teacher. “I am not here to fight cancer. I am here to make friends with it, listen to it, learn from it, evolve and grow,” she writes.\n\nAs I faced down a second major surgery to remove the rest of the tumor and sample additional lymph nodes, followed by months of chemotherapy, I began searching for a better way to understand my terrifying diagnosis.\n\nI am 8.\n\nI am 8 and learning to body surf in the protected waters of the Outer Banks. My mom hates the idea. “There are sharks,” she says. “You could drown.”\n\nBut my dad takes me in hand and teaches me how to jump waves as they crash on the shore. He tells me this is the first step to riding them, protected only by a pink-and-black polka-dot swimsuit. I jump. I jump higher. We laugh as sand and saltwater splash our legs. Soon, we head deeper, where the water reaches my waist. The bigger waves reach my neck. Breathing means jumping.\n\n“I have dealt with a huge variety of chronic illnesses since high school, and I finally found peace with my diagnoses not by fighting them but by integrating them into my life story.”\n\nThe inevitable happens. A fierce wave barrels in, and I jump as high as I can. As I leap, the approaching water knocks my feet out from under me, and I disappear beneath the churning surf. Seconds later, I surface, coughing up what feels like the entire Atlantic Ocean. My dad takes me back to the safety of our towels. My throat burns, and my nose drips. My mom gives my dad a withering I told you so look as she wipes my face. I take shaky breaths, interrupted by tears, as I wait for my heart to stop pounding.\n\n“Do you want to go back out there?” my dad asks.\n\nStill shaken, I nod my head yes. I want to be like my big brother and my dad, floating and free. I don’t want to stay on the shore. My dad takes my tiny hand, sticky with salt and snot and sunscreen. He walks me to the waves.\n\n“Wanna know a secret?” He asks like he’s about to let me in on a big secret. I nod, my curls flinging fat drops of ocean on the sand.\n\nMy dad kneels down and looks me in the eye. “When you see a big wave, you know what the safest thing to do is?”\n\nI shake my head. “Dive right into it,” he replies.\n\nThis makes no sense. “Shouldn’t you run away?”\n\n“Not if you can’t avoid the wave completely. If you turn to run, you can’t watch the surf. Then a wave can sneak up on you and pull you under,” he says. “If you dive into the wave, you can take a deep breath first and let the water pass over you. Then, when the wave is past, pop up for some more air.”\n\nIt doesn’t take long for another large wave to arrive as a storm churns offshore. I dive in.\n\nAfter I receive my diagnosis, a maelstrom of emotions consumes me. What happens next? Did they remove all the cancer? Do I need a second opinion? What is happening to me? And the question I don’t dare ask, the one that looms over the others: Could I die from this? I try to let the uncertainty wash over me (“Focus on what you can control,” a wise friend tells me), but no sooner does one wave of despair or frustration or anger or fear retreat than another one arrives. I remember my dad’s advice about diving into the waves, but he had no advice for fierce, unrelenting emotional storms that threaten to drown me as surely as the Atlantic.\n\nWhen I see posts in a support group trying to rally us so-called “cancer warriors,” I blanch. My battle is less against the clump of deadly cells hidden in a pouch of my large intestine than against trying to find specialists who can see me before Christmas, the insurance company denying my genetic testing as “not standard of care,” and mostly my own mind for coming up with increasingly bizarre, yet seemingly all too likely, scenarios.\n\nAfter a literal one-in-a-million diagnosis, even rare situations feel quite plausible. My cancer is my own cells. Battling cancer means battling pieces of myself. And if I am fighting myself in this war against cancer, a part of me is guaranteed to be on the losing side.\n\nSo when David Hauser, a psychologist at Queen’s University in Canada, told me that my cancer was not necessarily fighting me — if it won and I died, the cancer would die, too — but rather cooperating with my own cellular systems on some level, I took a step back.\n\n“I had this conceptual metaphor for cancer as being this enemy force that we have to fight, and something we engage in battles with when, in reality, it’s not always like that,” Hauser told me.\n\nLike me, Hauser was also taken aback by this realization, which occurred while he was a student listening to a guest lecturer. What captured Hauser’s attention wasn’t the minutiae of tumor cells steering blood vessels or convincing the immune system to leave them alone, but the metaphors we choose to conceptualize cancer. The biological reality of cancer’s cooperative nature clashed with the cancer-as-enemy rhetoric Hauser had absorbed from our broader culture. These war metaphors don’t just describe cancer; they also frame our very conception of the idea. The lecture had provided a fundamental truth about the disease.\n\n“My cancer is my own cells. Battling cancer means battling pieces of myself.”\n\n“I had this idea of cancer that tumors are basically these enemies within our bodies that are fighting us,” Hauser said. “It didn’t really make sense to me to be thinking of tumors and cancer as something that involves cooperation with the body because I was always thinking about it as the exact opposite of cooperation.”\n\nAlso known as the Conceptual Metaphor Theory, is the idea that humans understand abstract concepts by transforming them into physical experiences, Hauser said. We use familiar, often concrete, realities to describe the ephemeral or difficult to understand. They simplify the ineffable into something more tangible and comprehensible. This simplification is what enables metaphors to do their heavy lifting. But they also risk oversimplification, which can introduce inaccuracies and unintended meanings. It’s partly why war metaphors work for some cancer patients, but not for me. This disconnect may change for me as time passes or if my cancer returns, explained Yufeng Liu, a linguist at Lancaster University in England. No single metaphor can possibly encompass the enormity of what it means to live with cancer. Read Noema in print.\n\nAt first, cancer was a wave of fear and uncertainty that swept over me and dragged me out to sea. Over time, I added a second metaphor: cancer was a giant steaming pile of horseshit. No matter how you looked at it, manure was manure, and it stank. But if I could use it strategically, I could also turn that steaming pile of horseshit into effective fertilizer for something new.\n\nOn Dec. 2, 1943, more than 30 Allied ships packed the harbor of Bari, Italy, a port city near the southern edge of Italy’s Adriatic Coast. In support of the recent push to liberate the country, the ships contained munitions, food, clothing and other troop supplies. What few knew was that the U.S. had squirreled away 100 tons of toxic mustard gas deep in the cargo bay of the SS John Harvey, a just-in-case stash ostensibly meant to counter any Nazi chemical weapons attacks. That night, a contingent of Luftwaffe fliers dropped explosives on the Bari harbor, destroying nearly everything in sight — including the SS John Harvey. Unlucky sailors and civilians close to the ship were gassed when the munitions exploded in flames.\n\nArmy Physician Lt. Col. Stewart Francis Alexander treated survivors taken to a nearby hospital for the expected burns and lung injuries. But Alexander also noticed something unusual: Besides damage from the blast and poison gas, victims’ white blood cells — responsible for mounting the body’s defense against pathogens — had nearly all vanished. It left them defenseless against microbes in a pre-antibiotic era. Alexander, however, had also done some pre-war work with cancer patients and then-untreatable cancers like leukemia. Leukemia patients, many of them children, died from infections and blood hemorrhages because their white blood cells divided out of control. If mustard gas could lead to drops in white blood cell production, Alexander reasoned, it might be useful as a potential drug for his helpless cancer patients.\n\nAnd so it was that an incident during a literal war helped create chemotherapy, one of the standard weapons in today’s War on Cancer. Then, as now, these drugs are poisons, designed to kill cancer cells only marginally faster than they kill the rest of our cells. Small wonder that so many patients turn to martial metaphors to describe their battles and fights against an illness that could prove fatal. When our culture confronted the grim reality of cancer’s increasing toll, we, too, took up our swords.\n\nBy 1933, longer lifespans resulted in cancer becoming the second leading cause of death in the U.S. Surgery could cure cases where the cancer hadn’t yet spread, but a lack of widespread screening programs meant that many cases were too far advanced, once caught, for surgery. These patients were generally sent home to die, if they were told of their disease at all.\n\nThe wealthy New York socialite Mary Lasker declared war. Lasker, who had a longstanding interest in health issues, insisted the nation follow her in vanquishing an ancient foe. In her mind, the country that could put a man on the moon could surely find a way to cure a disease like cancer.\n\nAny war is expensive, and Lasker required vast sums to fund the research and clinical trials needed to develop new cancer treatment strategies for the large but sluggish science ecosystem. Individual donations helped, but fighting cancer required spending only a government could muster. In December 1969, Lasker’s Citizens’ Committee for the Conquest of Cancer began taking out full-page newspaper ads asking President Nixon to declare war on cancer. And on Dec. 23, 1971, he did, signing the National Cancer Act of 1971 that gave more funding and power to the National Cancer Institute.\n\n“No single metaphor can possibly encompass the enormity of what it means to live with cancer.”\n\nFrom this perspective, says Christopher Wernecke, who studies health and medicine rhetoric at the University of North Carolina, Wilmington, the war metaphor worked, and worked well. Like me, Wernecke’s work on cancer came after he himself was diagnosed with kidney cancer as a college student and began focusing his efforts on the subject as a way to make sense of his own personal experience. Also like me, Wernecke found himself swept into cancer’s battlefield and wondering how he had gotten drafted into our cultural fight against this disease.\n\n“Everyone knows someone who’s had cancer, and they know it could be a horrific experience,” Wernecke told me. “But my experience did not match what I was seeing in the media. It did not match what I was seeing others go through.”\n\nOne reason the war metaphor is so popular, Wernecke said, is that it’s an excellent call to action. We can’t visualize cancer, but we can envision what it’s like to have an enemy against whom we must marshal every available resource to keep going. That’s what Lasker accomplished so successfully with her War on Cancer campaign. Rhetoric that mobilizes Congress, however, doesn’t necessarily help a stunned cancer patient comprehend her own experiences. A nation might declare war, but my body had become the latest battlefield on which the conflict was being fought.\n\nWriter Susan Sontag was one of the first individuals to question the War on Cancer. After she was diagnosed with breast cancer in 1975, she began to object not just to cancer’s martial vocabulary, but also to our use of cancer as a metaphor for various social ills. In an era when breast cancer was still spoken about in whispers (the word “breast” being far too titillating for polite conversation), the metaphors used by and about cancer heaped extra fear and shame on the people who least needed it.\n\n“As long as a particular disease is treated as an evil, invincible predator, not just a disease, most people with cancer will indeed be demoralized by learning what disease they have. The solution is hardly to stop telling cancer patients the truth, but to rectify the conception of the disease, to de-mythicize it,” she wrote in her 1978 essay “Illness as Metaphor.”\n\nSontag’s solution was to cease using metaphors about cancer, period. It’s a solution, Hauser admits, though not a very realistic one. Humans intuitively and instinctively turn to metaphor to describe the difficult to understand. The problem isn’t the metaphor itself but rather its indiscriminate use. And in 2016, a newer metaphor entered the building.\n\nTo fund a new push for cancer treatment and prevention, President Biden re-launched the Cancer Moonshot in 2022. Both Wernicke and I admitted to preferring the moonshot metaphor — with its hope and striving, especially against long odds — to the war one, but “moonshot” also has its downsides. Like war, the moonshot has a similar endpoint problem. We eventually landed on the moon, but we still don’t have a cure for all cancers.\n\n“It’s easy to rally around the moonshot metaphor. It inspires,” Wernicke says. “But the danger with the moonshot is that we did land some people on the moon. We eventually achieved that.” Cancer, on the other hand, still lacks a cure in many cases.\n\nThe war metaphor has endured because of its utility and moral clarity. And this is exactly what also makes it dangerous.\n\nThe cancer-driven waves of uncertainty and despair continued rolling in, even after my diagnosis. The surgeon who treated me initially said I shouldn’t need any further treatment, since my cancer was caught relatively early. Then the pathology report showed my appendix had ruptured before it was removed, meaning it likely seeded my abdominal cavity with micrometastases. The report also showed my tumor had invaded the complex system of vessels connecting my lymph nodes, giving it access to a superhighway to spread throughout my body.\n\nThere was no evidence it had used the highway to spread itself, but the possibility left everyone nervous. Surgery was not enough; I also needed several months of chemo. At least, one oncologist told me, I wouldn’t need any more surgery. But then a second opinion said that I most definitely would, as the initial surgery hadn’t removed enough of my digestive tract and sampled enough lymph nodes to make an accurate diagnosis. More of my guts would have to be yoinked out and examined in detail.\n\n“We can’t visualize cancer, but we can envision what it’s like to have an enemy against whom we must marshal every available resource to keep going.”\n\nThroughout surgery and chemo, my main symptom was fatigue. The bone-deep exhaustion persisted even while sleeping over 18 hours a day. My weight, already down from back-to-back surgeries, tanked even further. What kind of warrior spent all day asleep? Where was my sense of victory?\n\nI’m not alone in feeling like the war metaphors weren’t delivering. Here, too, self-described Stage 4 breast cancer thriver Bethany Adair echoed my complaints. Her book, “My Guru Cancer,” is, after all, subtitled, “You Don’t Have to Fight to Find True Freedom from the C Word.”\n\nEven after her breast cancer returned, her goal was never so focused on vanquishing her tumors that she forgot to, in her words, “live the fuck out of life.” That mentality is why I postponed one of my chemo treatments to attend a fundraising gala for a cat rescue I volunteered with. No diagnosis, no matter how grim, was going to keep me from a shindig with the tagline “feral and fabulous.”\n\nStudies of women with metastatic breast cancer (a stage that is considered incurable but not necessarily immediately terminal) found that Adair’s attitude isn’t uncommon. In one 2022 study , Monica Bodd, now a surgical resident at Stanford University, found that many embraced the “battle” metaphor, including all whose cancer was potentially curable. The two who rejected that metaphor had metastatic disease. Why?\n\n“I think what these patients with metastatic disease felt was that they didn’t really have agency and the cancer was out of their hands,” Bodd says. “I think they just feel this loss of ability to really fight or even have a say in what happens.”\n\nAnother 2024 study may explain why: Life with metastatic disease is seen as an unfair fight, with victory forever out of reach. Cancer may be controlled, but it can’t be beaten. Dying because of cancer is seen as losing, implying that a person simply didn’t fight hard enough. And even for people like me, whose disease has apparently been cured, a fighter metaphor implies a strength we don’t always feel.\n\nThe idea of being a fighter, Hauser says, “it’s trying to create a standard that is unattainable.”\n\nYet I don’t want to take away the battle metaphor from those who, like poet Audre Lorde, specifically choose that comparator. In “The Cancer Journals,” Lorde writes:\n\n“Well, women with breast cancer are warriors, also. I have been to war, and still am. So has every woman who had had one or both breasts amputated because of the cancer that is becoming the primary physical scourge of our time. For me, my scars are an honorable reminder that I may be a casualty in the cosmic war against radiation, animal fat, air pollution, McDonald’s hamburgers and Red Dye No. 2, but the fight is still going on, and I am still a part of it. I refuse to have my scars hidden or trivialized behind lambswool or silicone gel. I refuse to be reduced in my own eyes or in the eyes of others from warrior to mere victim, simply because it might render me a fraction more acceptable or less dangerous.”\n\nI am not one to argue with that, even if the sentiment doesn’t resonate personally.\n\nIt’s why I liked Semino’s Metaphor Menu so much. Each person can choose the description that best fits their circumstances at a particular point in time. You can always change your order. Maybe today feels like a battle, but tomorrow it’s a journey. Another day, a dizzying merry-go-round ride. Or, if you’re me, a steaming pile of manure.\n\nCancer’s waves keep coming and knocking me off my feet. Year-old hospital bills continue to trickle in, and the arrival of an unexpected MyChart message can send me spiraling. Yet I remember my time as a girl on the Outer Banks and my dad’s counterintuitive lesson. Don’t fight the waves. Let them wash over you. Take a deep breath. Dive in."
     },
     {
+      "id": "828fdc4bf9d53d87",
+      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+      "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-26T00:00:17Z",
+      "category": "Politics",
+      "region": "Canada",
+      "labels": [
+        "Politics",
+        "Canada"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 25,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89bf/live/4b8ef2b0-ffbc-11f1-a578-fdf7a44aa0ac.jpg"
+    },
+    {
       "id": "298c7d109e0cb9af",
       "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
       "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
@@ -1054,6 +1102,33 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3409/live/edf80360-ff95-11f1-9dfe-497ae87e6995.jpg"
+    },
+    {
+      "id": "f766310a2d3a23f3",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "contentStatus": "Freely readable article text extracted from publisher page",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+      "source": "BBC Business",
+      "publisher": "BBC",
+      "published": "2026-12-24T14:25:11Z",
+      "category": "Economics",
+      "region": "US",
+      "labels": [
+        "Economics",
+        "US"
+      ],
+      "sourceWeight": 5,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 851,
+      "readingMinutes": 4,
+      "isShort": false,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+      "body": "Chinese leader Xi Jinping and President Donald Trump in Beijing in May\n\nPublished 23 December 2026\n\nThe US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.\n\nThe pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".\n\nThe move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised .\n\nChina's Commerce Ministry confirmed the agreement, saying the sides will work together to \"promote the stable development\" of their economic ties.\n\nThe extension follows \"important consensus reached by the two heads of state\" during their most recent meeting in Miami this month, the Ministry added.\n\nBessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.\n\n\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote.\n\nThe existing trade truce, which put a pause to steep tariffs threatened between the sides, was set to expire on 10 January.\n\nTrump confirmed the six-month extension during an event in Florida, saying the move would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\".\n\nThe truce extension would also be great for farmers, Trump said during a signing of a new law that will expand access to loans and other measures for American producers.\n\nBeijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House.\n\nThe latest agreement was \"good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said.\n\nUS Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer pictured in September\n\nThe president has long argued that tariffs would address trade imbalances between the US and its economic partners.\n\nLast year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak.\n\nThe extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.\n\nThe sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.\n\nAs well as agreeing to buy more US agricultural goods under the deal, Beijing promised to suspend export restrictions on rare earths , which are essential for most technology manufacturing and of which China refines 90% of global supplies.\n\nThe latest extension will benefit both sides given the new export controls on computer chips passed by Congress this week, former Assistant US Trade Representative for China Jeff Moon told the BBC.\n\nMichael Beeman, a former US trade official during Trump's first term, told the BBC the US administration \"appears eager to provide assurance to markets that the status quo with China will not be disrupted for now\".\n\nWhat remained unsaid, according to Beeman, was whether any progress had been made on moving beyond the current status quo.\n\nA person familiar with the agreement told the BBC it was achieved thanks to the success of this year's four meetings between President Trump and President Xi.\n\nThe extension will give the two sides more time to work through their outstanding disagreements, such as export controls on computer chips and other technology.\n\nIt will also allow the US to make more progress in its efforts to expand domestic supplies of critical minerals and magnets.\n\nThe US government has been supporting companies such as MP Materials and USA Rare Earths in increasing their production.\n\nTo play this video you need to enable JavaScript in your browser.\n\nThis video can not be played\n\nWatch: Why the US plans to restrict AI chip exports matters\n\nTrump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad.\n\nSemiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness.\n\nThe US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said.\n\nBeijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress's tougher measures through weak enforcement, Moon added.\n\nBeijing has threatened retaliation over the proposed chip law , calling the rules \"egregious in nature\".\n\nRelated topics\n\nInternational Business\n\nChina\n\nTrade\n\nEconomics\n\nTrump tariffs\n\nDonald Trump\n\nMore on this story\n\nChina is winning one AI race, the US another - but either might pull ahead Published 7 April\n\nWhy new US chip controls will be all but impossible to enforce Published 2 days ago",
+      "imageWidth": 1200,
+      "imageHeight": 675
     },
     {
       "id": "4dc6e979b82181be",
@@ -1255,7 +1330,7 @@
       "isShort": false,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
-      "body": "MP Al Carns has had all of his medals stolen from his partner's home\n\nPublished 23 December 2026\n\nFormer armed forces minister Al Carns has said he has had all of his medals stolen, adding that they recognise 24 years of service and are worth more to him than their monetary value.\n\nIn a post on social media, the Birmingham Selly Oak MP and Afghanistan veteran said his Distinguished Service Order (DSO), Military Cross, OBE, and his mention in dispatches had been taken from his partner's home in Dorset on Tuesday night.\n\nDorset Police confirmed an investigation was under way into the break-in but no arrests have been made so far.\n\nLord Ashcroft, the chairman of the charity Crimestoppers, has personally offered a £50,000 reward in the hunt for the stolen medals.\n\nHe said: \"The selfish and heartless theft of a war veteran's medals representing nearly a quarter of a century of service has prompted me to step in with the offer of a £50,000 reward...\n\n\"Please share what you know anonymously about those involved and Crimestoppers will pass it on for you.\"\n\nCarns resigned from Sir Keir Starmer's government earlier this year in a row over defence spending.\n\nConservative Party leader Kemi Badenoch said the theft was appalling on many levels and a grotesque act from the morally bankrupt.\n\nCarns said the medals were \"worth more to me than their value\"\n\nSpeaking to the BBC, Carns described the break-in as \"completely gutting\".\n\nHe said: \"It looks like a couple of individuals have used something to smash a big double door, window. They have sneaked into the house. Rifled through every cupboard from top to bottom.\n\n\"They have stolen medals, watches, anything of value.\n\n\"Christmas is a time of celebration, being with family, peace, love, being together. I'm supposed to be with my kids for Christmas, I now can't, because I have to go and sort this out.\"\n\nHe added: \"Together, they are a recognition of 24 years of service and are worth more to me than their value.\"\n\nThe prime minister has been in touch with Carns following the theft of his medals, the BBC understands.\n\nMore stories from Birmingham\n\nPeople smugglers sentenced after lorry stopped Published 2 days ago\n\nThe day I carried Clint Eastwood's bags Published 2 days ago\n\nThe night of football violence outside Villa Park that took three years to unpick Published 2 days ago\n\nThe burglary was reported on Wednesday at 10:18 GMT with war medals taken from the property, a Dorset Police spokesperson added.\n\n\"The incident occurred sometime between 16:00 on Tuesday 22 December and 10.15 on Wednesday 23 December 2026.\"\n\nBrought up on an Aberdeen estate by his single mum in the 1980s, Carns joined the Royal Marines aged 19.\n\nHe went on to have a 24-year military career, though much of it is shrouded in secrecy.\n\nNow 46, he was awarded the Military Cross for gallantry displayed in Afghanistan in 2011, though the citation for his actions remains classified.\n\nThe veteran is calling on people to report any information they may have about the burglary anonymously to the charity Crimestoppers.\n\nHe said: \"I think it's an absolute disgrace. I hope these individuals are caught. I hope the full weight of the law lands on them, square and flat.\n\n\"I hope they are held accountable, and I hope it doesn't happen to anyone else.\"\n\nIn his social media post, Carns added: \"They also took an Omega with SBS on it and a Bremont with SBS engraved on the back.\"\n\nCarns posted photos of the stolen items on social media\n\nResponding on social media, Badenoch said: \"Very very sorry to hear this.\n\n\"This is appalling on so many levels. Stealing medals from veterans is a grotesque act from the morally bankrupt. What a vile thing to do at Christmas.\n\n\"Please share widely so these medals make their way back to their rightful owner.\"\n\nAdditional reporting by Joe Pike\n\nGet in touch\n\nTell us which stories we should cover in Birmingham and the Black Country\n\nFollow BBC Birmingham on BBC Sounds , Facebook , external , X , external and Instagram , external .\n\nRelated topics\n\nBirmingham\n\nVeterans\n\nDorset\n\nMore on this story\n\nCrimestoppers",
+      "body": "MP Al Carns has had all of his medals stolen from his partner's home\n\nPublished 23 December 2026\n\nFormer armed forces minister Al Carns has said he has had all of his medals stolen, adding that they recognise 24 years of service and are worth more to him than their monetary value.\n\nIn a post on social media, the Birmingham Selly Oak MP and Afghanistan veteran said his Distinguished Service Order (DSO), Military Cross, OBE, and his mention in dispatches had been taken from his partner's home in Dorset on Tuesday night.\n\nDorset Police confirmed an investigation was under way into the break-in but no arrests have been made so far.\n\nLord Ashcroft, the chairman of the charity Crimestoppers, has personally offered a £50,000 reward in the hunt for the stolen medals.\n\nHe said: \"The selfish and heartless theft of a war veteran's medals representing nearly a quarter of a century of service has prompted me to step in with the offer of a £50,000 reward...\n\n\"Please share what you know anonymously about those involved and Crimestoppers will pass it on for you.\"\n\nCarns resigned from Sir Keir Starmer's government earlier this year in a row over defence spending.\n\nConservative Party leader Kemi Badenoch said the theft was appalling on many levels and a grotesque act from the morally bankrupt.\n\nCarns said the medals were \"worth more to me than their value\"\n\nSpeaking to the BBC, Carns described the break-in as \"completely gutting\".\n\nHe said: \"It looks like a couple of individuals have used something to smash a big double door, window. They have sneaked into the house. Rifled through every cupboard from top to bottom.\n\n\"They have stolen medals, watches, anything of value.\n\n\"Christmas is a time of celebration, being with family, peace, love, being together. I'm supposed to be with my kids for Christmas, I now can't, because I have to go and sort this out.\"\n\nHe added: \"Together, they are a recognition of 24 years of service and are worth more to me than their value.\"\n\nThe prime minister has been in touch with Carns following the theft of his medals, the BBC understands.\n\nMore stories from Birmingham\n\nPeople smugglers sentenced after lorry stopped Published 2 days ago\n\nThe day I carried Clint Eastwood's bags Published 2 days ago\n\nThe night of football violence outside Villa Park that took three years to unpick Published 3 days ago\n\nThe burglary was reported on Wednesday at 10:18 GMT with war medals taken from the property, a Dorset Police spokesperson added.\n\n\"The incident occurred sometime between 16:00 on Tuesday 22 December and 10.15 on Wednesday 23 December 2026.\"\n\nBrought up on an Aberdeen estate by his single mum in the 1980s, Carns joined the Royal Marines aged 19.\n\nHe went on to have a 24-year military career, though much of it is shrouded in secrecy.\n\nNow 46, he was awarded the Military Cross for gallantry displayed in Afghanistan in 2011, though the citation for his actions remains classified.\n\nThe veteran is calling on people to report any information they may have about the burglary anonymously to the charity Crimestoppers.\n\nHe said: \"I think it's an absolute disgrace. I hope these individuals are caught. I hope the full weight of the law lands on them, square and flat.\n\n\"I hope they are held accountable, and I hope it doesn't happen to anyone else.\"\n\nIn his social media post, Carns added: \"They also took an Omega with SBS on it and a Bremont with SBS engraved on the back.\"\n\nCarns posted photos of the stolen items on social media\n\nResponding on social media, Badenoch said: \"Very very sorry to hear this.\n\n\"This is appalling on so many levels. Stealing medals from veterans is a grotesque act from the morally bankrupt. What a vile thing to do at Christmas.\n\n\"Please share widely so these medals make their way back to their rightful owner.\"\n\nAdditional reporting by Joe Pike\n\nGet in touch\n\nTell us which stories we should cover in Birmingham and the Black Country\n\nFollow BBC Birmingham on BBC Sounds , Facebook , external , X , external and Instagram , external .\n\nRelated topics\n\nBirmingham\n\nVeterans\n\nDorset\n\nMore on this story\n\nCrimestoppers",
       "imageWidth": 1200,
       "imageHeight": 675
     },
@@ -1443,6 +1518,32 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94da/live/99bd6650-ff27-11f1-bc76-03f2d107c95c.jpg"
     },
     {
+      "id": "16702e25e1de1d42",
+      "title": "US warship spotted off Cuban coast as fears of strike grow",
+      "summary": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T02:38:16Z",
+      "category": "Politics",
+      "region": "US",
+      "labels": [
+        "Politics",
+        "US"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 19,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250903.jpg?resize=1200%2C675",
+      "imageWidth": 1200,
+      "imageHeight": 675
+    },
+    {
       "id": "ed152a8ae8f3ad18",
       "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
       "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing forward with electric cars, to the detriment of American drivers and the climate crisis. Last week, the US Congress passed legislation to ban Chinese cars until at least 2042 over national security and job concerns , with Donald Trump set to sign the law into effect. Bernie Moreno, a Republican senator and former car dealer who sponsored the bill, said that the ban would halt “predatory and massively subsidized Chinese state enterprises hellbent on the destruction of our economy” and prevent an attempt to “undermine our industries”. Continue reading...",
@@ -1515,6 +1616,29 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eae/live/b0b07520-fd63-11f1-9a65-0bf1ce1069b4.jpg"
     },
     {
+      "id": "3140640dacfad233",
+      "title": "King Charles warns of technology’s potential for harm in Christmas message",
+      "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T00:19:26Z",
+      "category": "Politics",
+      "region": "UK",
+      "labels": [
+        "Politics",
+        "UK"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 21,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "b39374e305c57484",
       "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
       "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
@@ -1561,6 +1685,30 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8afb/live/90b29b70-feeb-11f1-857b-116d6e26972c.png"
+    },
+    {
+      "id": "9a34df653d98acda",
+      "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+      "summary": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-26T00:07:34Z",
+      "category": "Politics",
+      "region": "UK",
+      "labels": [
+        "Politics",
+        "UK"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 14,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg"
     },
     {
       "id": "9a858b4513440e98",
@@ -1853,29 +2001,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b0c/live/1c1e5db0-fed4-11f1-839e-310ed0f73c2d.jpg"
     },
     {
-      "id": "65e8fa3409c157e3",
-      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T20:12:52Z",
-      "category": "Politics",
-      "region": "US",
-      "labels": [
-        "Politics",
-        "US"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 18,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
       "id": "919fb3defa5ebb92",
       "title": "Clark to stay at Gloucester until 2030",
       "summary": "Gloucester Rugby lock Arthur Clark signs a new deal that will keep him at the club until 2030.",
@@ -1901,27 +2026,29 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07d8/live/d6ccc400-fedc-11f1-9964-5fae67907ab3.jpg"
     },
     {
-      "id": "b33d51b6ddb9adc6",
-      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
-      "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+      "id": "f540102304feae1f",
+      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+      "summary": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.",
       "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T19:12:43Z",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+      "source": "NPR Politics",
+      "publisher": "NPR",
+      "published": "2026-12-23T10:00:00Z",
       "category": "Politics",
       "region": "US",
       "labels": [
         "Politics",
         "US"
       ],
-      "sourceWeight": 4,
+      "sourceWeight": 5,
       "focus": "",
       "sourceType": "news",
-      "wordCount": 15,
+      "wordCount": 30,
       "readingMinutes": 1,
       "isShort": true,
-      "isBreaking": false
+      "isBreaking": false,
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg",
+      "imageAlt": "Democratic Sens. Elizabeth Warren of Massachusetts (right) and Andy Kim of New Jersey appear at a September press conference on Capitol Hill. They joined Sen. Tammy Baldwin of Wisconsin to ask for a Government Accountability Office review of federal statistical agencies under the Trump administratio"
     },
     {
       "id": "4d6aa643e9b53af8",
@@ -2020,31 +2147,6 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8089/live/a04fc1f0-fec5-11f1-85ac-257e9fa6abf3.jpg"
-    },
-    {
-      "id": "558edea23b83aec2",
-      "title": "Trump upended education in America. What can a new Congress do about it?",
-      "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-      "source": "NPR Politics",
-      "publisher": "NPR",
-      "published": "2026-12-23T10:00:00Z",
-      "category": "Politics",
-      "region": "US",
-      "labels": [
-        "Politics",
-        "US"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 27,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F7d%2Fd096aedb435c9556a50fc5940959%2Ffull-illustration-npr-education.jpg",
-      "imageAlt": "undefined"
     },
     {
       "id": "30dbce9563d22fab",
@@ -2169,29 +2271,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d662/live/e5a01600-9ed2-11f0-bb60-7394d1f81bcb.jpg"
     },
     {
-      "id": "e2ba80deec21b907",
-      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-      "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T15:02:20Z",
-      "category": "Politics",
-      "region": "China",
-      "labels": [
-        "Politics",
-        "China"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 16,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
       "id": "283a5dd530e43c3c",
       "title": "Chinese spies thought to have targeted US news site reporting on national security",
       "summary": "Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage threats to journalism. It emerged in July that an account on the encrypted messaging app Signal intended for use by confidential sources to contact the Intercept , a New York outlet, had been hijacked. It meant potentially highly sensitive messages intended for journalists could have been read by unknown recipients. Continue reading...",
@@ -2290,30 +2369,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg"
     },
     {
-      "id": "cad2c398e440eb75",
-      "title": "China warns of global economic chaos over US chip law",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T14:01:20Z",
-      "category": "Tech",
-      "region": "US",
-      "labels": [
-        "Tech",
-        "US"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 15,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
-    },
-    {
       "id": "dda25d200dc125b1",
       "title": "When England's players held a Christmas panto",
       "summary": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
@@ -2384,29 +2439,6 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ff2/live/d6202f30-fdfe-11f1-b16b-6d56b4275ee4.jpg"
-    },
-    {
-      "id": "bdc7d115521d458d",
-      "title": "China launches remote-sensing satellites",
-      "summary": "China launches remote-sensing satellites",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T14:28:11Z",
-      "category": "Politics",
-      "region": "China",
-      "labels": [
-        "Politics",
-        "China"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 4,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
     },
     {
       "id": "6870462b8429c49c",
@@ -2551,6 +2583,30 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg"
+    },
+    {
+      "id": "3f3e4973d9b004fc",
+      "title": "What is it like to play sport on Christmas Day?",
+      "summary": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo",
+      "source": "BBC Sport",
+      "publisher": "BBC",
+      "published": "2026-12-25T08:13:50Z",
+      "category": "Sports",
+      "region": "UK",
+      "labels": [
+        "Sports",
+        "UK"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 14,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28a6/live/d7a8a740-feeb-11f1-9d10-b1d652b84ce0.jpg"
     },
     {
       "id": "0e5165a8c2e4eacc",
@@ -3132,6 +3188,29 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/354a/live/b1c40160-fdfa-11f1-aeca-836e7cd560a6.jpg"
     },
     {
+      "id": "8f56df168433b755",
+      "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+      "summary": "An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "publisher": "DW",
+      "published": "2026-12-26T04:56:00Z",
+      "category": "Politics",
+      "region": "Europe",
+      "labels": [
+        "Politics",
+        "Europe"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 28,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "b28c95f806b75317",
       "title": "The coach leaving his hometown club for the unknown in Romania",
       "summary": "Coventry coach Alex Rae on his decision to quit the Champ title contenders for Rapid Bucharest in Romania.",
@@ -3276,6 +3355,29 @@
       "imageUrl": "https://i.guim.co.uk/img/media/31a23bfbc3a693246730f7d94fce5d3fc3a7d91f/0_0_3250_2600/master/3250.png?width=700&quality=85&auto=format&fit=max&s=2c0469505f3a9a1cb0bbe777e51d4c57"
     },
     {
+      "id": "9012ca1268f01122",
+      "title": "US warship spotted near Cuba as military tensions escalate",
+      "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T05:16:38Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 21,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "6927cf314174f10a",
       "title": "PM says smartphones for young children like giving them cigarettes",
       "summary": "Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.",
@@ -3298,6 +3400,148 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/614a2eb0-fe01-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "48aa85f36cc2ae56",
+      "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+      "summary": "Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-26T04:52:17Z",
+      "category": "Tech",
+      "region": "World",
+      "labels": [
+        "Tech",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 21,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00cf/live/776f9310-00b8-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "74f0b531ca7dc4fb",
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-26T05:23:39Z",
+      "category": "Politics",
+      "region": "Latin America",
+      "labels": [
+        "Politics",
+        "Latin America"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 18,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png"
+    },
+    {
+      "id": "455a183915620ff5",
+      "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+      "summary": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T04:53:51Z",
+      "category": "Politics",
+      "region": "Middle East",
+      "labels": [
+        "Politics",
+        "Middle East"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 19,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "06b164d0433dca29",
+      "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+      "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T05:01:44Z",
+      "category": "Politics",
+      "region": "Middle East",
+      "labels": [
+        "Politics",
+        "Middle East"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 19,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "b6acdc6803d5fffa",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-26T04:59:12Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 19,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
+    },
+    {
+      "id": "b2d705237b55bdd2",
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-26T03:50:18Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 20,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg"
     },
     {
       "id": "f25ce01d50c45456",
@@ -3324,6 +3568,30 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png"
     },
     {
+      "id": "82cc8e88b9e925eb",
+      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-26T05:10:00Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 17,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a966/live/7ce3d540-00ea-11f2-9d8f-cb02ac490ddf.jpg"
+    },
+    {
       "id": "5d349c313584eeed",
       "title": "In Memoriam: Our top 12 Clint Eastwood films",
       "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
@@ -3346,6 +3614,29 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg"
+    },
+    {
+      "id": "f27f9acc149eb04e",
+      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+      "summary": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T04:19:01Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 18,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
     },
     {
       "id": "835ffbc51d71145e",
@@ -3372,30 +3663,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "id": "dfa38bf35686b3c8",
-      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "source": "UN News",
-      "publisher": "UN News",
-      "published": "2026-12-24T12:00:00Z",
-      "category": "Politics",
-      "region": "US",
-      "labels": [
-        "Politics",
-        "US"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 36,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-06-2021-Somali-Maine-05.jpg/image560x340cropped.jpg"
-    },
-    {
       "id": "70ecd2fa1c38a548",
       "title": "2026 by the numbers: The Year in Prospects",
       "summary": "This feed supplied a headline but no article summary.",
@@ -3415,6 +3682,75 @@
       "focus": "Blue Jays",
       "sourceType": "news",
       "wordCount": 0,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "449558ab33192d15",
+      "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+      "summary": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T03:39:42Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 19,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "575e98947a935c84",
+      "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+      "summary": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T03:30:33Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 16,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "183d4473fc8cf9b5",
+      "title": "MahamaCares: After US aid cuts, Ghana looks within",
+      "summary": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T03:54:11Z",
+      "category": "Politics",
+      "region": "Africa",
+      "labels": [
+        "Politics",
+        "Africa"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 13,
       "readingMinutes": 1,
       "isShort": true,
       "isBreaking": false
@@ -3444,6 +3780,29 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png"
     },
     {
+      "id": "7c1b923f4cd34f31",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "published": "2026-12-25T23:25:29Z",
+      "category": "Tech",
+      "region": "World",
+      "labels": [
+        "Tech",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 30,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "d61376ce1ee99fcf",
       "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
       "summary": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.",
@@ -3466,6 +3825,52 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16e6/live/89ec86c0-fdba-11f1-a178-a59b0bd09e0f.jpg"
+    },
+    {
+      "id": "f41904ff8f490820",
+      "title": "Families in DR Congo grieve over Christmas after deadly floods",
+      "summary": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T02:48:15Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 16,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "e82df60e8f1f7612",
+      "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+      "summary": "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T03:31:11Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 12,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
     },
     {
       "id": "a5ff5ceea44d4be7",
@@ -3492,6 +3897,147 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg"
     },
     {
+      "id": "b6eb1367faf7f174",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "summary": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T01:27:27Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 14,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "2bfbe4558786e97b",
+      "title": "Israeli military officer tells class to shoot four-year-old children",
+      "summary": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T01:08:32Z",
+      "category": "Politics",
+      "region": "Middle East",
+      "labels": [
+        "Politics",
+        "Middle East"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 21,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "64d5599d3a97cce8",
+      "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+      "summary": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-26T00:00:32Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 26,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "57de37f947df48f8",
+      "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+      "summary": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing Day hunt. Animal rights groups have claimed that trail hunting is often used as cover for traditional foxhunting with dogs, which was banned by the Labour government in 2005. Continue reading...",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+      "source": "The Guardian UK",
+      "publisher": "The Guardian",
+      "published": "2026-12-26T05:00:13Z",
+      "category": "Politics",
+      "region": "UK",
+      "labels": [
+        "Politics",
+        "UK"
+      ],
+      "sourceWeight": 3,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 79,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=700&quality=85&auto=format&fit=max&s=666b975a11e0502a18589cb36d44dfcb"
+    },
+    {
+      "id": "d01f40adb81f1244",
+      "title": "German voice actors fear being dubbed out of existence by AI",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-26T00:15:05Z",
+      "category": "Tech",
+      "region": "World",
+      "labels": [
+        "Tech",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 21,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg"
+    },
+    {
+      "id": "5375b72151544efa",
+      "title": "Iranians mark Christmas amid war and economic hardship",
+      "summary": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T01:01:03Z",
+      "category": "Politics",
+      "region": "Middle East",
+      "labels": [
+        "Politics",
+        "Middle East"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 16,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "476012b94e8ddb6d",
       "title": "One of the most intricate planetary missions ever stung by its own complexity",
       "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
@@ -3514,6 +4060,76 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg"
+    },
+    {
+      "id": "cb5a4c4a405b5646",
+      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+      "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-26T00:00:29Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 24,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5aff/live/4965d350-fd5a-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "57c261a7fe8e2d61",
+      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "summary": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-26T00:28:49Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 16,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "bc8dc98bc695cada",
+      "title": "Pro-unification parties agree to form Northern Cyprus government",
+      "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T23:50:58Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 19,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
     },
     {
       "id": "29b00616423c8e43",
@@ -3588,6 +4204,30 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg"
     },
     {
+      "id": "4f58251277f69421",
+      "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+      "summary": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo",
+      "source": "BBC News",
+      "publisher": "BBC",
+      "published": "2026-12-26T00:00:55Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 18,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false,
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4181/live/907aa4d0-d3a4-11f1-a5cd-49637fcbd4e4.jpg"
+    },
+    {
       "id": "eb951e0655a40248",
       "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
       "summary": "As the government considers benefit reforms, we meet young people trying to overcome barriers to work.",
@@ -3630,6 +4270,29 @@
       "focus": "",
       "sourceType": "news",
       "wordCount": 24,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "ced90dc7360a4ee9",
+      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T23:08:46Z",
+      "category": "Politics",
+      "region": "Latin America",
+      "labels": [
+        "Politics",
+        "Latin America"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 17,
       "readingMinutes": 1,
       "isShort": true,
       "isBreaking": false
@@ -3683,6 +4346,52 @@
       "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088930"
     },
     {
+      "id": "80b6f4b607a83563",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T22:13:39Z",
+      "category": "Politics",
+      "region": "Middle East",
+      "labels": [
+        "Politics",
+        "Middle East"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 16,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "14a30c8c68e47558",
+      "title": "A look back at the European unicorns of 2026",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "published": "2026-12-25T23:45:00Z",
+      "category": "Tech",
+      "region": "World",
+      "labels": [
+        "Tech",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 15,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "133bd85722fb8ae7",
       "title": "Hundreds of papers include randomly generated data",
       "summary": "Only a subset of cases present the random data as genuine, though.",
@@ -3725,6 +4434,29 @@
       "focus": "",
       "sourceType": "news",
       "wordCount": 35,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
+      "id": "ca71cd43ab7b387f",
+      "title": "AI Disaster Deadlines",
+      "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T23:31:32Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 14,
       "readingMinutes": 1,
       "isShort": true,
       "isBreaking": false
@@ -3800,30 +4532,6 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg"
-    },
-    {
-      "id": "020e04816cc3008b",
-      "title": "How many seeds have been knocked out at World Darts Championship?",
-      "summary": "A look at how many seeded players have been eliminated in the early rounds of the 2027 World Darts Championship",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cwlyy2rq9djro",
-      "source": "BBC Sport",
-      "publisher": "BBC",
-      "published": "2026-12-24T09:29:12Z",
-      "category": "Sports",
-      "region": "UK",
-      "labels": [
-        "Sports",
-        "UK"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 20,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ca7/live/30d05540-fe04-11f1-8035-77e944f4cbcf.jpg"
     },
     {
       "id": "3be982f69ec1f791",
@@ -3993,30 +4701,6 @@
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg"
     },
     {
-      "id": "489d0a241f716eaf",
-      "title": "UK sees one of its mildest Christmas Days on record",
-      "summary": "After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T19:24:16Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 22,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6521/live/ee52d640-0095-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
       "id": "c2146c0a652c05bc",
       "title": "US AI regulations, from principles to (a lack of) actions",
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
@@ -4182,6 +4866,29 @@
       "isBreaking": false
     },
     {
+      "id": "951550711e4ba990",
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "contentStatus": "Source-provided feed summary",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25T21:58:09Z",
+      "category": "Politics",
+      "region": "World",
+      "labels": [
+        "Politics",
+        "World"
+      ],
+      "sourceWeight": 4,
+      "focus": "",
+      "sourceType": "news",
+      "wordCount": 8,
+      "readingMinutes": 1,
+      "isShort": true,
+      "isBreaking": false
+    },
+    {
       "id": "cc7baa08618afa94",
       "title": "Are female athletes being left behind in battle for brand power?",
       "summary": "Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.",
@@ -4228,727 +4935,13 @@
       "isShort": true,
       "isBreaking": false,
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "8a22cedc3197cd01",
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T20:18:38Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 12,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "ddea0d6d12f3545e",
-      "title": "Slate starts truck production, says deliveries will start in 2026",
-      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-      "source": "Ars Technica",
-      "publisher": "Ars Technica",
-      "published": "2026-12-23T14:41:35Z",
-      "category": "Tech",
-      "region": "World",
-      "labels": [
-        "Tech",
-        "World"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 14,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg"
-    },
-    {
-      "id": "754bbb1d5c619def",
-      "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
-      "summary": "Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion The “tale of two halves” in the British property market is forecast to carry on into 2027, with prices in northern England and Scotland expected to keep rising – but warnings of a “silent housing crash” in London. The housing market got off to a buoyant start in 2026, but lost momentum after the Iran war sharply drove up inflation and interest rates, increasing the cost of mortgages. The Bank of England raised its base rate to 4% in November and further rises are expected. Average mortgage rates have risen from 4.9% in January to almost 6% for two and five-year fixes, and fewer than 60,000 new mortgages have been approved every month since May. Continue reading...",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-      "source": "The Guardian UK",
-      "publisher": "The Guardian",
-      "published": "2026-12-25T13:00:53Z",
-      "category": "Politics",
-      "region": "UK",
-      "labels": [
-        "Politics",
-        "UK"
-      ],
-      "sourceWeight": 3,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 136,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://i.guim.co.uk/img/media/33d8cdd1aa2b4213dedeb9ba598e348934beedb1/469_0_3291_2634/master/3291.jpg?width=700&quality=85&auto=format&fit=max&s=60ac0441b526d5701f2a667b1bd5260a"
-    },
-    {
-      "id": "9e74c158b9421e17",
-      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T19:45:43Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 14,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "99f72bf08e21b1d0",
-      "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
-      "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T19:25:43Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 17,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "59d608ceef7491b1",
-      "title": "Iran detention arbitrary, Foreign Office says",
-      "summary": "Lindsay and Craig Foreman, from East Sussex, were detained in Iran in January 2025.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o",
-      "source": "BBC Politics",
-      "publisher": "BBC",
-      "published": "2026-12-23T13:54:28Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 14,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df05/live/89b9de10-6a7a-11f1-8e56-530bbb41ec43.jpg"
-    },
-    {
-      "id": "2ed2e3af001b665e",
-      "title": "EFL preview: Boro going up? McClaren going down?",
-      "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o",
-      "source": "BBC Sport",
-      "publisher": "BBC",
-      "published": "2026-12-24T08:26:09Z",
-      "category": "Sports",
-      "region": "UK",
-      "labels": [
-        "Sports",
-        "UK"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 13,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png"
-    },
-    {
-      "id": "81763323549dd37f",
-      "title": "Mother of Henry Nowak's killer refused major deportation appeal",
-      "summary": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o",
-      "source": "BBC Politics",
-      "publisher": "BBC",
-      "published": "2026-12-23T13:38:37Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 17,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f63d/live/8fe0dc80-5aa8-11f1-b277-cd187c78657d.jpg"
-    },
-    {
-      "id": "8226470ebeb44f26",
-      "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
-      "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro",
-      "source": "BBC Sport",
-      "publisher": "BBC",
-      "published": "2026-12-24T06:20:16Z",
-      "category": "Sports",
-      "region": "UK",
-      "labels": [
-        "Sports",
-        "UK"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 22,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png"
-    },
-    {
-      "id": "4c488144c9e4db0a",
-      "title": "Strictly Come Dancing crowns its Christmas champions",
-      "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T18:38:38Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 17,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg"
-    },
-    {
-      "id": "6ef1365140ba1536",
-      "title": "How is Iran exporting oil despite the US naval blockade?",
-      "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T18:18:20Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 16,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "f7724001c7b5784a",
-      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-      "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional Christmas Day service at Sandringham as she recovered from the flu . Charles warned against allowing the “white heat of technology” to eclipse the “light of humanity”. He also said that in his travels he had encountered those reaching out to help others in need – the very essence of being human – and something that cannot be “written in computer code or embedded in a microchip”. Continue reading...",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-      "source": "The Guardian UK",
-      "publisher": "The Guardian",
-      "published": "2026-12-25T15:10:36Z",
-      "category": "Politics",
-      "region": "UK",
-      "labels": [
-        "Politics",
-        "UK"
-      ],
-      "sourceWeight": 3,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 113,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=4fdb7b79a4bc7cf573f73d5bccc737b0"
-    },
-    {
-      "id": "7f1eb104935bfcd1",
-      "title": "How grassroots workers are taking back AI power",
-      "summary": "Workers from Brazil to Kenya are building ethical, cooperatively owned AI infrastructure to challenge Big Tech dominance, one local model at a time.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/",
-      "source": "Rest of World",
-      "publisher": "Rest of World",
-      "published": "2026-12-23T11:00:00Z",
-      "category": "Tech",
-      "region": "Africa",
-      "labels": [
-        "Tech",
-        "Africa"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 23,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://fastly.restofworld.org/uploads/2026/12/Malawi_AI_Farmers-scaled.jpg?width=380&dpr=2&crop=16:9"
-    },
-    {
-      "id": "1979b97c9def33dc",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T19:26:38Z",
-      "category": "Politics",
-      "region": "Africa",
-      "labels": [
-        "Politics",
-        "Africa"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 13,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
-    },
-    {
-      "id": "6117d1b7570ab2d3",
-      "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
-      "summary": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF joined the Digital Defense Fund (DDF) in filing a friend-of-the-court brief to protect that information lifeline. The brief, submitted to the U.S. Court of Appeals for the Eighth Circuit in Mayday Health v. Rhoden , argues that enforcing a South Dakota law against “advertising” information about abortion would violate Section 230 of the Communications Decency Act and the First Amendment. The law, H.B. 1274 , threatens the online speech rights of advocacy and education groups who provide information and resources about reproductive healthcare. The law makes it a felony to “dispense, distribute, sell, or advertise ” anything for the purpose of “an unlawful abortion.” South Dakota wants to enforce the advertising ban against groups that merely provide information about medication abortion, including information shared online. Mayday Health is one of those groups. Mayday is a non-profit that provides education about medication abortions and how to access them in the United States. It shares information offline and online, where its website is a huge part of how it reaches people. Mayday does not sell, dispense, or distribute any medication itself—it simply provides information and links to external healthcare providers. By going after websites like Mayday’s, South Dakota is trying to censor and criminalize protected speech by claiming it encourages or facilitates a crime. Mayday Health has been targeted by South Dakota in the past, before H.B. 1274 was passed. Last year, South Dakota’s Attorney General Marty Jackley sued them over billboards that read “Pregnant? Don’t want to be?” and pointed people to Mayday’s website. That dispute settled in March 2026. Weeks later, the governor signed H.B. 1274 into law, and his press release tied the new law to the Mayday fight. Mayday, along with South Dakota attorney Nancy Turbak Berry, sued the state’s governor and attorney general to block enforcement of H.B. 1274. The trial court granted a preliminary injunction, barring South Dakota from enforcing the law against Mayday and Turbak while the litigation proceeds. The state then appealed to the Eighth Circuit. In our amicus brief, EFF and DDF offered two main arguments…",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
-      "source": "Electronic Frontier Foundation",
-      "publisher": "Electronic Frontier Foundation",
-      "published": "2026-12-22T22:04:26Z",
-      "category": "Tech",
-      "region": "US",
-      "labels": [
-        "Tech",
-        "US"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 379,
-      "readingMinutes": 2,
-      "isShort": false,
-      "isBreaking": false,
-      "imageUrl": "https://www.eff.org/files/banner_library/04_stopcensoringabortion-07.png",
-      "imageAlt": "A hand holding a mifepristone pill, with access denied symbols in the background"
-    },
-    {
-      "id": "3cfdfc602116cfe6",
-      "title": "Stampede at Nigeria Christmas charity event kills 19",
-      "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T17:57:12Z",
-      "category": "Politics",
-      "region": "Africa",
-      "labels": [
-        "Politics",
-        "Africa"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 15,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "1bf39c0520fdc3b8",
-      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-      "summary": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T17:51:58Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 19,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "6d20918d278e31c1",
-      "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-      "summary": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were denied timely treatment in the last year, the Guardian can reveal. The NHS target is for at least 85% of patients to wait no more than 62 days from referral to starting treatment. Beginning care rapidly is crucial, as every four-week delay reduces patient survival by an average of 10%. Continue reading...",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
-      "source": "The Guardian UK",
-      "publisher": "The Guardian",
-      "published": "2026-12-25T18:06:22Z",
-      "category": "Politics",
-      "region": "UK",
-      "labels": [
-        "Politics",
-        "UK"
-      ],
-      "sourceWeight": 3,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 99,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://i.guim.co.uk/img/media/d014a6918a0dae17085d33af2d5696edf8a7f50e/0_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f0f397da16504069d488af88e4b51051"
-    },
-    {
-      "id": "c1a8c16be663179d",
-      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
-      "summary": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of private communications under Section 702 to continue operating until June 7, 2027, giving lawmakers more time to engage in substantial negotiations once the new Congress begins in January. Even with the added provision of a transparency report, this short-term extension still does not provide the much-needed reforms we’ve been demanding. The program expired in June of 2026 , in large part because lawmakers were locked in a stalemate over whether domestic law enforcement should be required to get a warrant to query and read the private communications collected from Americans. This short-term extension still does not provide the much-needed reforms we’ve been demanding. The final version of the bill to reauthorize the program only emerged after House Republican leadership tried—and failed—several times to push through versions of the bill earlier this year that would reauthorize the program for up to three years. Importantly, the bill also forces the Administration to release a long overdue transparency report from the Foreign Intelligence Surveillance Court. The report should provide much needed public oversight before the negotiations for a long-term reauthorization continue. EFF has argued against 702 in Congress and in the courts for more than three decades, and any extension without a warrant requirement puts Americans’ civil liberties at risk. It is disappointing that House leadership repeatedly failed to listen to the demands of their members and blocked serious consideration of reasonable transparency and protection measures. However, there is notable growing, fierce opposition to warrantless mass surveillance that has led even the most ardent supporters of the 702 program to make public statements about the need for more privacy and more pro tections. Incoming Chair of the House Permanent Select Committee on Intelligence Jim Himes called for judicial warrant requirements for the first time ahead of the reauthorization vote. He said on the House floor that \"Put simply, we need to reauthorize section 702, but we also need to reform it. Over…",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
-      "source": "Electronic Frontier Foundation",
-      "publisher": "Electronic Frontier Foundation",
-      "published": "2026-12-22T21:32:12Z",
-      "category": "Tech",
-      "region": "US",
-      "labels": [
-        "Tech",
-        "US"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 366,
-      "readingMinutes": 2,
-      "isShort": false,
-      "isBreaking": false,
-      "imageUrl": "https://www.eff.org/files/banner_library/reform-702-2026-1a.jpg",
-      "imageAlt": "Reform 702 text with rainbow coming out of a spying eye"
-    },
-    {
-      "id": "358c51d4573da1f8",
-      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-      "summary": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T18:45:31Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 9,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "597897af74fabfb6",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo",
-      "source": "BBC Sport",
-      "publisher": "BBC",
-      "published": "2026-12-24T06:22:07Z",
-      "category": "Sports",
-      "region": "UK",
-      "labels": [
-        "Sports",
-        "UK"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 14,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-    },
-    {
-      "id": "648dda62b4065797",
-      "title": "Israeli strikes leave widespread destruction across Gaza",
-      "summary": "Israeli strikes leave widespread destruction across Gaza",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publisher": "Al Jazeera",
-      "published": "2026-12-25T19:15:44Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 7,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "89dbe134e662948f",
-      "title": "Christmas in Gaza: Wishes of peace and justice for all",
-      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-      "source": "UN News",
-      "publisher": "UN News",
-      "published": "2026-12-25T12:00:00Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 43,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNNews_Gaza_Christmas_Eve_03.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "ee2f50d8dadd428f",
-      "title": "Yemen: Women forced into roadside births amid funding cuts",
-      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-      "source": "UN News",
-      "publisher": "UN News",
-      "published": "2026-12-25T12:00:00Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 33,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "249ca722468966b0",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T17:42:42Z",
-      "category": "Politics",
-      "region": "World",
-      "labels": [
-        "Politics",
-        "World"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 18,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "aeaae8e821954537",
-      "title": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
-      "summary": "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze. The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November. Continue reading...",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-      "source": "The Guardian Economics",
-      "publisher": "The Guardian",
-      "published": "2026-12-21T15:30:55Z",
-      "category": "Economics",
-      "region": "US",
-      "labels": [
-        "Economics",
-        "US"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 53,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://i.guim.co.uk/img/media/9f7788d608195ad47f68a4a87b205f4f647b35d3/160_0_3360_2688/master/3360.jpg?width=700&quality=85&auto=format&fit=max&s=78642b0d49b147eb8bc88d958726e70e"
-    },
-    {
-      "id": "3de89ed20ce33516",
-      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-      "summary": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "publisher": "DW",
-      "published": "2026-12-25T13:34:00Z",
-      "category": "Politics",
-      "region": "Europe",
-      "labels": [
-        "Politics",
-        "Europe"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 31,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false
-    },
-    {
-      "id": "653a7d826b241fc5",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
-      "source": "BBC News",
-      "publisher": "BBC",
-      "published": "2026-12-25T16:09:00Z",
-      "category": "Politics",
-      "region": "Middle East",
-      "labels": [
-        "Politics",
-        "Middle East"
-      ],
-      "sourceWeight": 4,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 20,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "09cbfca3646b7fad",
-      "title": "Ars Technica's top video games of 2026",
-      "summary": "Wait, were there games released this year that weren't GTA VI ?",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "source": "Ars Technica",
-      "publisher": "Ars Technica",
-      "published": "2026-12-23T12:00:48Z",
-      "category": "Tech",
-      "region": "World",
-      "labels": [
-        "Tech",
-        "World"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 11,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg"
-    },
-    {
-      "id": "241f6d9b7e424b9a",
-      "title": "US Senate passes export-control bill amid Nvidia concerns",
-      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines. Continue reading...",
-      "contentStatus": "Source-provided feed summary",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-      "source": "The Guardian China",
-      "publisher": "The Guardian",
-      "published": "2026-12-21T00:19:42Z",
-      "category": "Politics",
-      "region": "US",
-      "labels": [
-        "Politics",
-        "US"
-      ],
-      "sourceWeight": 5,
-      "focus": "",
-      "sourceType": "news",
-      "wordCount": 109,
-      "readingMinutes": 1,
-      "isShort": true,
-      "isBreaking": false,
-      "imageUrl": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=700&quality=85&auto=format&fit=max&s=11ef4987b3aa76941fcf2fcec8ebbe36"
     }
   ],
   "sourceStatus": [
     {
       "source": "BBC News",
       "ok": true,
-      "items": 28
+      "items": 26
     },
     {
       "source": "BBC Politics",
@@ -4978,12 +4971,12 @@
     {
       "source": "DW",
       "ok": true,
-      "items": 128
+      "items": 127
     },
     {
       "source": "UN News",
-      "ok": true,
-      "items": 30
+      "ok": false,
+      "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "source": "The Guardian China",
@@ -5053,7 +5046,7 @@
     {
       "source": "BBC Sport",
       "ok": true,
-      "items": 75
+      "items": 74
     },
     {
       "source": "BBC Rugby Union",
@@ -5167,50 +5160,18 @@
   ],
   "bbcTopStories": [
     {
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "description": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
       "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
       "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o",
       "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
-      "title": "Watch: The King's Christmas message in full",
-      "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo",
-      "description": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8d20/live/903105e0-008c-11f2-b462-6bbda1ac84cb.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
-      "title": "Strictly Come Dancing crowns its Christmas champions",
-      "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
-      "description": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 575
-    },
-    {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-      "description": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 575
-    },
-    {
-      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-      "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o",
-      "description": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 575
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
     },
@@ -5223,54 +5184,6 @@
       "imageHeight": 575
     },
     {
-      "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-      "url": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o",
-      "description": "How much attention did you pay to what happened in the world between January and March 2026?",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5bfe/live/88fc3710-f94b-11f1-a177-cdd300155b36.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
-      "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
-      "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno",
-      "description": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
-      "title": "The 26 best sports photos of 2026 - and the stories behind them",
-      "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo",
-      "description": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ea40/live/aa0300b0-0094-11f2-83aa-1be806eb3ef7.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 682
-    },
-    {
-      "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
-      "url": "https://www.bbc.co.uk/news/videos/cq077n740p29o",
-      "description": "Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/10ef/live/440ed3d0-feee-11f1-b462-6bbda1ac84cb.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o",
-      "description": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
-      "title": "UK sees one of its mildest Christmas Days on record",
-      "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo",
-      "description": "After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6521/live/ee52d640-0095-11f2-83aa-1be806eb3ef7.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
-    },
-    {
       "title": "Bruce Willis' wife calls for US dementia registry",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
       "description": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
@@ -5279,18 +5192,74 @@
       "imageHeight": 576
     },
     {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
-      "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
+      "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a966/live/7ce3d540-00ea-11f2-9d8f-cb02ac490ddf.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo",
+      "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo",
+      "description": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg",
       "imageWidth": 1024,
       "imageHeight": 575
     },
     {
-      "title": "Camilla misses traditional service at Sandringham due to flu",
-      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
-      "description": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8a9b/live/08c6f660-004f-11f2-a018-bd4753dcd909.jpg",
+      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+      "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo",
+      "description": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5aff/live/4965d350-fd5a-11f1-b462-6bbda1ac84cb.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+      "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o",
+      "description": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o",
+      "description": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/89bf/live/4b8ef2b0-ffbc-11f1-a578-fdf7a44aa0ac.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 575
+    },
+    {
+      "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+      "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo",
+      "description": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4181/live/907aa4d0-d3a4-11f1-a5cd-49637fcbd4e4.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+      "description": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+      "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o",
+      "description": "Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/00cf/live/776f9310-00b8-11f2-83aa-1be806eb3ef7.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
     },
@@ -5303,20 +5272,36 @@
       "imageHeight": 575
     },
     {
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
-      "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
+    },
+    {
+      "title": "Strictly Come Dancing crowns its Christmas champions",
+      "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
+      "description": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg",
       "imageWidth": 1024,
       "imageHeight": 575
     },
     {
-      "title": "Murder arrest after man found stabbed in Birmingham house",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22l418qnno",
-      "description": "The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/14f8/live/188234f0-0065-11f2-a06d-cf1182b337bc.png",
+      "title": "German voice actors fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+      "description": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
       "imageWidth": 1024,
-      "imageHeight": 575
+      "imageHeight": 576
+    },
+    {
+      "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
+      "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno",
+      "description": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 576
     },
     {
       "title": "Download now",
@@ -5351,6 +5336,14 @@
       "imageHeight": 576
     },
     {
+      "title": "The 26 best sports photos of 2026 - and the stories behind them",
+      "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo",
+      "description": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8867/live/158e4fb0-006d-11f2-a0cc-073e40b85231.jpg",
+      "imageWidth": 1024,
+      "imageHeight": 575
+    },
+    {
       "title": "Tribe out of tour after Christmas Eve eye surgery",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo",
       "description": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
@@ -5373,23 +5366,15 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4833/live/bde21e70-fff1-11f1-aa45-d19e6619669c.jpg",
       "imageWidth": 1024,
       "imageHeight": 576
-    },
-    {
-      "title": "What is it like to play sport on Christmas Day?",
-      "url": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo",
-      "description": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/28a6/live/d7a8a740-feeb-11f1-9d10-b1d652b84ce0.jpg",
-      "imageWidth": 1024,
-      "imageHeight": 576
     }
   ],
   "bbcTopStoriesStatus": {
     "source": "BBC News",
     "feedUrl": "https://feeds.bbci.co.uk/news/rss.xml",
-    "checkedAt": "2026-12-25T21:17:57.455197Z",
+    "checkedAt": "2026-12-26T05:48:20.525766Z",
     "available": true,
     "fresh": true,
-    "fetchedAt": "2026-12-25T21:17:57.455197Z"
+    "fetchedAt": "2026-12-26T05:48:20.525766Z"
   },
   "policies": {
     "topPublisherCap": 2,
